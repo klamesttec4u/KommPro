@@ -136,6 +136,54 @@ export const glossaryEntries: GlossaryEntry[] = [
     lessonId: 'negotiation-objections',
   },
   {
+    term: 'Budgetzyklus',
+    definition:
+      'Der jährliche Planungsrhythmus, in dem Personalbudgets verteilt werden. Gehaltsgespräche gehören zwei bis drei Monate davor – danach ist der Spielraum oft schon vergeben.',
+    lessonId: 'salary-timing-request',
+  },
+  {
+    term: 'Marktwert',
+    definition:
+      'Das übliche Gehalt für eine vergleichbare Rolle (Erfahrung, Region, Branche, Unternehmensgröße), ermittelt aus mehreren Quellen – das objektive Kriterium jeder Gehaltsverhandlung.',
+    lessonId: 'salary-preparation',
+  },
+  {
+    term: 'Entgelttransparenzgesetz',
+    definition:
+      'Deutsches Gesetz, das Beschäftigten in Betrieben mit mehr als 200 Mitarbeitenden einen Auskunftsanspruch über die Bezahlung vergleichbarer Tätigkeiten des anderen Geschlechts gibt; die EU-Entgelttransparenzrichtlinie erweitert diese Rechte.',
+    lessonId: 'salary-preparation',
+  },
+  {
+    term: 'Leistungsbilanz',
+    definition:
+      'Drei bis fünf überprüfbare Beiträge seit der letzten Gehaltsanpassung, möglichst mit Zahlen und im STAR-Muster – die Begründung, mit der die Führungskraft die Erhöhung intern vertreten kann.',
+    lessonId: 'salary-preparation',
+  },
+  {
+    term: 'Forderung, Ziel, Untergrenze',
+    definition:
+      'Die drei Zahlen, die vor jeder Gehaltsverhandlung schriftlich feststehen sollten: der begründete Anker, das angestrebte Ergebnis und der Wert, ab dem über Alternativen gesprochen wird – jeweils als Bruttojahresgehalt.',
+    lessonId: 'salary-preparation',
+  },
+  {
+    term: 'Alternativpaket',
+    definition:
+      'Vorbereitete Bausteine jenseits des Grundgehalts – Einmalzahlung, Weiterbildung, Altersvorsorge, Urlaubstage, Überprüfungstermin –, die ins Spiel kommen, wenn das Grundgehalt gedeckelt ist.',
+    lessonId: 'salary-preparation',
+  },
+  {
+    term: 'Gegen sich selbst verhandeln',
+    definition:
+      'Ein Zugeständnis machen, ohne dass die Gegenseite etwas gefordert hat – typischerweise, weil man die Pause nach der eigenen Forderung nicht aushält.',
+    lessonId: 'salary-conversation',
+  },
+  {
+    term: 'Follow-up-Mail',
+    definition:
+      'Kurze schriftliche Zusammenfassung nach einem Gespräch: Vereinbarungen in Stichpunkten, Zuständigkeiten, Fristen und die Bitte um Bestätigung – ohne neue Forderungen.',
+    lessonId: 'salary-follow-up',
+  },
+  {
     term: 'Betreffzeile',
     definition:
       'Die wichtigste Zeile jeder E-Mail: Sie entscheidet über Öffnen und Priorität. Gut ist, was Inhalt und erwartete Aktion vorab erkennen lässt.',
