@@ -156,7 +156,7 @@ export const glossaryEntries: GlossaryEntry[] = [
   {
     term: 'Leistungsbilanz',
     definition:
-      'Drei bis fünf überprüfbare Beiträge seit der letzten Gehaltsanpassung, möglichst mit Zahlen und im STAR-Muster – die Begründung, mit der die Führungskraft die Erhöhung intern vertreten kann.',
+      'Drei bis fünf überprüfbare Beiträge seit der letzten Gehaltsanpassung, möglichst mit Zahlen und im STAR-Muster, gegliedert nach SEAT (Richard McMunn) – die Begründung, mit der die Führungskraft die Erhöhung intern vertreten kann.',
     lessonId: 'salary-preparation',
   },
   {

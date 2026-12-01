@@ -283,8 +283,39 @@ export const salaryNegotiation: Module = {
         },
         {
           kind: 'text',
+          heading: 'SEAT nach Richard McMunn – übertragen auf deine Leistungsbilanz',
+          body: 'Die SEAT-Methode kennst du aus dem Modul zur Consultant-Qualifizierung: Der Interview-Coach Richard McMunn (How2Become) lehrt sie als Gerüst für „Erzählen Sie etwas über sich" – Skills, Experience, Achievements, Type of Person. McMunn hat sie für das Vorstellungsgespräch entwickelt, nicht für die Gehaltsrunde. Sie lässt sich aber eins zu eins übertragen, denn die Aufgabe ist dieselbe: In wenigen Minuten belegen, was du kannst, was du erreicht hast – und was das Gegenüber davon hat.\n\nDer Unterschied liegt im Zeitraum und im Adressaten. Im Vorstellungsgespräch erzählst du deine Laufbahn einem Fremden. Im Gehaltsgespräch zeigst du deiner Führungskraft, was sich seit der letzten Gehaltsanpassung verändert hat. Sie kennt dich schon – deshalb zählen nicht die Aufgaben, die in deiner Stellenbeschreibung stehen, sondern das, was dazugekommen ist.\n\nS – Skills: Welche Fähigkeiten hast du dazugewonnen oder vertieft, die das Unternehmen gerade braucht?\nE – Experience: Wo hast du sie eingesetzt – neue Aufgaben, mehr Verantwortung, Zertifizierungen, Weiterbildungen?\nA – Achievements: Welcher Erfolg kam messbar heraus? Ein bis zwei Ergebnisse mit Zahl, jedes im STAR-Muster vorbereitet.\nT – Type of Person: Wie arbeitest du – und was hat das Unternehmen künftig davon? Dieser Satz ist dein Schlusspunkt und leitet direkt zur Forderung über.\n\nAuch hier gilt McMunns Warnung: Am häufigsten fehlen das messbare Achievement und der T-Abschluss. Wer nach der Bilanz einfach aufhört, lässt die Führungskraft selbst die Brücke zum Gehalt schlagen – und das tut sie selten zu deinen Gunsten.',
+        },
+        {
+          kind: 'table',
+          headers: ['SEAT-Baustein', 'Leitfrage im Gehaltsgespräch', 'Beispiel'],
+          rows: [
+            [
+              'Skills (Fähigkeiten)',
+              'Was kann ich heute, das ich bei der letzten Gehaltsanpassung noch nicht konnte – und das wir gerade brauchen?',
+              'Workshop-Moderation mit Fachbereichen, SAP-Integration, Einarbeitung neuer Kolleginnen',
+            ],
+            [
+              'Experience (Erfahrung)',
+              'Wo habe ich das eingesetzt, welche Verantwortung ist dazugekommen?',
+              'Seit März technische Leitung im Portalprojekt; Mendix-Advanced-Zertifizierung abgelegt',
+            ],
+            [
+              'Achievements (Erfolg)',
+              'Welches Ergebnis kam messbar dabei heraus?',
+              'Go-live pünktlich, Fehlermeldungen in den ersten drei Monaten rund 40 % unter dem letzten Release',
+            ],
+            [
+              'Type of Person (Typ & Nutzen)',
+              'Wie arbeite ich – und was hat das Unternehmen künftig von mir?',
+              '„Ich übernehme Verantwortung, bevor man sie mir zuweist. Für das Folgeprojekt heißt das: Die technische Leitung ist schon besetzt."',
+            ],
+          ],
+        },
+        {
+          kind: 'text',
           heading: 'Teil 3: Drei Zahlen festlegen – Forderung, Ziel, Untergrenze',
-          body: 'Gehe nie mit nur einer Zahl ins Gespräch. Lege vorher schriftlich drei fest – immer als Bruttojahresgehalt, damit es keine Missverständnisse über Monatsgehälter, Urlaubs- und Weihnachtsgeld gibt.\n\nDie Forderung ist dein Anker: ambitioniert, aber mit deinen Marktdaten begründbar, typischerweise im oberen Bereich deiner Recherche. Das Ziel ist das Ergebnis, mit dem du zufrieden wärst. Die Untergrenze ist der Wert, unter dem du das Angebot als nicht ausreichend ansiehst – und dann über Alternativen sprichst oder vertagst.\n\nZur Orientierung: Ohne Rollenwechsel bewegen sich Erhöhungen häufig im einstelligen Prozentbereich; mit deutlich mehr Verantwortung oder einem klaren Marktrückstand kann auch mehr begründbar sein. Entscheidend ist nicht die Prozentzahl, sondern deine Begründung. Rechne außerdem grob aus, was netto ankommt – damit du im Gespräch nicht überrascht bist.',
+          body: 'Gehe nie mit nur einer Zahl ins Gespräch. Richard McMunn rät in seinem Tutorial zur Gehaltsfrage, vor dem Gespräch das Durchschnittsgehalt für die Position zu kennen und zwei Zahlen festzulegen: das Gehalt, das du anstrebst, und das Minimum, das du akzeptieren würdest. Für die Verhandlung mit dem eigenen Arbeitgeber kommt eine dritte Zahl dazu – die Forderung, mit der du einsteigst. Lege alle drei vorher schriftlich fest, immer als Bruttojahresgehalt, damit es keine Missverständnisse über Monatsgehälter, Urlaubs- und Weihnachtsgeld gibt.\n\nDie Forderung ist dein Anker: ambitioniert, aber mit deinen Marktdaten begründbar, typischerweise im oberen Bereich deiner Recherche. Das Ziel ist das Ergebnis, mit dem du zufrieden wärst. Die Untergrenze ist der Wert, unter dem du das Angebot als nicht ausreichend ansiehst – und dann über Alternativen sprichst oder vertagst.\n\nZur Orientierung: Ohne Rollenwechsel bewegen sich Erhöhungen häufig im einstelligen Prozentbereich; mit deutlich mehr Verantwortung oder einem klaren Marktrückstand kann auch mehr begründbar sein. Entscheidend ist nicht die Prozentzahl, sondern deine Begründung. Rechne außerdem grob aus, was netto ankommt – damit du im Gespräch nicht überrascht bist.',
         },
         {
           kind: 'text',
@@ -297,8 +328,9 @@ export const salaryNegotiation: Module = {
           points: [
             'Marktwert aus mehreren vergleichbaren Quellen ermitteln – das ist dein objektives Kriterium.',
             'Drei bis fünf Leistungsbelege mit Zahlen, im STAR-Muster, plus ein Ausblick auf künftige Aufgaben.',
+            'Die Bilanz nach SEAT (Richard McMunn) gliedern: Skills, Experience, Achievements, Type of Person – bezogen auf die Zeit seit der letzten Gehaltsanpassung, mit dem T-Satz als Brücke zur Forderung.',
             'Keine privaten Gründe, keine Kollegenvergleiche, keine leeren Drohungen.',
-            'Drei Zahlen schriftlich festlegen – Forderung (Anker), Ziel, Untergrenze – immer als Bruttojahresgehalt.',
+            'Nach McMunn Durchschnittsgehalt, Wunschgehalt und Minimum kennen – intern ergänzt um die Forderung als Anker, immer als Bruttojahresgehalt.',
             'Plan B und Alternativpaket vorbereiten: Was tust du, wenn das Grundgehalt nicht steigt?',
           ],
         },
@@ -418,6 +450,32 @@ export const salaryNegotiation: Module = {
           ],
         },
         {
+          kind: 'quiz',
+          id: 'salary-preparation-q5',
+          question:
+            'Du bereitest deine Leistungsbilanz nach SEAT (Richard McMunn) vor. Was ist im Gehaltsgespräch anders als bei der Selbstvorstellung im Vorstellungsgespräch?',
+          options: [
+            {
+              text: 'Es zählt nur, was sich seit der letzten Gehaltsanpassung verändert hat – die Führungskraft kennt deine Stellenbeschreibung bereits. Und der T-Satz leitet direkt zur Forderung über.',
+              correct: true,
+              explanation:
+                'Richtig. Das Gerüst bleibt gleich, aber Zeitraum und Adressat ändern sich: keine Laufbahn für einen Fremden, sondern der Zuwachs an Fähigkeiten, Verantwortung und Ergebnissen – mit einem Schlusssatz, der zeigt, was das Unternehmen künftig von dir hat.',
+            },
+            {
+              text: 'Im Gehaltsgespräch lässt man das Achievement weg, weil die Führungskraft die Ergebnisse ohnehin kennt.',
+              correct: false,
+              explanation:
+                'Im Gegenteil: Das messbare Achievement ist dein stärkstes Argument. Führungskräfte sehen oft nur einen Ausschnitt deiner Arbeit und brauchen die Zahl, um deine Erhöhung intern zu begründen. McMunn warnt ausdrücklich davor, dass gerade dieser Baustein am häufigsten fehlt.',
+            },
+            {
+              text: 'Beim T-Baustein zählst du im Gehaltsgespräch möglichst viele positive Eigenschaften auf, etwa „zuverlässig, engagiert, teamfähig".',
+              correct: false,
+              explanation:
+                'Das gilt bei McMunn schon im Vorstellungsgespräch als Fehler: Unbelegte Adjektive bringen keine Punkte. Der T-Satz stützt sich auf das, was du bei S, E und A belegt hast, und benennt den Nutzen für das Unternehmen.',
+            },
+          ],
+        },
+        {
           kind: 'scenario',
           id: 'salary-preparation-s1',
           situation:
@@ -459,6 +517,22 @@ export const salaryNegotiation: Module = {
             'Mein Alternativpaket ist priorisiert und enthält einen festen Überprüfungstermin.',
           ],
         },
+        {
+          kind: 'freetext',
+          id: 'salary-preparation-f2',
+          task: 'Schreibe deine Leistungsbilanz nach SEAT (Richard McMunn), bezogen auf die Zeit seit deiner letzten Gehaltsanpassung: je ein bis zwei Sätze zu Skills, Experience und Achievements – und einen T-Satz, der sagt, was das Unternehmen künftig von dir hat.',
+          placeholder:
+            'S – Skills: …\nE – Experience: …\nA – Achievements: …\nT – Type of Person: …',
+          sampleSolution:
+            'S – Skills: Seit letztem Jahr moderiere ich Anforderungs-Workshops mit den Fachbereichen und habe mich in die SAP-Integration eingearbeitet.\nE – Experience: Seit März habe ich die technische Leitung im Lieferantenportal übernommen, zwei neue Kolleginnen eingearbeitet und die Mendix-Advanced-Zertifizierung abgelegt.\nA – Achievements: Das Portal ging pünktlich live und hat heute rund 800 Nutzer; seit ich die Workshops leite, gibt es etwa ein Drittel weniger Nachbesserungen nach der Abnahme.\nT – Type of Person: Ich bin jemand, der Technik und Fachbereich zusammenbringt und Verantwortung übernimmt, bevor sie verteilt wird. Für das Folgeprojekt heißt das: Die technische Leitung ist bereits eingearbeitet – und genau diese Rolle möchte ich auch im Gehalt abgebildet sehen.',
+          checklist: [
+            'Alle vier Bausteine beziehen sich auf die Zeit seit der letzten Gehaltsanpassung, nicht auf meine ganze Laufbahn.',
+            'Skills und Experience beschreiben Neues – nicht die Aufgaben aus meiner Stellenbeschreibung.',
+            'Mein Achievement enthält mindestens ein messbares Ergebnis.',
+            'Der T-Satz stützt sich auf S, E und A statt auf Adjektive und nennt den Nutzen für das Unternehmen.',
+            'Der T-Satz leitet erkennbar zur Gehaltsforderung über.',
+          ],
+        },
       ],
     },
     {
@@ -473,6 +547,11 @@ export const salaryNegotiation: Module = {
           kind: 'text',
           heading: 'Phase 1 und 2: Einstieg und Leistungsbilanz',
           body: 'Der Einstieg ist kurz: Dank für den Termin, Ziel des Gesprächs nennen. Kein langer Smalltalk, keine Entschuldigung („Ich weiß, das Thema ist unangenehm …"). Wer sich für sein Anliegen entschuldigt, signalisiert, dass er es selbst nicht für berechtigt hält.\n\nDann folgt deine Leistungsbilanz – der wichtigste Teil, denn sie begründet alles, was danach kommt. Präsentiere drei Belege, nicht zehn: kurz, konkret, mit Ergebnis. Schließe mit einem Ausblick: Was wirst du künftig übernehmen? Sprich in Ich-Form und ohne Weichmacher. Nicht „Ich glaube, ich habe vielleicht ganz gut beigetragen", sondern „Ich habe die Testautomatisierung aufgesetzt – seitdem sind die Fehler nach Go-live um 40 Prozent gesunken."\n\nWichtig: Die Bilanz ist kein Monolog. Hol dir zwischendurch die Sicht deiner Führungskraft: „Wie hast du das Projekt erlebt?" Jede Zustimmung an dieser Stelle macht die spätere Forderung leichter – sie baut auf gemeinsam festgestellten Fakten auf.',
+        },
+        {
+          kind: 'text',
+          heading: 'Richards Regeln – übertragen auf die Leistungsbilanz im Gespräch',
+          body: 'Gliedere deine Bilanz nach SEAT, so wie du sie in der Vorbereitung aufgeschrieben hast. Die Regeln, die Richard McMunn für die Selbstvorstellung im Vorstellungsgespräch mitgibt, passen fast unverändert auch hierher:\n\n1. Maßschneidern statt Standardtext: Richte Skills und Achievements an dem aus, was deiner Führungskraft und der Abteilung gerade wichtig ist – Teamziele, aktuelle Projekte, Engpässe. Ein Erfolg, der ihr Problem löst, wiegt schwerer als drei, die sie nicht interessieren.\n2. Kurz bleiben: Die Bilanz dauert rund zwei Minuten. Danach gibst du den Ball zurück („Wie hast du das erlebt?").\n3. Keine Stellenbeschreibung vortragen: „Ich kümmere mich ja um die Entwicklung, die Tickets und die Abstimmung" beschreibt deinen Job, nicht deinen Mehrwert. Und unbelegte Adjektive wie „zuverlässig" oder „engagiert" bringen – wie im Vorstellungsgespräch – keine Punkte.\n4. Keine Firmengeschichte: „Als ich vor sechs Jahren angefangen habe …" versteckt die relevanten Punkte in der Chronologie. Es zählt der Zeitraum seit der letzten Gehaltsanpassung.\n5. Privates bleibt draußen: Miete, Hausbau, Familie sind kein Teil der Bilanz.\n6. Mit dem Nutzen enden: Der T-Satz sagt, was das Unternehmen künftig von dir hat – und leitet direkt zu deiner Forderung über.\n7. Laut üben: Sprich Bilanz und Forderung mehrmals laut, am besten mit der Aufnahme-Funktion im Trainingsbereich. Was du nie laut gesagt hast, klingt im Gespräch holprig – und gerade bei der Zahl hört man jedes Zögern.\n\nDazu kommt ein Grundsatz, den McMunn in seinem Tutorial zur Gehaltsfrage betont: Eine Gehaltsverhandlung muss für beide Seiten ein Gewinn sein – der Arbeitgeber rechnet genauso wie du. Übertragen heißt das: Stell deine Forderung nicht als Ausgleich für erlittene Mühen dar, sondern als Gegenwert für das, was das Unternehmen bekommt und künftig bekommen wird.',
         },
         {
           kind: 'text',
@@ -495,8 +574,8 @@ export const salaryNegotiation: Module = {
             ],
             [
               '2 Leistungsbilanz',
-              'Wert belegen, Zustimmung sammeln',
-              '„Drei Dinge waren mir besonders wichtig: … Wie hast du das erlebt?"',
+              'Wert belegen nach SEAT (McMunn), Zustimmung sammeln',
+              '„Seit unserem letzten Gehaltsgespräch hat sich einiges verändert: … Wie hast du das erlebt?"',
             ],
             [
               '3 Forderung',
@@ -522,6 +601,8 @@ export const salaryNegotiation: Module = {
             'Fünf Phasen: Einstieg, Leistungsbilanz, Forderung, Verhandlung, Abschluss.',
             'Kein Entschuldigen für das Anliegen – Gehalt ist ein normales Thema.',
             'Drei starke Belege statt zehn schwacher; zwischendurch die Sicht der Führungskraft einholen.',
+            'Bilanz nach SEAT und Richards Regeln: maßgeschneidert, rund zwei Minuten, keine Stellenbeschreibung, mit dem Nutzen enden – und vorher laut üben.',
+            'Win-win nach McMunn: Die Forderung ist Gegenwert für das, was das Unternehmen bekommt – kein Ausgleich für Mühen.',
             'Eine konkrete, begründete Zahl als Bruttojahresgehalt – keine Spanne. Danach schweigen.',
             'Zugeständnisse nur gegen Gegenleistung; zum Schluss Ergebnis und nächste Schritte zusammenfassen.',
           ],
@@ -531,6 +612,12 @@ export const salaryNegotiation: Module = {
           title: 'Der Einstieg ins Gespräch',
           bad: '„Ähm, also, erstmal sorry, dass ich dich mit dem Thema behellige, ich weiß ja, dass gerade viel los ist und das Budget knapp ist … Ich wollte nur mal fragen, ob man beim Gehalt vielleicht irgendwann was machen könnte?"',
           good: '„Danke, dass du dir die Zeit nimmst. Ich möchte heute mit dir über meine Entwicklung im letzten Jahr sprechen – und darüber, wie sich das in meinem Gehalt widerspiegeln kann. Ich würde dir kurz zeigen, was sich bei mir verändert hat, und dann meinen Vorschlag machen."',
+        },
+        {
+          kind: 'example',
+          title: 'Die Leistungsbilanz im Gespräch – SEAT statt Stellenbeschreibung',
+          bad: '„Also, du weißt ja, was ich hier so mache – Entwicklung, Tickets, Abstimmung mit dem Fachbereich, das Übliche halt. Ich bin jetzt seit sechs Jahren dabei, war immer zuverlässig und habe auch oft länger gemacht. Und ehrlich gesagt sind bei uns zu Hause die Kosten gerade ziemlich gestiegen. Ja … deshalb dachte ich, ich frag mal."',
+          good: '„Seit unserem letzten Gehaltsgespräch hat sich meine Rolle deutlich verändert. [S] Ich moderiere inzwischen die Anforderungs-Workshops mit den Fachbereichen und habe mich in die SAP-Integration eingearbeitet. [E] Seit März habe ich die technische Leitung im Portalprojekt, dazu die Einarbeitung der beiden neuen Kolleginnen, und ich habe die Advanced-Zertifizierung abgelegt. [A] Das Portal ging pünktlich live, und seit ich die Workshops leite, gibt es rund ein Drittel weniger Nachbesserungen nach der Abnahme. [T] Ich übernehme Verantwortung, bevor sie verteilt wird – für das Folgeprojekt heißt das, die technische Leitung ist schon eingearbeitet. Wie hast du das letzte Jahr erlebt?"',
         },
         {
           kind: 'example',
@@ -645,6 +732,58 @@ export const salaryNegotiation: Module = {
           ],
         },
         {
+          kind: 'quiz',
+          id: 'salary-conversation-q5',
+          question:
+            'Richard McMunn betont, dass eine Gehaltsverhandlung für beide Seiten ein Gewinn sein muss. Was folgt daraus für deine Forderung beim eigenen Arbeitgeber?',
+          options: [
+            {
+              text: 'Du begründest die Zahl als Gegenwert für das, was das Unternehmen von dir bekommt und künftig bekommen wird – nicht als Ausgleich für Überstunden oder gestiegene Kosten.',
+              correct: true,
+              explanation:
+                'Richtig. Der Arbeitgeber rechnet genauso wie du: Was bekommt er für das zusätzliche Geld? Wer Nutzen, Ergebnisse und künftige Verantwortung zeigt, macht die Erhöhung zu einer guten Entscheidung für beide Seiten.',
+            },
+            {
+              text: 'Du forderst bewusst weniger als deinen Marktwert, damit die Führungskraft sich ebenfalls als Gewinner fühlt.',
+              correct: false,
+              explanation:
+                'Win-win heißt nicht, sich kleinzumachen. Deine Forderung bleibt begründet und ambitioniert – der Gewinn für den Arbeitgeber liegt im Wert, den du lieferst, nicht in einem Rabatt.',
+            },
+            {
+              text: 'Du bietest im Gegenzug an, künftig unbezahlte Überstunden zu leisten.',
+              correct: false,
+              explanation:
+                'Damit verkaufst du deine Zeit unter Wert und machst Überstunden zur Währung. Der Gegenwert, auf den es ankommt, sind Ergebnisse und Verantwortung – nicht zusätzliche Stunden.',
+            },
+          ],
+        },
+        {
+          kind: 'quiz',
+          id: 'salary-conversation-q6',
+          question:
+            'Welche Regel von Richard McMunn verletzt der Satz: „Du weißt ja, was ich hier so mache – Entwicklung, Tickets, Abstimmung, das Übliche halt"?',
+          options: [
+            {
+              text: 'Keinen Lebenslauf oder keine Stellenbeschreibung vortragen: Aufgaben beschreiben deinen Job, nicht deinen Mehrwert.',
+              correct: true,
+              explanation:
+                'Genau. Im Vorstellungsgespräch ist es der Lebenslauf-Vortrag, im Gehaltsgespräch die Stellenbeschreibung. Beides sagt nichts darüber, was du seit der letzten Gehaltsanpassung bewirkt hast.',
+            },
+            {
+              text: 'Laut üben: Der Satz klingt, als wäre er nicht geübt.',
+              correct: false,
+              explanation:
+                'Üben schadet nie – aber auch perfekt geübt bliebe der Satz inhaltlich schwach. Das Problem ist der Inhalt: Er zählt Aufgaben auf statt Ergebnisse.',
+            },
+            {
+              text: 'Privates nur am Rand: Der Satz enthält zu viele private Details.',
+              correct: false,
+              explanation:
+                'In dem Satz kommt nichts Privates vor. Er beschreibt nur die Routineaufgaben – und genau das ist der Fehler.',
+            },
+          ],
+        },
+        {
           kind: 'scenario',
           id: 'salary-conversation-s1',
           situation:
@@ -679,7 +818,7 @@ export const salaryNegotiation: Module = {
             'Einstieg: „Danke, dass Sie sich die Zeit nehmen, Frau Becker. Ich möchte heute mit Ihnen darüber sprechen, wie sich meine Rolle im letzten Jahr entwickelt hat und wie sich das in meinem Gehalt widerspiegeln kann. Ich würde Ihnen zuerst kurz meine wichtigsten Ergebnisse zeigen und dann einen Vorschlag machen."\n\nForderung: „Zusammengefasst: Ich habe das Lieferantenportal pünktlich live gebracht, moderiere seit März die Anforderungs-Workshops – seitdem gibt es rund ein Drittel weniger Nachbesserungen – und habe zwei neue Kolleginnen eingearbeitet. Für vergleichbare Rollen liegt das Marktgehalt in unserer Region zwischen 62.000 und 70.000 Euro. Auf dieser Basis halte ich ein Jahresgehalt von 67.500 Euro brutto für angemessen."',
           checklist: [
             'Mein Einstieg ist kurz, nennt das Ziel und enthält keine Entschuldigung.',
-            'Die Forderung fasst zwei bis drei konkrete Ergebnisse zusammen.',
+            'Die Forderung fasst zwei bis drei konkrete Ergebnisse zusammen und baut auf meiner SEAT-Bilanz auf.',
             'Ich beziehe mich auf Marktdaten als objektives Kriterium.',
             'Ich nenne genau eine Zahl als Bruttojahresgehalt – keine Spanne, keine Prozentangabe.',
             'Ich verwende keine Weichmacher wie „vielleicht", „eigentlich" oder „wenn es geht".',
