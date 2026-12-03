@@ -16,6 +16,31 @@ export const interviewMindset: Module = {
           body: 'Zwei Consultants mit identischem Profil gehen in dasselbe Gespräch. Der eine denkt: „Hoffentlich nehmen die mich." Der andere denkt: „Mal sehen, ob wir zusammenpassen." Auf dem Papier geben beide dieselben Antworten – und trotzdem wirkt der zweite deutlich kompetenter.\n\nDer Grund: Deine innere Haltung bleibt nicht innen. Sie sickert in alles, was dein Gegenüber wahrnimmt – in die Stimme (leise und steigend oder ruhig und fest), in die Wortwahl (Weichmacher und Konjunktive oder klare Aussagen), in die Körpersprache und sogar in die Verhandlung über den Tagessatz. Du kannst jede Technik aus den vorigen Modulen beherrschen: Wenn die Haltung dahinter „Ich bin hier der Bittsteller" lautet, hört man es trotzdem. Mindset ist deshalb kein Wohlfühl-Thema, sondern das Fundament, auf dem SEAT, STAR und alle Formulierungen erst wirken.',
         },
         {
+          kind: 'iceberg',
+          title: 'Was dein Gegenüber wahrnimmt – und was es steuert',
+          above: {
+            label: 'Wahrnehmbar: dein Auftreten',
+            items: [
+              'Stimme: leise und steigend oder ruhig und fest',
+              'Wortwahl: Weichmacher oder klare Aussagen',
+              'Körpersprache',
+              'Nachgeben oder Standhalten beim Tagessatz',
+            ],
+          },
+          below: {
+            label: 'Darunter: deine innere Haltung',
+            items: [
+              'Der Rahmen: Prüfung oder gegenseitiger Abgleich',
+              'Gedanken wie „Hoffentlich nehmen die mich"',
+              'Das Hochstapler-Gefühl',
+              'Das Selbstbild: „kann ich nicht" oder „noch nicht"',
+              'Bedürftigkeit oder Alternativen',
+            ],
+          },
+          caption:
+            'Techniken übst du an der Oberfläche. Ob sie wirken, entscheidet sich darunter – dort setzt diese Lektion an.',
+        },
+        {
           kind: 'text',
           heading: 'Der Rahmen stimmt nicht: Ihr prüft euch gegenseitig',
           body: 'Die Prüfungssituation aus Schule und Studium sitzt tief: Einer fragt, einer wird bewertet, am Ende gibt es ein Urteil. Ein Qualifizierungsgespräch funktioniert anders – aus zwei Gründen.\n\nErstens: Der Kunde hat ein Problem. Eine Rolle ist unbesetzt, ein Projekt steht unter Zeitdruck, das Budget ist freigegeben. Jedes weitere Gespräch kostet ihn Zeit, die er nicht hat. Dein Gegenüber sitzt also nicht da und hofft, dass du scheiterst – im Gegenteil: Es wünscht sich, dass du die Lösung bist, damit die Suche endlich vorbei ist. Du redest mit jemandem, der auf deiner Seite stehen möchte.\n\nZweitens: Du entscheidest mit. Als externer Consultant bindest du dich für Monate an dieses Projekt. Passt das Umfeld nicht, zahlst du dafür mit Nerven und mit Referenzen. Deine Rückfragen sind deshalb keine Höflichkeitsübung, sondern echte Prüfung von deiner Seite: Ist die Rolle klar? Gibt es Entscheider? Ist das Projekt realistisch geplant? Wer so fragt, spielt keine Augenhöhe – er hat sie.',
@@ -67,6 +92,42 @@ export const interviewMindset: Module = {
           body: 'Augenhöhe heißt Respekt in beide Richtungen: Du nimmst dein Gegenüber ernst – und dich selbst auch. Arroganz kippt diese Waage: andere belehren, Fragen als „trivial" abtun, ins Wort fallen, den Kunden spüren lassen, dass er froh sein kann, dich zu bekommen. Das ist keine Stärke, sondern meist dieselbe Unsicherheit in anderer Verkleidung.\n\nEin einfacher Test für jede Formulierung: Würdest du so mit einer geschätzten Kollegin sprechen? Wenn ja, bist du auf Augenhöhe. Wenn du dich kleiner machen würdest, ist es Bittsteller-Ton. Wenn du sie belehren würdest, ist es Arroganz.',
         },
         {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Vor dem Gespräch, zu dir selbst',
+              phrase: 'Wir finden heute heraus, ob es für beide Seiten passt.',
+            },
+            {
+              situation: 'Du wirst gefragt, ob du dir die Rolle zutraust',
+              phrase: 'Ja. Genau das mache ich seit … Jahren. Neu wäre für mich …',
+            },
+            {
+              situation: 'Die Frage betrifft etwas, das du noch nicht gemacht hast',
+              phrase: 'Das habe ich noch nicht produktiv gemacht. So würde ich mich einarbeiten: …',
+            },
+            {
+              situation: 'Du willst prüfen, ob das Projekt zu dir passt',
+              phrase:
+                'Wer entscheidet bei Ihnen, wenn Fachbereich und IT unterschiedlicher Meinung sind?',
+            },
+            {
+              situation: 'Du bist fachlich anderer Meinung als der Kunde',
+              phrase: 'Da komme ich zu einer anderen Einschätzung. Darf ich kurz sagen, warum?',
+            },
+            {
+              situation: 'Eine kritische Nachfrage trifft dich',
+              phrase: 'Gut, dass Sie da genau hinschauen. Konkret war es so: …',
+            },
+            {
+              situation: 'Du merkst, dass du gerade zu allem Ja sagst',
+              phrase:
+                'Das will ich erst sauber prüfen, bevor ich es zusage. Sie bekommen morgen eine Antwort.',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -82,6 +143,7 @@ export const interviewMindset: Module = {
           title: 'Die Projektleitung fragt: „Trauen Sie sich die Rolle wirklich zu?"',
           good: '„Ja. Entwicklung plus Workshop-Moderation mache ich seit drei Jahren in genau dieser Kombination, zuletzt im Portalprojekt. Neu wäre für mich Ihre Branche – da würde ich in den ersten zwei Wochen gezielt viele Fragen stellen. Was ist aus Ihrer Sicht der schwierigste Teil der Rolle?"',
           bad: '„Also ich hoffe schon … ich würde mir auf jeden Fall ganz viel Mühe geben, und wenn Sie mir die Chance geben, werde ich Sie bestimmt nicht enttäuschen."',
+          note: 'Die schwache Antwort bittet um eine Chance und belegt nichts: „hoffen", „Mühe geben" und „nicht enttäuschen" sind Bittsteller-Wörter. Die bessere beginnt mit einem klaren Ja, liefert einen Beleg und benennt die eigene Lücke von sich aus. Mit der Rückfrage am Ende prüfst du mit, statt nur geprüft zu werden.',
         },
       ],
       exercises: [
@@ -230,6 +292,48 @@ export const interviewMindset: Module = {
             'Ich habe die Liste so abgelegt, dass ich sie vor dem Gespräch lesen kann.',
           ],
         },
+        {
+          kind: 'scenario',
+          id: 'mindset-eye-level-s2',
+          situation:
+            'Zweite Woche im neuen Projekt, Anforderungs-Workshop mit sechs Key-Usern. Der Bereichsleiter Einkauf, Herr Brandt, legt fest: „Die Freigabe bauen wir fünfstufig, das war bei uns schon immer so." Aus zwei früheren Projekten weißt du, dass Anträge in so langen Ketten oft tagelang liegen bleiben. Alle schauen dich an, du sollst die Anforderung aufnehmen.',
+          choices: [
+            {
+              text: 'Du sagst: „Fünf Stufen kann ich bauen. Aus zwei Projekten kenne ich aber das Risiko, dass Anträge dann tagelang liegen. Welche Stufe fängt bei Ihnen welchen Fehler ab?"',
+              quality: 'best',
+              feedback:
+                'Das ist Augenhöhe: Du nimmst seine Vorgabe ernst, bringst deine Erfahrung als Beleg ein und fragst nach dem Zweck. Herr Brandt kennt seinen Einkauf, du kennst dein Handwerk – die Frage bringt beides zusammen, ohne dass jemand das Gesicht verliert.',
+            },
+            {
+              text: 'Du nimmst die fünf Stufen ohne Kommentar auf und schreibst deine Bedenken nach dem Workshop in einer ausführlichen E-Mail an die Projektleitung, damit sie das mit Herrn Brandt klärt.',
+              quality: 'ok',
+              feedback:
+                'Die Bedenken kommen an, aber über Bande und zu spät: Im Workshop gilt die Anforderung als abgestimmt, und Herr Brandt erfährt deine Einwände von Dritten. Dahinter steckt der Gedanke „Dem darf ich nicht widersprechen". Dabei hat der Kunde dich genau für diese Einschätzung geholt.',
+            },
+            {
+              text: 'Du erklärst der Runde, dass fünfstufige Freigaben nicht mehr zeitgemäß sind und dass man so etwas heute grundsätzlich mit höchstens zwei Stufen löst – das sei längst Standard.',
+              quality: 'bad',
+              feedback:
+                'In der Sache magst du recht haben, im Ton ist es Belehrung: Du erklärst seine Praxis vor seinen Mitarbeitern für rückständig. Er wird die fünf Stufen jetzt verteidigen, statt sie zu prüfen. Der Kollegen-Test hätte dich gewarnt.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'mindset-eye-level-f2',
+          task: 'Transfer auf deinen Alltag: Nimm eine Situation aus den letzten Wochen, in der du dich vor einem Kunden, einer Projektleitung oder einem Architekten kleiner gemacht hast als nötig – oder in der du belehrend geworden bist. Schreibe wörtlich auf, was du gesagt hast und welcher Gedanke dahinterstand. Formuliere dann den Augenhöhe-Gedanken und den Satz, den du heute sagen würdest. Prüfe ihn mit dem Kollegen-Test.',
+          placeholder:
+            'Die Situation: …\nGesagt habe ich: „…"\nDer Gedanke dahinter: …\nAugenhöhe-Gedanke: …\nHeute würde ich sagen: „…"\nKollegen-Test: …',
+          sampleSolution:
+            'Für deine eigene Situation gibt es keine einzig richtige Lösung. So kann eine vollständige Bearbeitung aussehen:\n\nDie Situation: Jour fixe mit dem Kunden. Die Fachbereichsleiterin wollte die Rollenverwaltung noch in den laufenden Sprint ziehen.\nGesagt habe ich: „Äh, ja, das kriegen wir bestimmt irgendwie hin."\nDer Gedanke dahinter: „Wenn ich jetzt Nein sage, hält sie mich für unflexibel."\nAugenhöhe-Gedanke: „Sie kennt ihre Prioritäten, ich kenne den Aufwand. Für eine gute Entscheidung braucht sie beides."\nHeute würde ich sagen: „Die Rollenverwaltung kostet etwa drei Tage. In diesen Sprint passt sie, wenn der Excel-Export in den nächsten rückt. Was ist Ihnen wichtiger?"\nKollegen-Test: So würde ich es auch einer geschätzten Kollegin sagen – klar, ohne Entschuldigung und ohne Belehrung.',
+          checklist: [
+            'Ich habe eine echte Situation gewählt und meinen Satz wörtlich aufgeschrieben.',
+            'Ich habe den Gedanken hinter dem Satz benannt, nicht nur die Umstände.',
+            'Mein Augenhöhe-Gedanke nimmt beide Seiten ernst: das Gegenüber und mich.',
+            'Der neue Satz enthält eine klare Aussage oder einen Beleg, keine Weichmacher.',
+            'Der neue Satz besteht den Kollegen-Test: weder kleingemacht noch belehrend.',
+          ],
+        },
       ],
     },
     {
@@ -292,6 +396,65 @@ export const interviewMindset: Module = {
           ],
         },
         {
+          kind: 'flow',
+          title: 'Vom Herzklopfen zum Fokus: vier Handgriffe',
+          steps: [
+            {
+              label: 'Umdeuten',
+              text: 'Laut sagen: „Ich bin aufgeregt, weil es mir wichtig ist."',
+            },
+            {
+              label: 'Atmen',
+              text: 'Drei Runden 4-6-Atmung, wenn die Gedanken rasen oder der Atem flach wird.',
+            },
+            {
+              label: 'Zu Ende denken',
+              text: 'Der schlimmste Fall ist eine Absage – und die überlebst du.',
+            },
+            {
+              label: 'Nach außen',
+              text: 'Genau zuhören, ein Stichwort notieren, eine Rückfrage stellen.',
+            },
+          ],
+          caption:
+            'Die ersten drei Handgriffe gehören in die Minuten davor, der vierte ins Gespräch selbst.',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'In den Minuten davor, laut zu dir selbst',
+              phrase: 'Ich bin aufgeregt, weil mir das wichtig ist – und ich freue mich darauf.',
+            },
+            {
+              situation: 'Das Gedankenkarussell läuft, zu dir selbst',
+              phrase:
+                'Der schlimmste Fall ist eine Absage. Dann stehe ich genau da, wo ich heute stehe.',
+            },
+            {
+              situation: 'Zum Einstieg, wenn du die Aufregung einmal ansprechen willst',
+              phrase: 'Ich freue mich auf das Gespräch – man merkt es vielleicht.',
+            },
+            {
+              situation: 'Dein Mund ist trocken oder die Stimme rutscht nach oben',
+              phrase: 'Einen Moment, ich nehme kurz einen Schluck Wasser.',
+            },
+            {
+              situation: 'Du merkst, dass du schneller und länger redest als geplant',
+              phrase: 'Das ist der Kern. Soll ich an einer Stelle tiefer gehen?',
+            },
+            {
+              situation: 'Du hörst dir selbst beim Sprechen zu',
+              phrase: 'Darf ich kurz zurückfragen: Worum geht es Ihnen dabei vor allem?',
+            },
+            {
+              situation: 'Du brauchst einen Moment, um die Frage wirklich aufzunehmen',
+              phrase: 'Einen Augenblick, das notiere ich mir kurz.',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -307,6 +470,7 @@ export const interviewMindset: Module = {
           title: 'Die ersten Sekunden: Du merkst, dass deine Stimme leicht zittert',
           good: '(Ein Atemzug, ein Schluck Wasser.) „Schön, dass es heute klappt – auf das Gespräch habe ich mich gefreut. Ich starte gern mit einem kurzen Überblick über mich, in etwa zwei Minuten."',
           bad: '„Entschuldigung, ich bin gerade total nervös, das ist bei mir in solchen Situationen leider immer so, ich hoffe, das ist nicht schlimm … also, ähm, wo fange ich jetzt am besten an …"',
+          note: 'Die Entschuldigung macht ein Zittern, das vermutlich niemand bemerkt hat, zum Thema der ersten Minute. Die bessere Version regelt den Körper still über Atemzug und Wasser, benennt die Energie als Freude und gibt dem Gespräch sofort eine Richtung. Der angekündigte Zwei-Minuten-Überblick ist außerdem ein Start, den du geübt hast.',
         },
       ],
       exercises: [
@@ -455,6 +619,48 @@ export const interviewMindset: Module = {
             'Ich habe den Umdeutungs-Satz einmal laut ausgesprochen.',
           ],
         },
+        {
+          kind: 'scenario',
+          id: 'mindset-nerves-s2',
+          situation:
+            'Sprint-Review beim Kunden, zum ersten Mal sitzt die Geschäftsführerin Frau Aydin mit im Raum. Mitten in der Vorführung merkst du, dass du immer schneller sprichst. Sie schaut auf ihr Handy, und in deinem Kopf läuft: „Das langweilt sie, das geht gerade schief."',
+          choices: [
+            {
+              text: 'Du beendest den Satz mit einem hörbaren Punkt, atmest einmal aus und fragst: „Frau Aydin, welcher Teil des Ablaufs ist für Sie am wichtigsten? Dann zeige ich den zuerst."',
+              quality: 'best',
+              feedback:
+                'Punkt, Atemzug, Frage: Du unterbrichst das Tempo und lenkst die Aufmerksamkeit von dir weg auf das, was sie braucht. Ob der Blick aufs Handy Langeweile war, weißt du nicht – die Frage klärt es, statt dass du es deutest. Und sie bekommt den Teil zu sehen, der sie interessiert.',
+            },
+            {
+              text: 'Du nimmst dir vor, ab jetzt bewusst langsamer zu sprechen, achtest genau auf dein Tempo und deine Stimme und führst die Vorführung wie geplant bis zum letzten Punkt zu Ende.',
+              quality: 'ok',
+              feedback:
+                'Langsamer zu werden ist richtig. Aber deine Aufmerksamkeit bleibt bei dir selbst, bei Tempo und Stimme, und die Deutung „Das langweilt sie" bleibt ungeprüft. Du spulst das Programm ab, ohne zu wissen, ob es sie erreicht.',
+            },
+            {
+              text: 'Du sagst: „Entschuldigung, ich bin heute etwas nervös, ich mache es lieber kurz", überspringst die beiden letzten Funktionen und gibst das Wort schnell an die Projektleitung ab.',
+              quality: 'bad',
+              feedback:
+                'Bis zu deiner Entschuldigung hatte vermutlich niemand deine Nervosität bemerkt – jetzt ist sie das Thema. Und du streichst Inhalte wegen einer Deutung, die du nicht geprüft hast. Vielleicht hat sie nur eine Terminanfrage beantwortet.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'mindset-nerves-f2',
+          task: 'Transfer auf deinen Alltag: Wähle einen Termin der kommenden Tage, vor dem du Anspannung erwartest (Demo, Workshop, Präsentation, schwieriges Telefonat) – oder einen aus den letzten Wochen, in dem du nervös warst. Benenne das Signal aus der Tabelle, das bei dir zuerst auftritt, und was dahintersteckt. Lege fest, was du davor und im Termin konkret tust und worauf du deine Aufmerksamkeit richtest.',
+          placeholder:
+            'Der Termin: …\nMein typisches Signal: …\nWas dahintersteckt: …\nDavor tue ich: …\nIm Termin tue ich: …\nMeine Fokus-Frage: …',
+          sampleSolution:
+            'Hier gibt es keine einzig richtige Lösung, denn jeder reagiert anders auf Anspannung. So kann eine vollständige Bearbeitung aussehen:\n\nDer Termin: Pre-Sales-Demo am Donnerstag vor dem Einkaufsleiter und zwei Key-Usern.\nMein typisches Signal: Ich rede schneller und fülle jede Pause mit Erklärungen.\nWas dahintersteckt: Stille nach einem Demo-Schritt fühlt sich für mich wie Ablehnung an.\nDavor tue ich: Drei Runden 4-6-Atmung im Auto und einmal laut: „Ich bin aufgeregt, weil mir dieser Kunde wichtig ist."\nIm Termin tue ich: Nach jedem Demo-Abschnitt einen Punkt setzen, zwei Sekunden warten, dann fragen: „Passt das zu Ihrem Ablauf?"\nMeine Fokus-Frage: „Welchen Schritt erledigen die Key-User heute noch von Hand?"',
+          checklist: [
+            'Ich habe einen konkreten Termin gewählt, keinen allgemeinen Vorsatz.',
+            'Mein Signal ist eine beobachtbare Reaktion (Tempo, Stimme, Gedanken), kein Urteil über mich.',
+            'Ich habe benannt, was hinter dem Signal steckt.',
+            'Meine Maßnahme ist so konkret, dass ich sie im Termin ohne Nachdenken ausführen kann.',
+            'Meine Fokus-Frage richtet sich auf das Gegenüber, nicht auf meine Wirkung.',
+          ],
+        },
       ],
     },
     {
@@ -479,6 +685,25 @@ export const interviewMindset: Module = {
           kind: 'text',
           heading: 'Stressfragen: Antworte auf den Kern, nicht auf den Ton',
           body: '„Ihre Erfahrung wirkt für die Rolle etwas dünn." „Low-Code ist doch nur Klicken." Solche Sätze sind selten persönlich gemeint. Meist sind sie ein Test: Wie reagiert diese Person, wenn ein Stakeholder sie im Workshop angreift?\n\nDrei Schritte tragen dich durch jede Provokation. Erstens: nicht verteidigen, sondern den Kern heraushören – welche berechtigte Sorge steckt hinter der Schärfe? Zweitens: die Sorge anerkennen, ohne dich kleinzumachen („Ich verstehe, dass Sie da genau hinschauen"). Drittens: mit einem Beleg antworten und das Gespräch zurück auf die Sachebene holen, am besten mit einer Rückfrage.\n\nDabei gilt: Tempo runter, Stimme ruhig. Je schärfer der Ton deines Gegenübers, desto langsamer wirst du. Wer sich rechtfertigt oder zurückschießt, hat den Test nicht bestanden – unabhängig davon, wer inhaltlich recht hat.',
+        },
+        {
+          kind: 'flow',
+          title: 'Stressfrage: drei Schritte',
+          steps: [
+            {
+              label: 'Kern heraushören',
+              text: 'Welche berechtigte Sorge steckt hinter der Schärfe?',
+            },
+            {
+              label: 'Sorge anerkennen',
+              text: '„Ich verstehe, dass Sie da genau hinschauen."',
+            },
+            {
+              label: 'Beleg und Rückfrage',
+              text: 'Ein konkretes Beispiel nennen, dann zurück auf die Sachebene fragen.',
+            },
+          ],
+          caption: 'Je schärfer der Ton deines Gegenübers, desto langsamer wirst du.',
         },
         {
           kind: 'table',
@@ -522,6 +747,46 @@ export const interviewMindset: Module = {
           body: 'Du hast geantwortet, und dein Gegenüber sagt – nichts. Schaut auf den Block, schreibt, schaut dich an. Der Reflex: nachschieben. „Also, das war natürlich nur ein Beispiel … es kommt auch immer auf den Kontext an …" Mit jedem nachgeschobenen Satz wird eine gute Antwort schwächer.\n\nSchweigen bedeutet fast immer etwas Harmloses: Jemand macht sich Notizen oder denkt über die Anschlussfrage nach. Manchmal ist es auch ein bewusster Test, ob du Stille aushältst. In beiden Fällen ist die richtige Reaktion dieselbe: Antwort mit hörbarem Punkt beenden, ruhig atmen, Blickkontakt halten, warten. Dauert es wirklich lange, bietest du Vertiefung an – mehr nicht.',
         },
         {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Nach einer Frage ist dein Kopf leer',
+              phrase: 'Gute Frage – lassen Sie mich das kurz sortieren.',
+            },
+            {
+              situation: 'Du brauchst ein paar Sekunden und willst die richtige Frage beantworten',
+              phrase: 'Sie möchten wissen, wie ich bei … vorgehe – richtig?',
+            },
+            {
+              situation: 'Mitten in der Antwort reißt der Faden',
+              phrase: 'Lassen Sie mich den Punkt noch einmal sauber fassen: …',
+            },
+            {
+              situation: 'Du weißt die Antwort nicht',
+              phrase:
+                'Das kann ich Ihnen nicht aus dem Kopf sagen. Verwandt ist …, damit arbeite ich täglich.',
+            },
+            {
+              situation: 'Eine provokante Frage oder ein abwertender Unterton',
+              phrase:
+                'Ich verstehe, dass Sie da genau hinschauen. An welcher Stelle haben Sie die größten Bedenken?',
+            },
+            {
+              situation: 'Eine frühere Antwort war ungenau',
+              phrase: 'Ich möchte meine Antwort von eben noch präzisieren: …',
+            },
+            {
+              situation: 'Nach deiner Antwort bleibt es lange still',
+              phrase: 'Soll ich an einer Stelle tiefer gehen?',
+            },
+            {
+              situation: 'Zwei Fragen auf einmal',
+              phrase: 'Ich nehme zuerst die Frage zur Integration, dann die zum Zeitplan.',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -538,12 +803,14 @@ export const interviewMindset: Module = {
             'Der Architekt sagt: „Ehrlich gesagt wirkt Ihre Erfahrung für diese Rolle etwas dünn."',
           good: '„Ich verstehe, dass Sie da genau hinschauen – die Rolle ist kritisch für Sie. Drei Jahre Mendix sind weniger, als mancher andere Kandidat mitbringt, das stimmt. Was Sie dafür bekommen: Ich habe in dieser Zeit ein Portal als Lead Developer live gebracht, inklusive SAP-Anbindung. An welcher Stelle haben Sie die größten Bedenken? Dann gehe ich dort konkret rein."',
           bad: '„Dünn? Das sehe ich völlig anders. Ich habe schließlich drei Jahre Erfahrung, und meine bisherigen Kunden waren immer sehr zufrieden mit mir – das können Sie gern nachprüfen!"',
+          note: 'Die schwache Antwort wehrt sich gegen das Wort „dünn" und beteuert, statt zu belegen. Die bessere folgt den drei Schritten: Sie erkennt die Sorge an, gibt den wahren Kern zu und liefert einen konkreten Beleg. Die Rückfrage holt das Gespräch auf die Sachebene – und der Architekt sieht nebenbei, wie du mit einem kritischen Stakeholder umgehst.',
         },
         {
           kind: 'example',
           title: 'Blackout: Mitten in der Antwort ist der Gedanke weg',
           good: '(Zwei Sekunden Pause, ein Atemzug.) „Lassen Sie mich den Punkt noch einmal sauber fassen: Entscheidend war für uns, die Schnittstelle früh zu testen. Deshalb haben wir …"',
           bad: '„Äh … also … jetzt habe ich den Faden verloren, das ist mir wirklich peinlich, sonst passiert mir das nie, Entschuldigung, ich bin heute irgendwie nicht ganz bei mir …"',
+          note: 'Der Faden ist in beiden Versionen gleich lang weg. Die Entschuldigungskette macht den Aussetzer zum Thema, die Pause mit dem Ordnungssatz lässt ihn wie Nachdenken aussehen. „Lassen Sie mich den Punkt noch einmal sauber fassen" kauft dir Zeit und führt dich zur Kernaussage zurück.',
         },
       ],
       exercises: [
@@ -693,6 +960,48 @@ export const interviewMindset: Module = {
             'Ich habe die Antwort einmal laut und bewusst langsam gesprochen.',
           ],
         },
+        {
+          kind: 'scenario',
+          id: 'mindset-pressure-s2',
+          situation:
+            'Lenkungsausschuss, du stellst den Statusbericht vor. Die Schnittstelle zum Lagersystem ist seit drei Sprints nicht fertig. Der IT-Leiter Herr Kühn unterbricht dich scharf: „Seit Wochen höre ich, es sei fast fertig. Können Sie überhaupt liefern, oder beschäftigen wir hier nur Berater?" Die Runde schaut dich an.',
+          choices: [
+            {
+              text: 'Du wirst langsamer: „Sie brauchen einen Termin, auf den Verlass ist. Stand heute: Sieben von neun Funktionen sind abgenommen, offen ist die Schnittstelle. Was müssen Sie Ende des Monats sehen?"',
+              quality: 'best',
+              feedback:
+                'Du antwortest auf den Kern, nicht auf den Ton: Hinter der Schärfe steckt die Sorge um einen verlässlichen Termin. Die erkennst du an, belegst den Stand mit Zahlen und holst das Gespräch mit der Rückfrage auf die Sachebene. Dass du dabei langsamer wirst, nimmt dem Angriff das Tempo.',
+            },
+            {
+              text: 'Du gehst auf den Ton nicht ein, bleibst freundlich und führst die Runde ruhig weiter Folie für Folie durch den Statusbericht, so wie du ihn vorbereitet hast – die Zahlen sprechen schließlich für sich.',
+              quality: 'ok',
+              feedback:
+                'Ruhig zu bleiben ist die halbe Miete. Aber seine Frage steht unbeantwortet im Raum, und alle haben sie gehört. Wer eine Provokation übergeht, wirkt, als hätte er keine Antwort – und die Sorge dahinter kommt bei der nächsten Folie wieder.',
+            },
+            {
+              text: 'Du stellst klar: „Die Verzögerung liegt nicht bei uns. Die Testdaten aus Ihrem Haus kamen drei Wochen zu spät, das steht in jedem Protokoll – und das habe ich auch mehrfach angemahnt."',
+              quality: 'bad',
+              feedback:
+                'Vielleicht stimmt jeder Satz, und trotzdem hast du den Test nicht bestanden: Du rechtfertigst dich und schiebst die Schuld vor dem ganzen Ausschuss zurück. Herr Kühn muss sich jetzt verteidigen, und über den Termin redet niemand mehr. Die verspäteten Testdaten gehören als Sachpunkt in den Bericht, nicht in den Schlagabtausch.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'mindset-pressure-f2',
+          task: 'Transfer auf deinen Alltag: Erinnere dich an einen Moment der letzten Wochen, in dem du im Projekt unter Druck geraten bist – eine scharfe Bemerkung, eine Frage ohne Antwort, ein gerissener Faden, eine hängende Demo. Schreibe auf, was gesagt wurde oder passiert ist, was dein Reflex war und welches Anliegen beim Gegenüber dahinterstand. Formuliere dann wörtlich die souveräne Reaktion.',
+          placeholder:
+            'Der Moment: …\nMein Reflex: …\nDas Anliegen dahinter: …\nSouverän wäre gewesen: „…"\nMein Satz fürs nächste Mal: „…"',
+          sampleSolution:
+            'Für deinen eigenen Moment gibt es keine einzig richtige Lösung. So kann eine vollständige Bearbeitung aussehen:\n\nDer Moment: Sprint-Review. Ein Key-User aus der Disposition sagt vor allen: „Das ist ja langsamer als unsere alte Excel-Liste."\nMein Reflex: Rechtfertigen. Ich habe drei Minuten lang erklärt, warum die Testumgebung langsamer ist als die Produktion.\nDas Anliegen dahinter: Er fürchtet, dass sein Team nach dem Go-live mehr Arbeit hat als vorher.\nSouverän wäre gewesen: „Wenn es für Ihr Team langsamer wird, haben wir das Ziel verfehlt – da schaue ich genau hin. Auf der Testumgebung lädt die Liste vier Sekunden, vor dem Go-live messen wir das auf der Produktion nach. Bei welchem Schritt hat es Sie am meisten gestört?"\nMein Satz fürs nächste Mal: „Das nehme ich ernst. Was genau hat Sie gestört?"',
+          checklist: [
+            'Ich habe einen echten Moment gewählt und wörtlich notiert, was gesagt wurde oder passiert ist.',
+            'Ich habe meinen Reflex ehrlich benannt (weiterreden, bluffen, rechtfertigen, nachschieben).',
+            'Ich habe das Anliegen hinter dem Moment formuliert, nicht nur den Ton beschrieben.',
+            'Meine neue Reaktion ist kurz und kommt ohne Entschuldigungskette und ohne Rechtfertigung aus.',
+            'Ich habe einen Satz, den ich beim nächsten Mal sofort parat habe.',
+          ],
+        },
       ],
     },
     {
@@ -702,6 +1011,30 @@ export const interviewMindset: Module = {
         {
           kind: 'text',
           body: 'Mindset ist keine Tagesform, die man hat oder nicht hat. Wer sich darauf verlässt, am Gesprächstag „gut drauf" zu sein, überlässt den wichtigsten Faktor dem Zufall. Profis – im Sport wie auf der Bühne – verlassen sich stattdessen auf Routinen: feste Abläufe, die den Kopf in den richtigen Zustand bringen, egal wie die Nacht war.\n\nDiese Lektion gibt dir drei Bausteine: die mentale Probe am Vortag, Wenn-Dann-Pläne für die kritischen Momente und einen klaren Ablauf für die letzten Minuten davor und die ersten Minuten danach.',
+        },
+        {
+          kind: 'flow',
+          title: 'Die Routine im Überblick',
+          steps: [
+            {
+              label: 'Am Vortag',
+              text: 'Ablauf im Kopf durchspielen, erste Minute und Storys laut üben.',
+            },
+            {
+              label: 'Am Vorabend',
+              text: 'Belegliste lesen, Wenn-Dann-Pläne notieren, rechtzeitig schlafen.',
+            },
+            {
+              label: 'Kurz davor',
+              text: 'Nichts Neues lernen, bewegen, atmen, ersten Satz laut sprechen.',
+            },
+            {
+              label: 'Direkt danach',
+              text: 'Zehn Minuten Debrief, ein Learning mitnehmen.',
+            },
+          ],
+          caption:
+            'Vier feste Stationen. Die Tabelle weiter unten zeigt, was an jeder Station zu tun ist und warum.',
         },
         {
           kind: 'text',
@@ -760,6 +1093,44 @@ export const interviewMindset: Module = {
           body: 'Eine Absage sagt: dieses Profil, für dieses Projekt, zu diesem Zeitpunkt, im Vergleich zu genau diesen anderen Kandidaten. Sie sagt nicht: Du bist nicht gut genug. Der Unterschied klingt klein, entscheidet aber darüber, wie du ins nächste Gespräch gehst.\n\nDie Routine danach ist kurz: Debrief machen, einmal nach dem ausschlaggebenden Punkt fragen (siehe Lektion „Verhaltens-No-Gos"), genau ein Learning mitnehmen – und abhaken. Nicht zehn Baustellen aufmachen, sondern eine.\n\nDer beste Schutz gegen Bedürftigkeit ist übrigens kein Gedanke, sondern eine Tatsache: mehrere Gespräche parallel. Wer Alternativen hat, tritt gelassener auf, verhandelt besser und verkraftet eine Absage leichter – dieselbe Logik wie die BATNA in der Verhandlung. Und auch nach einer Zusage lohnt der Debrief: Was hat funktioniert? Das ist dein Rezept für das nächste Mal.',
         },
         {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Dein Wenn-Dann-Plan für den leeren Kopf',
+              phrase: 'Wenn mein Kopf leer ist, dann atme ich aus und spiegele die Frage zurück.',
+            },
+            {
+              situation: 'Dein Wenn-Dann-Plan gegen zu lange Antworten',
+              phrase:
+                'Wenn ich merke, dass ich zu lange rede, dann setze ich einen Punkt und gebe den Ball zurück.',
+            },
+            {
+              situation: 'Du legst vor dem Gespräch dein Prozessziel fest',
+              phrase:
+                'Ich erzähle zwei Storys sauber nach STAR und halte nach jeder Antwort die Pause aus.',
+            },
+            {
+              situation: 'Zwei Minuten vor dem Start, zu dir selbst',
+              phrase: 'Was will ich über dieses Projekt erfahren?',
+            },
+            {
+              situation: 'Am Ende des Gesprächs',
+              phrase: 'Wie geht es bei Ihnen jetzt weiter, und bis wann höre ich von Ihnen?',
+            },
+            {
+              situation: 'Nach einer Absage, an den Vermittler',
+              phrase:
+                'Danke für die Rückmeldung. Was war für den Kunden der ausschlaggebende Punkt?',
+            },
+            {
+              situation: 'Nach einer Absage, zu dir selbst',
+              phrase:
+                'Dieses Profil, dieses Projekt, dieser Zeitpunkt. Welches eine Learning nehme ich mit?',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -776,6 +1147,7 @@ export const interviewMindset: Module = {
           title: 'Selbstgespräch nach einer Absage',
           good: '„Das Gespräch war solide: Vorstellung und Projekt-Story saßen, bei der Integrationsfrage war ich zu vage. Laut Vermittler hat sich der Kunde für jemanden mit Branchenerfahrung entschieden – das lag nicht in meiner Hand. Für das nächste Mal bereite ich die Integrations-Story mit Zahlen vor. Donnerstag ist das nächste Gespräch."',
           bad: '„Ich wusste es. Die Integrationsfrage hat alles ruiniert, für solche Rollen bin ich einfach nicht gut genug. Beim nächsten Kunden läuft das wahrscheinlich genauso."',
+          note: 'Das schwache Selbstgespräch macht aus der Absage ein Urteil über die Person und sagt gleich das nächste Scheitern voraus. Das bessere trennt, was in deiner Hand lag (die vage Integrationsantwort), von dem, was nicht in deiner Hand lag (die Branchenerfahrung des anderen Kandidaten). Es zieht genau ein Learning und schaut auf den nächsten Termin.',
         },
       ],
       exercises: [
@@ -919,6 +1291,48 @@ export const interviewMindset: Module = {
             'Meine Zehn-Minuten-Routine enthält etwas für den Körper (Bewegung, Atmung) und etwas für den Start (erster Satz).',
             'In der Routine steht nichts, was neues Wissen erfordert.',
             'Meine Prozessziele liegen vollständig in meiner Hand und lassen sich nach dem Gespräch mit Ja oder Nein beantworten.',
+          ],
+        },
+        {
+          kind: 'scenario',
+          id: 'mindset-routine-s2',
+          situation:
+            'Morgen um 10 Uhr stellst du im Lenkungsausschuss die Go-live-Empfehlung vor. Es ist 17 Uhr am Vortag, die Folien sind fertig. Du rechnest mit einer unangenehmen Nachfrage des kaufmännischen Leiters zu den Mehrkosten der letzten zwei Sprints. Wie nutzt du den restlichen Tag?',
+          choices: [
+            {
+              text: 'Du sprichst Einstieg und Kernaussage einmal laut, spielst die Mehrkosten-Frage samt ruhiger Antwort durch, schreibst zwei Wenn-Dann-Pläne auf und machst dann Feierabend.',
+              quality: 'best',
+              feedback:
+                'Das ist die Routine aus der Lektion, übertragen auf den Projektalltag: laut üben statt still durchdenken, den schwierigen Moment vorab durchspielen, Entscheidungen für den Ernstfall schriftlich treffen – und ausgeschlafen ankommen.',
+            },
+            {
+              text: 'Du gehst die Folien im Kopf noch zweimal durch, malst dir aus, wie der Ausschuss am Ende zustimmt und der Go-live beschlossen wird, und gehst danach früh schlafen.',
+              quality: 'ok',
+              feedback:
+                'Der Schlaf ist richtig. Aber still im Kopf klingt jeder Vortrag flüssig, und das Bild vom zustimmenden Ausschuss bereitet dich auf keine einzige Frage vor. Die Mehrkosten-Frage trifft dich morgen unvorbereitet.',
+            },
+            {
+              text: 'Du baust bis kurz vor Mitternacht fünf zusätzliche Backup-Folien mit Detailzahlen, damit du morgen auf jede denkbare Nachfrage aus der Runde eine fertige Folie hast.',
+              quality: 'bad',
+              feedback:
+                'Eine Backup-Folie zu den Mehrkosten wäre sinnvoll, denn diese Frage erwartest du. Fünf Folien für alle denkbaren Fragen folgen der Illusion, lückenlos sein zu können. Du kommst müde an, und die eine Frage, die sicher kommt, hast du nie laut beantwortet.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'mindset-routine-f2',
+          task: 'Transfer auf deinen Alltag: Die Routine wirkt nicht nur vor Interviews. Mach den Zehn-Minuten-Debrief für einen wichtigen Termin der letzten Wochen (Workshop, Demo, Lenkungsausschuss, schwieriger Jour fixe): drei Dinge, die gut liefen, eine Sache fürs nächste Mal, offene Punkte. Trenne, was in deiner Hand lag und was nicht. Leite daraus einen Wenn-Dann-Plan und ein Prozessziel für den nächsten Termin dieser Art ab.',
+          placeholder:
+            'Der Termin: …\n\nGut lief:\n1. …\n2. …\n3. …\nFürs nächste Mal: …\nOffene Punkte: …\nNicht in meiner Hand: …\n\nMein Wenn-Dann-Plan: Wenn …, dann …\nMein Prozessziel: …',
+          sampleSolution:
+            'Für deinen eigenen Termin gibt es keine einzig richtige Lösung. So kann ein vollständiger Debrief aussehen:\n\nDer Termin: Anforderungs-Workshop am Dienstag mit sechs Key-Usern aus der Disposition.\n\nGut lief:\n1. Der Einstieg mit dem heutigen Ablauf am Whiteboard – alle waren sofort im Thema.\n2. Ich habe jede Anforderung in einem Satz zusammengefasst und bestätigen lassen.\n3. Am Ende standen elf priorisierte Anforderungen im Backlog.\nFürs nächste Mal: Die Diskussion über das Etikettenformat lief zwanzig Minuten, ich habe sie zu spät geparkt.\nOffene Punkte: Wer gibt Stammdatenänderungen frei? Die Teamleitung antwortet bis Freitag.\nNicht in meiner Hand: Zwei Key-User haben am Morgen abgesagt.\n\nMein Wenn-Dann-Plan: Wenn eine Diskussion länger als fünf Minuten um ein Detail kreist, dann schreibe ich es in den Themenspeicher und frage: „Können wir das dort parken?"\nMein Prozessziel: Ich halte die Zeiten der Agenda ein, und am Ende hat jeder offene Punkt einen Namen und ein Datum.',
+          checklist: [
+            'Ich habe einen echten Termin gewählt und drei konkrete Dinge notiert, die gut liefen.',
+            'Ich habe genau eine Sache fürs nächste Mal benannt, nicht zehn.',
+            'Ich habe getrennt, was in meiner Hand lag und was nicht.',
+            'Mein Wenn-Dann-Plan hat einen konkreten Auslöser und eine konkrete Handlung oder Formulierung.',
+            'Mein Prozessziel lässt sich nach dem nächsten Termin mit Ja oder Nein beantworten.',
           ],
         },
       ],

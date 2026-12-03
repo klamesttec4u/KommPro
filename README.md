@@ -5,7 +5,8 @@ A learning app for business communication and presentation skills (German conten
 ## Features
 
 - **18 learning modules** in three tracks: communication (basics, listening, feedback, written communication, meetings, conflict, negotiation, salary negotiation with your own employer — from the meeting-request email through preparation and the conversation to the follow-up), presentation (structure, storytelling, rhetoric, speech delivery, body language, slide design), and IT consulting (qualification-interview preparation for a consultant/Mendix-developer role with pre-sales and workshop duties, sales psychology, the biggest interview pitfalls in content, language, and behavior, plus an interview-mindset module on inner stance, nerves, pressure, and routines)
-- **Guided lessons**: readable theory (key-point boxes, good/bad examples, tables) followed by a guided exercise run
+- **Guided lessons**: readable theory (key-point boxes, good/bad examples with a note on why the better version works, tables, ready-to-use phrases, diagrams) followed by a guided exercise run
+- **Diagrams as content blocks**: message square, iceberg, pyramid principle, negotiation range (ZOPA), step flow, four-field matrix, escalation stairs, and before/after slide mock-ups — all drawn from typed data, responsive, with dark mode
 - **Three exercise types**: quizzes with explanations, scenario exercises with rated choices, and free-text tasks with sample solutions and self-assessment checklists
 - **Training center**: interview trainer (four question sets incl. technical Mendix and pressure questions, a mixed random interview, probing follow-ups, optional local recording, and a "weak spots" round driven by remembered self-assessments), pitch timer with reflection checklists, and an impulse-word drill for spontaneous speaking
 - **Interview dossier**: empty fill-in pages for the learner's own material — a reusable profile (SEAT pitch, STAR stories, evidence list, standard answers, if-then plans) and one prep sheet per interview (research, requirement-to-evidence matrix, questions, terms, checklist, debrief), printable
@@ -48,3 +49,19 @@ src/
 ```
 
 Content lives in `src/data/modules/` as typed TypeScript files — adding a module means adding one file and registering it in `src/data/modules/index.ts`.
+
+## Lesson standard
+
+Every lesson follows the same build-up; `basics-four-sides` in `01-communication-basics.ts` is the reference:
+
+1. An opening situation from working life in which the topic goes wrong
+2. The model or core idea, with a diagram where a picture explains it better
+3. Typical mistakes: how to recognise them in yourself, and the remedy
+4. Three to five good/bad examples, each with a `note`
+5. A short procedure for the moment itself
+6. A `phrases` block ("Sätze zum Mitnehmen")
+7. A `keypoints` block as the last block
+
+Exercises end with a scenario from customer work and a transfer task that applies the lesson to a situation of the learner's own. Exercise ids are never changed: progress and saved answers are stored under them.
+
+Block kinds are defined in `src/types/content.ts` (`TheoryBlock`) and rendered in `src/features/modules/components/theory/`.

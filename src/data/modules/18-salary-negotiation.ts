@@ -13,12 +13,29 @@ export const salaryNegotiation: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Jahresgespräch im Januar: verdient, aber zu spät',
+          body: 'Mitte Januar, Jahresgespräch. Seit dem Go-live des Kundenportals im Oktober wartest du auf diesen Termin. In den letzten fünf Minuten sprichst du dein Gehalt an. Deine Teamleiterin Carola nickt: „Verdient hättest du es. Aber mein Budget für dieses Jahr habe ich im November abgegeben. Lass uns im Herbst noch mal reden."\n\nCarola hat nicht Nein zu deiner Leistung gesagt, sondern zu deinem Zeitpunkt. Im Oktober, kurz nach dem Go-live und vor ihrer Planung, hätte sie dich noch einplanen können. Jetzt wartest du ein weiteres Jahr.',
+        },
+        {
+          kind: 'text',
           body: 'Die meisten Gehaltsgespräche gehen nicht im Gespräch verloren, sondern davor: Sie finden zum falschen Zeitpunkt statt, werden zwischen Tür und Angel angestoßen oder kommen für die Führungskraft so überraschend, dass sie nur noch abwehren kann. Wer mehr Gehalt will, verhandelt nicht nur über eine Zahl – er gestaltet einen kleinen Prozess: Zeitpunkt wählen, Termin anfragen, vorbereiten, führen, nachfassen.\n\nDiese Lektion behandelt den ersten Schritt: Wann ist der richtige Moment, und wie bittest du so um einen Termin, dass deine Führungskraft vorbereitet und gesprächsbereit ins Meeting kommt – statt überrumpelt und in Verteidigungshaltung?',
         },
         {
           kind: 'text',
           heading: 'Der richtige Zeitpunkt: Budgetzyklus schlägt Bauchgefühl',
           body: 'Gehaltserhöhungen werden in den meisten Unternehmen nicht spontan entschieden, sondern in Budgetrunden geplant. Deine Führungskraft kann im Gespräch selten allein zusagen – sie muss deine Erhöhung in ihrem Personalbudget unterbringen oder bei der nächsten Ebene durchsetzen. Ist das Budget für das kommende Jahr bereits verteilt, kann sie oft schlicht nicht mehr. Frag deshalb vorher nach (oder beobachte), wann bei euch geplant wird – häufig im Herbst für das Folgejahr. Dein Gespräch sollte davor liegen, idealerweise zwei bis drei Monate.\n\nZusätzlich gibt es gute und schlechte Anlässe. Gut: kurz nach einem sichtbaren Erfolg (Projekt live, Kunde gewonnen, Audit bestanden), wenn du nachweislich mehr Verantwortung übernommen hast als bei deiner letzten Gehaltsanpassung, oder ein Jahr nach der letzten Erhöhung. Schlecht: mitten in einer Krise des Teams, direkt nach einem Fehler, am Freitagnachmittag vor dem Urlaub der Führungskraft – oder nach Bekanntgabe eines Sparprogramms.\n\nGibt es bei euch ein jährliches Mitarbeitergespräch, ist es oft nicht der beste Ort für die Gehaltsforderung: Dort geht es um Rückblick, Ziele und Entwicklung, die Zeit ist knapp, und das Budget ist häufig schon verplant. Besser: das Gehalt im Jahresgespräch ankündigen und einen eigenen Termin vereinbaren – oder es ein paar Wochen vorher separat ansprechen.',
+        },
+        {
+          kind: 'flow',
+          title: 'Dein Gespräch im Budgetjahr',
+          steps: [
+            { label: 'Anlass', text: 'Sichtbarer Erfolg oder mehr Verantwortung.' },
+            { label: 'Termin-Mail', text: 'Anlass nennen, Termin vorschlagen, keine Zahl.' },
+            { label: 'Gehaltsgespräch', text: 'Zwei bis drei Monate vor der Budgetplanung.' },
+            { label: 'Budgetplanung', text: 'Die Führungskraft plant deine Erhöhung ein.' },
+          ],
+          caption:
+            'Die Reihenfolge entscheidet: Wer erst nach der Budgetplanung fragt, wartet meist bis zur nächsten Runde.',
         },
         {
           kind: 'table',
@@ -62,6 +79,46 @@ export const salaryNegotiation: Module = {
           body: 'Bitte um einen eigenen Termin – nicht im Jour fixe zwischen zwei Projektpunkten. Am besten schriftlich, per Mail oder als Kalendereinladung mit kurzer Nachricht. Die Mail hat genau eine Aufgabe: Deine Führungskraft soll wissen, worum es geht, damit sie sich vorbereiten kann (zum Beispiel Budgetrahmen klären, mit HR sprechen). Wer den Anlass verschweigt („Hast du mal 30 Minuten?"), erzeugt Rätselraten oder Sorge – und die Führungskraft sitzt unvorbereitet im Gespräch und kann nur vertagen.\n\nVier Bausteine reichen: (1) Anlass klar benennen – „meine Gehaltsentwicklung" oder „meine Vergütung". (2) Einen kurzen positiven Rahmen setzen – du sprichst als jemand, der gern hier arbeitet und mehr Verantwortung übernommen hat. (3) Zeitrahmen und Form vorschlagen – 30 bis 45 Minuten, persönlich oder per Video, nicht zwischen zwei Terminen. (4) Kein konkreter Betrag, keine Argumente, keine Drohung. Die Zahl und die Begründung gehören ins Gespräch, wo du sie erläutern und auf Rückfragen reagieren kannst. In der Mail würde eine Zahl nur einen Anker setzen, gegen den sich die Führungskraft vorab innerlich positioniert.\n\nDer Betreff ist nüchtern und eindeutig: „Termin: Gespräch zu meiner Gehaltsentwicklung". Keine Floskeln wie „Kurze Frage" und kein Drama wie „Dringend – Zukunft im Unternehmen".',
         },
         {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Du willst wissen, wann bei euch geplant wird',
+              phrase: 'Wann geht ihr eigentlich in die Budgetplanung fürs nächste Jahr?',
+            },
+            {
+              situation: 'Du kündigst das Thema am Ende eines Jour fixe an',
+              phrase:
+                'Ein Punkt noch, der nicht in den Jour fixe gehört: Ich möchte mit dir über mein Gehalt sprechen und schicke dir dafür eine Einladung.',
+            },
+            {
+              situation: 'Die Führungskraft will es sofort klären („Schieß los")',
+              phrase:
+                'Danke, aber dafür möchte ich mir mehr Zeit nehmen als zehn Minuten. Passt dir nächste Woche?',
+            },
+            {
+              situation: 'Im Jahresgespräch: ankündigen statt nebenbei verhandeln',
+              phrase:
+                'Mein Gehalt möchte ich heute nicht nebenbei besprechen. Können wir dafür in den nächsten Wochen einen eigenen Termin machen?',
+            },
+            {
+              situation: 'Die Führungskraft fragt vorab nach deiner Zahl',
+              phrase:
+                'Die Zahl bringe ich mit, zusammen mit der Begründung. Dann können wir direkt darüber sprechen.',
+            },
+            {
+              situation: 'Die Führungskraft steckt gerade in einer Projektkrise',
+              phrase:
+                'Ich sehe, dass diese Woche das Projekt vorgeht. Deshalb schlage ich einen Termin in der Woche danach vor.',
+            },
+            {
+              situation: 'Auf deine Mail kommt eine Woche lang keine Antwort',
+              phrase:
+                'Ich hatte dir letzte Woche wegen eines Termins zu meiner Gehaltsentwicklung geschrieben. Wann passt es dir?',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -77,12 +134,14 @@ export const salaryNegotiation: Module = {
           title: 'Die Mail um einen Termin',
           bad: 'Betreff: Kurze Frage\n\nHi Markus,\n\nhast du die Tage mal ein paar Minuten? Muss was mit dir besprechen, ist mir echt wichtig. Ehrlich gesagt bin ich mit meinem Gehalt schon länger nicht mehr zufrieden, andere Firmen zahlen für meinen Job locker 10.000 € mehr. Ich hätte gern 72.000 €, sonst muss ich mir überlegen, wie es weitergeht.\n\nLG',
           good: 'Betreff: Termin: Gespräch zu meiner Gehaltsentwicklung\n\nHallo Markus,\n\nim letzten Jahr hat sich meine Rolle deutlich weiterentwickelt – unter anderem durch die technische Leitung im Portalprojekt und die Betreuung der beiden neuen Kolleginnen. Darüber und über meine Gehaltsentwicklung würde ich gern in Ruhe mit dir sprechen.\n\nPasst dir ein Termin von etwa 45 Minuten in den nächsten zwei Wochen, gern persönlich im Büro? Ich schicke dir gern eine Einladung, wenn du mir ein, zwei Slots nennst.\n\nViele Grüße\nJana',
+          note: 'Die erste Mail verschweigt im Betreff den Anlass und liefert dann Zahl, Vergleich und Drohung auf einmal. Markus hat seine Antwort im Kopf, bevor das Gespräch begonnen hat. Die zweite nennt nur Anlass, Rahmen und Terminvorschlag; alles andere bleibt für das Gespräch.',
         },
         {
           kind: 'example',
           title: 'Das Thema ansprechen, wenn ihr euch ohnehin seht',
           bad: '(Auf dem Weg aus dem Teammeeting) „Ach, übrigens, wo ich dich gerade sehe – können wir mal über mein Gehalt reden? Ich finde, da müsste echt mal was passieren."',
           good: '(Am Ende des Jour fixe, wenn die Projektpunkte durch sind) „Ich habe noch ein Anliegen, für das ich gern einen eigenen Termin hätte: Ich möchte mit dir über meine Gehaltsentwicklung sprechen. Ich schicke dir heute eine Einladung für nächste Woche – ist das okay?"',
+          note: 'Auf dem Flur kann Markus nur ausweichen. Die zweite Fassung verhandelt nichts, sie kündigt an: Thema benannt, eigener Termin, Einladung folgt. Markus weiß, was kommt, und kann sich vorbereiten.',
         },
       ],
       exercises: [
@@ -216,6 +275,32 @@ export const salaryNegotiation: Module = {
           ],
         },
         {
+          kind: 'scenario',
+          id: 'salary-timing-request-s2',
+          situation:
+            'Vor zwei Wochen ist das Wartungsportal bei deinem Kunden live gegangen; im Lenkungsausschuss hat dich die Projektleiterin des Kunden namentlich gelobt. Die Budgetplanung deiner Firma beginnt in zwei Monaten. Seit Montag eskaliert allerdings ein anderes Projekt deiner Teamleiterin, sie hängt bis Ende nächster Woche in Krisenrunden. Was machst du?',
+          choices: [
+            {
+              text: 'Du wartest ab, bis das andere Projekt wieder ruhig läuft, und sprichst sie dann bei passender Gelegenheit auf dein Gehalt an.',
+              quality: 'ok',
+              feedback:
+                'Rücksicht auf die Krise ist richtig. Aber „bei passender Gelegenheit" hat kein Datum: Der Erfolg verblasst, die Planung rückt näher, und nach der einen Krise kommt oft die nächste. Melde das Thema jetzt an und lege den Termin nach hinten.',
+            },
+            {
+              text: 'Du schickst heute die Termin-Mail mit klarem Betreff und schlägst einen Termin in der Woche nach den Krisenrunden vor.',
+              quality: 'best',
+              feedback:
+                'Anlass und Budgetzyklus sprechen für jetzt, die Krise spricht gegen diese Woche. Die Mail löst beides: Das Thema ist rechtzeitig angemeldet, und das Gespräch liegt in einer Woche, in der deine Teamleiterin den Kopf dafür frei hat.',
+            },
+            {
+              text: 'Du schreibst ihr zwischen zwei Krisenrunden im Chat, ob sie heute noch kurz zehn Minuten für dein Gehalt übrig hat.',
+              quality: 'bad',
+              feedback:
+                'Falscher Kanal, falscher Moment: Im Krisenmodus kann sie nur abwehren, und zehn Minuten reichen für das Thema ohnehin nicht. Ein schnelles „Gerade ganz schlecht" hängt deinem Anliegen danach an.',
+            },
+          ],
+        },
+        {
           kind: 'freetext',
           id: 'salary-timing-request-f1',
           task: 'Schreibe die Mail, mit der du deine Führungskraft um ein Gehaltsgespräch bittest. Achte auf einen klaren Betreff, den benannten Anlass, einen kurzen positiven Rahmen und einen Vorschlag zu Dauer und Form – ohne konkrete Zahl.',
@@ -238,12 +323,17 @@ export const salaryNegotiation: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Eine Gegenfrage, auf die du keine Antwort hast',
+          body: 'Du sitzt im Gehaltsgespräch und sagst, dass du nach dem Jahr im Kundenprojekt mehr verdienen möchtest. Dein Bereichsleiter Henrik beugt sich vor: „Verstehe ich. Was stellst du dir vor, und womit soll ich das bei der Geschäftsführung begründen?" Du nennst „so zehn Prozent" und zählst auf, was alles los war: Workshops, Go-live, lange Abende. Henrik schreibt nichts mit. „Ich nehme es mal mit."\n\nHenrik war nicht gegen dich. Ihm fehlte das Material: eine Zahl, die sich aus dem Markt begründen lässt, und zwei, drei Ergebnisse, die er eine Ebene höher weitergeben kann. Beides entsteht nicht im Gespräch, sondern am Schreibtisch davor.',
+        },
+        {
+          kind: 'text',
           body: 'Im Gehaltsgespräch gewinnt selten, wer am geschicktesten redet – sondern wer am besten vorbereitet ist. Deine Führungskraft muss deine Erhöhung oft gegenüber der nächsten Ebene oder HR begründen. Je besser deine Argumente, desto leichter machst du ihr diese Aufgabe: Du lieferst ihr die Munition, mit der sie für dich kämpfen kann.\n\nDie Vorbereitung hat vier Teile: deinen Marktwert kennen, deine Leistungsbilanz belegen, drei Zahlen festlegen – und dir überlegen, was du tust, wenn es kein Ja gibt.',
         },
         {
           kind: 'text',
           heading: 'Teil 1: Marktwert recherchieren – objektive Kriterien statt Bauchgefühl',
-          body: '„Ich finde, ich verdiene zu wenig" ist ein Gefühl. „Für meine Rolle mit fünf Jahren Erfahrung in unserer Region liegt das Marktgehalt laut drei Quellen zwischen 68.000 und 76.000 Euro" ist ein Argument. Das ist das Harvard-Prinzip der objektiven Kriterien angewandt auf dein Gehalt.\n\nGute Quellen sind Gehaltsreports und Gehaltsvergleichsportale (zum Beispiel von Jobbörsen und Bewertungsplattformen), der Entgeltatlas der Bundesagentur für Arbeit, Tarifverträge deiner Branche, Stellenanzeigen mit Gehaltsangabe für vergleichbare Rollen sowie Gespräche im Netzwerk oder mit Recruitern. Nutze mehrere Quellen und achte auf Vergleichbarkeit: gleiche Rolle, ähnliche Erfahrung, Region, Unternehmensgröße und Branche.\n\nIn Deutschland gibt es zudem einen gesetzlichen Hebel: Nach dem Entgelttransparenzgesetz können Beschäftigte in Betrieben mit mehr als 200 Mitarbeitenden Auskunft darüber verlangen, wie Kolleginnen und Kollegen des jeweils anderen Geschlechts in vergleichbarer Tätigkeit bezahlt werden (als Median). Die EU-Entgelttransparenzrichtlinie, die in nationales Recht umgesetzt werden muss, baut diese Rechte weiter aus. Prüfe, was in deinem Unternehmen aktuell gilt – oft hilft der Betriebsrat oder HR weiter.',
+          body: '„Ich finde, ich verdiene zu wenig" ist ein Gefühl. „Für meine Rolle mit fünf Jahren Erfahrung in unserer Region liegt das Marktgehalt laut drei Quellen zwischen 68.000 und 76.000 Euro" ist ein Argument. Das ist das Harvard-Prinzip der objektiven Kriterien angewandt auf dein Gehalt.\n\nGute Quellen sind Gehaltsreports und Gehaltsvergleichsportale (zum Beispiel von Jobbörsen und Bewertungsplattformen), der Entgeltatlas der Bundesagentur für Arbeit, Tarifverträge deiner Branche, Stellenanzeigen mit Gehaltsangabe für vergleichbare Rollen sowie Gespräche im Netzwerk oder mit Recruitern. Nutze mehrere Quellen und achte auf Vergleichbarkeit: gleiche Rolle, ähnliche Erfahrung, Region, Unternehmensgröße und Branche.\n\nIn Deutschland gibt es zudem einen gesetzlichen Hebel: Nach dem Entgelttransparenzgesetz können Beschäftigte in Betrieben mit mehr als 200 Mitarbeitenden Auskunft darüber verlangen, wie Kolleginnen und Kollegen des jeweils anderen Geschlechts in vergleichbarer Tätigkeit bezahlt werden (als Median). Die EU-Entgelttransparenzrichtlinie, die bis Juni 2026 in nationales Recht umzusetzen war, baut diese Rechte weiter aus. Prüfe, was in deinem Unternehmen aktuell gilt – oft hilft der Betriebsrat oder HR weiter.',
         },
         {
           kind: 'text',
@@ -318,9 +408,62 @@ export const salaryNegotiation: Module = {
           body: 'Gehe nie mit nur einer Zahl ins Gespräch. Richard McMunn rät in seinem Tutorial zur Gehaltsfrage, vor dem Gespräch das Durchschnittsgehalt für die Position zu kennen und zwei Zahlen festzulegen: das Gehalt, das du anstrebst, und das Minimum, das du akzeptieren würdest. Für die Verhandlung mit dem eigenen Arbeitgeber kommt eine dritte Zahl dazu – die Forderung, mit der du einsteigst. Lege alle drei vorher schriftlich fest, immer als Bruttojahresgehalt, damit es keine Missverständnisse über Monatsgehälter, Urlaubs- und Weihnachtsgeld gibt.\n\nDie Forderung ist dein Anker: ambitioniert, aber mit deinen Marktdaten begründbar, typischerweise im oberen Bereich deiner Recherche. Das Ziel ist das Ergebnis, mit dem du zufrieden wärst. Die Untergrenze ist der Wert, unter dem du das Angebot als nicht ausreichend ansiehst – und dann über Alternativen sprichst oder vertagst.\n\nZur Orientierung: Ohne Rollenwechsel bewegen sich Erhöhungen häufig im einstelligen Prozentbereich; mit deutlich mehr Verantwortung oder einem klaren Marktrückstand kann auch mehr begründbar sein. Entscheidend ist nicht die Prozentzahl, sondern deine Begründung. Rechne außerdem grob aus, was netto ankommt – damit du im Gespräch nicht überrascht bist.',
         },
         {
+          kind: 'zopa',
+          title: 'Deine drei Zahlen und der Einigungsbereich',
+          scale: { min: 62000, max: 76000, unit: '€' },
+          parties: [
+            { label: 'Du', goal: 70000, walkAway: 68000 },
+            { label: 'Führungskraft', goal: 66000, walkAway: 71000 },
+          ],
+          caption:
+            'Beispiel mit den Zahlen dieser Lektion: Untergrenze 68.000 €, Ziel 70.000 €, Forderung 73.500 €. Die Werte der Führungskraft sind angenommen, im echten Gespräch kennst du sie nicht. Der Einigungsbereich (ZOPA, Zone of Possible Agreement) liegt zwischen deiner Untergrenze und dem, was die Führungskraft höchstens geben kann. Deine Forderung liegt bewusst darüber: Von dort bewegst du dich auf dein Ziel zu, statt bei ihm anzufangen.',
+        },
+        {
           kind: 'text',
           heading: 'Teil 4: Plan B und Alternativpaket',
           body: 'Was tust du, wenn deine Führungskraft kein oder nur ein kleines Plus anbieten kann? Wer darauf keine Antwort hat, nimmt entweder enttäuscht alles an oder reagiert verletzt. Das Konzept dahinter kennst du aus dem Modul Verhandeln: die BATNA, deine beste Alternative. Intern kann das bedeuten: ein Termin in sechs Monaten mit klaren Kriterien. Extern: ein anderes Jobangebot – aber nur, wenn es real ist und du es auch annehmen würdest.\n\nLege dir außerdem ein Alternativpaket zurecht. Wenn das Grundgehalt gedeckelt ist, gibt es oft Spielraum bei anderen Bausteinen: Einmalzahlung oder Bonus, Weiterbildung oder Zertifizierung, betriebliche Altersvorsorge, Jobrad oder Jobticket, zusätzliche Urlaubstage, mobiles Arbeiten, ein neuer Titel oder eine neue Rolle – und ein fester Termin für die nächste Gehaltsüberprüfung. Priorisiere vorher: Was ist dir davon wirklich etwas wert?',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Du fragst im Netzwerk oder bei einem Recruiter nach Marktdaten',
+              phrase:
+                'In welcher Spanne liegen Rollen wie meine bei euch gerade, mit fünf Jahren Erfahrung?',
+            },
+            {
+              situation:
+                'Nach dem Go-live: Du bittest den Kunden um einen Beleg für deinen Erfolgsordner',
+              phrase:
+                'Würden Sie mir in zwei, drei Sätzen schreiben, was sich durch das Portal bei Ihnen verändert hat? Das möchte ich gern für meine Unterlagen festhalten.',
+            },
+            {
+              situation: 'Du fragst HR oder den Betriebsrat nach dem Auskunftsanspruch',
+              phrase:
+                'Wie läuft bei uns die Auskunft nach dem Entgelttransparenzgesetz, und an wen wende ich mich?',
+            },
+            {
+              situation: 'Du nennst im Gespräch deinen Marktwert',
+              phrase:
+                'Für meine Rolle liegen die Gehälter laut drei Quellen zwischen 68.000 und 76.000 Euro.',
+            },
+            {
+              situation: 'Du trägst einen Leistungsbeleg vor',
+              phrase:
+                'Seit ich die Workshops leite, gibt es rund ein Drittel weniger Nachbesserungen nach der Abnahme.',
+            },
+            {
+              situation: 'Dein T-Satz als Brücke zur Forderung',
+              phrase:
+                'Ich übernehme Verantwortung, bevor sie verteilt wird. Diese Rolle möchte ich auch im Gehalt abgebildet sehen.',
+            },
+            {
+              situation: 'Das Angebot liegt unter deiner Untergrenze',
+              phrase:
+                'Das liegt unter dem, was ich für angemessen halte. Lass uns schauen, welche anderen Bausteine möglich sind.',
+            },
+          ],
         },
         {
           kind: 'keypoints',
@@ -339,12 +482,14 @@ export const salaryNegotiation: Module = {
           title: 'Ein Leistungsbeleg für das Gespräch',
           bad: '„Ich habe mich im letzten Jahr wirklich reingehängt, war immer da, wenn es brannte, und habe auch viele Überstunden gemacht. Ich glaube, das hat jeder gemerkt."',
           good: '„Im Frühjahr drohte das Kundenportal den Go-live zu verfehlen. Ich habe die Testautomatisierung aufgesetzt und die Abstimmung mit der Fachseite übernommen. Ergebnis: Wir sind pünktlich live gegangen, die Fehlermeldungen in den ersten drei Monaten lagen rund 40 Prozent unter dem letzten Release."',
+          note: 'Die erste Fassung beschreibt Einsatz, die zweite ein Ergebnis. „Reingehängt" kann die Führungskraft nicht weitergeben, „pünktlich live, 40 Prozent weniger Fehlermeldungen" schon. Der Aufbau folgt STAR: Lage, eigener Beitrag, Ergebnis.',
         },
         {
           kind: 'example',
           title: 'Die eigenen Zahlen vorbereiten',
           bad: '„Ich gehe einfach mal rein und schaue, was er anbietet. Irgendwas um die zehn Prozent wäre schön – oder halt so viel wie möglich."',
           good: 'Aktuell: 64.000 € brutto/Jahr. Marktspanne für meine Rolle (3 Quellen): 68.000–76.000 €.\nForderung: 73.500 € · Ziel: 70.000 € · Untergrenze: 68.000 €.\nWenn darunter: Einmalzahlung + Zertifizierung + Überprüfung in 6 Monaten mit klaren Kriterien.',
+          note: 'Wer ohne Zahlen hineingeht, nimmt das erste Angebot als Maßstab. Mit Forderung, Ziel und Untergrenze weißt du bei jedem Gegenangebot sofort, wo du stehst, und was du ansprichst, wenn es darunter bleibt.',
         },
       ],
       exercises: [
@@ -502,6 +647,32 @@ export const salaryNegotiation: Module = {
           ],
         },
         {
+          kind: 'scenario',
+          id: 'salary-preparation-s2',
+          situation:
+            'Du warst das ganze Jahr im Kundenprojekt, deine Führungskraft hat dich nur im monatlichen Jour fixe gesehen. Für die Leistungsbilanz hast du drei Dinge in der Hand: eine Dankes-Mail der Projektleiterin des Kunden, eine Zahl aus dem Statusbericht (die Bearbeitungszeit je Auftrag ist von neun auf vier Tage gesunken) und rund 80 Überstunden rund um den Go-live. Was stellst du in den Mittelpunkt?',
+          choices: [
+            {
+              text: 'Die Überstunden rund um den Go-live. Sie zeigen am deutlichsten, wie viel Einsatz du für das Projekt gebracht hast.',
+              quality: 'bad',
+              feedback:
+                'Überstunden belegen Aufwand, nicht Wert. Im ungünstigen Fall hört die Führungskraft daraus: schlecht geplant. Und du begründest die Forderung mit deiner Mühe statt mit einem Ergebnis, das sie weitergeben kann.',
+            },
+            {
+              text: 'Die Dankes-Mail der Projektleiterin. Lob vom Kunden wiegt schwerer als alles, was du selbst über dich sagst.',
+              quality: 'ok',
+              feedback:
+                'Kundenlob ist ein guter Beleg, gerade wenn deine Führungskraft dich selten sieht. Allein bleibt es aber ein Urteil ohne Ergebnis. Stärker wirkt die Mail als Stütze für eine Zahl.',
+            },
+            {
+              text: 'Die Zahl aus dem Statusbericht, mit deinem Beitrag dazu. Die Mail der Projektleiterin legst du als Beleg bei.',
+              quality: 'best',
+              feedback:
+                'Ein messbares Ergebnis beim Kunden kann deine Führungskraft eine Ebene höher weitergeben. Entscheidend ist dein Anteil daran: Was hast du getan, damit aus neun Tagen vier wurden? Die Kunden-Mail stützt die Zahl, ersetzt sie aber nicht.',
+            },
+          ],
+        },
+        {
           kind: 'freetext',
           id: 'salary-preparation-f1',
           task: 'Erstelle deinen persönlichen Vorbereitungszettel: (1) aktuelles Gehalt und Marktspanne mit Quellen, (2) drei Leistungsbelege mit Ergebnis, (3) Forderung, Ziel und Untergrenze als Bruttojahresgehalt, (4) dein Alternativpaket in Prioritätsreihenfolge.',
@@ -541,7 +712,31 @@ export const salaryNegotiation: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Die Zahl ist raus, und du redest weiter',
+          body: 'Dein Termin mit Teamleiterin Miriam, 45 Minuten. Die ersten zwanzig erzählst du der Reihe nach vom Projektjahr beim Kunden, Sprint für Sprint. Dann nennst du endlich die Zahl: 73.500 Euro. Miriam schaut auf ihren Block und schweigt. Nach drei Sekunden hältst du es nicht mehr aus: „Also, 70.000 wären auch in Ordnung. Oder wir schauen einfach, was geht."\n\nMiriam hatte noch kein Wort gesagt, und du hast 3.500 Euro hergegeben. Deine Vorbereitung war gut. Gefehlt hat der Ablauf: eine kurze Bilanz, eine Zahl, eine Pause.',
+        },
+        {
+          kind: 'text',
           body: 'Du hast den Termin, du hast deine Zahlen – jetzt kommt das Gespräch selbst. Die gute Nachricht: Ein Gehaltsgespräch folgt einer klaren Dramaturgie. Wer sie kennt, muss nicht improvisieren und behält auch dann die Orientierung, wenn die Führungskraft zögert oder Einwände bringt.\n\nDas Gespräch hat fünf Phasen: Einstieg, Leistungsbilanz, Forderung, Verhandlung und Abschluss. Plane für ein 45-Minuten-Gespräch grob: fünf Minuten Einstieg, zehn Minuten Bilanz, die Forderung in einem Satz – und dann den Großteil der Zeit für das Gespräch darüber.',
+        },
+        {
+          kind: 'flow',
+          title: 'Das Gehaltsgespräch in fünf Phasen',
+          steps: [
+            { label: 'Einstieg', text: 'Danken, Ziel nennen, keine Entschuldigung.' },
+            {
+              label: 'Leistungsbilanz',
+              text: 'Drei Belege nach SEAT, dann die Sicht der Führungskraft einholen.',
+            },
+            { label: 'Forderung', text: 'Eine Zahl mit Begründung. Danach schweigen.' },
+            {
+              label: 'Verhandlung',
+              text: 'Nachfragen, Optionen entwickeln, nichts ohne Gegenleistung hergeben.',
+            },
+            { label: 'Abschluss', text: 'Ergebnis und nächste Schritte zusammenfassen.' },
+          ],
+          caption:
+            'Bilanz und Forderung sind kurz. Die meiste Zeit gehört dem Gespräch über die Zahl.',
         },
         {
           kind: 'text',
@@ -595,6 +790,43 @@ export const salaryNegotiation: Module = {
           ],
         },
         {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Der Smalltalk zieht sich, und die Zeit läuft',
+              phrase: 'Ich würde gern zu meinem Thema kommen, damit wir genug Zeit dafür haben.',
+            },
+            {
+              situation: 'Nach deiner Bilanz: den Ball zurückgeben',
+              phrase: 'Deckt sich das mit deinem Eindruck?',
+            },
+            {
+              situation: 'Die Führungskraft fragt nach einer Spanne',
+              phrase: 'Ich habe mich bewusst auf eine Zahl festgelegt: 73.500 Euro brutto im Jahr.',
+            },
+            {
+              situation: 'Es kommt ein Gegenangebot',
+              phrase: 'Danke für das Angebot. Wie kommst du auf diese Zahl?',
+            },
+            {
+              situation: 'Du bewegst dich, aber nur gegen eine Gegenleistung',
+              phrase:
+                'Bei der Zahl kann ich mich bewegen, wenn wir dafür einen festen Überprüfungstermin in sechs Monaten vereinbaren.',
+            },
+            {
+              situation: 'Die Führungskraft braucht Bedenkzeit',
+              phrase:
+                'Einverstanden. Bis wann hast du eine Rückmeldung, und wann setzen wir uns wieder zusammen?',
+            },
+            {
+              situation: 'Du brauchst selbst Bedenkzeit für ein Angebot',
+              phrase:
+                'Das möchte ich nicht aus dem Stand entscheiden. Ich melde mich bis Freitag bei dir.',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -612,18 +844,21 @@ export const salaryNegotiation: Module = {
           title: 'Der Einstieg ins Gespräch',
           bad: '„Ähm, also, erstmal sorry, dass ich dich mit dem Thema behellige, ich weiß ja, dass gerade viel los ist und das Budget knapp ist … Ich wollte nur mal fragen, ob man beim Gehalt vielleicht irgendwann was machen könnte?"',
           good: '„Danke, dass du dir die Zeit nimmst. Ich möchte heute mit dir über meine Entwicklung im letzten Jahr sprechen – und darüber, wie sich das in meinem Gehalt widerspiegeln kann. Ich würde dir kurz zeigen, was sich bei mir verändert hat, und dann meinen Vorschlag machen."',
+          note: 'Die Entschuldigung liefert die Gründe für eine Absage gleich mit: viel los, Budget knapp, „irgendwann". Der zweite Einstieg nennt Thema und Ablauf in drei Sätzen und behandelt das Anliegen als normalen Gesprächspunkt.',
         },
         {
           kind: 'example',
           title: 'Die Leistungsbilanz im Gespräch – SEAT statt Stellenbeschreibung',
           bad: '„Also, du weißt ja, was ich hier so mache – Entwicklung, Tickets, Abstimmung mit dem Fachbereich, das Übliche halt. Ich bin jetzt seit sechs Jahren dabei, war immer zuverlässig und habe auch oft länger gemacht. Und ehrlich gesagt sind bei uns zu Hause die Kosten gerade ziemlich gestiegen. Ja … deshalb dachte ich, ich frag mal."',
           good: '„Seit unserem letzten Gehaltsgespräch hat sich meine Rolle deutlich verändert. [S] Ich moderiere inzwischen die Anforderungs-Workshops mit den Fachbereichen und habe mich in die SAP-Integration eingearbeitet. [E] Seit März habe ich die technische Leitung im Portalprojekt, dazu die Einarbeitung der beiden neuen Kolleginnen, und ich habe die Advanced-Zertifizierung abgelegt. [A] Das Portal ging pünktlich live, und seit ich die Workshops leite, gibt es rund ein Drittel weniger Nachbesserungen nach der Abnahme. [T] Ich übernehme Verantwortung, bevor sie verteilt wird – für das Folgeprojekt heißt das, die technische Leitung ist schon eingearbeitet. Wie hast du das letzte Jahr erlebt?"',
+          note: 'Die erste Fassung bricht vier Regeln auf einmal: Stellenbeschreibung, Firmengeschichte, unbelegtes Adjektiv, Privates. Die zweite bringt nur, was seit dem letzten Gehaltsgespräch dazugekommen ist, endet mit dem Nutzen und gibt mit einer Frage den Ball zurück. Die Buchstaben in Klammern dienen nur der Orientierung, gesprochen werden sie nicht.',
         },
         {
           kind: 'example',
           title: 'Die Forderung nennen',
           bad: '„Ich dachte so an irgendwas zwischen fünf und fünfzehn Prozent … also, wenn das überhaupt drin ist. Wenn nicht, ist es auch okay, ich will da jetzt keinen Stress machen. Vielleicht ginge ja auch weniger?"',
           good: '„Mit der technischen Leitung im Portalprojekt und der Einarbeitung der neuen Kolleginnen hat sich meine Rolle deutlich erweitert. Vergleichbare Positionen liegen am Markt zwischen 68.000 und 76.000 Euro. Auf dieser Basis halte ich ein Jahresgehalt von 73.500 Euro brutto für angemessen."\n(Pause. Blickkontakt. Warten.)',
+          note: 'Spanne, Weichmacher und das vorweggenommene „ist auch okay" nennen der Führungskraft die Untergrenze gleich mit. Die zweite Fassung verbindet Rolle, Markt und eine Zahl. Danach kommt die Pause, in der die Führungskraft als Erste reagiert.',
         },
       ],
       exercises: [
@@ -810,6 +1045,32 @@ export const salaryNegotiation: Module = {
           ],
         },
         {
+          kind: 'scenario',
+          id: 'salary-conversation-s2',
+          situation:
+            'Du arbeitest seit einem Jahr fast nur beim Kunden vor Ort. In deiner Leistungsbilanz nennst du den pünktlichen Go-live des Portals. Deine Führungskraft unterbricht: „Von dem Projekt habe ich ehrlich gesagt wenig mitbekommen. Du warst ja die ganze Zeit beim Kunden."',
+          choices: [
+            {
+              text: '„Dann in Kürze: Ich hatte die technische Leitung, wir sind pünktlich live gegangen. Das Protokoll des Lenkungsausschusses schicke ich dir. Was davon ist für dich neu?"',
+              quality: 'best',
+              feedback:
+                'Du nimmst den Satz als das, was er ist: eine Informationslücke, kein Zweifel an dir. Zwei Fakten, ein Beleg zum Nachlesen und eine Frage, die ihre Sicht einholt. So entsteht die gemeinsame Faktenbasis, auf der deine Forderung aufbaut.',
+            },
+            {
+              text: '„Genau das ist ja das Problem. Ich reiße mich seit einem Jahr beim Kunden auf, und hier im Haus bekommt es offenbar überhaupt niemand mit. Das frustriert mich."',
+              quality: 'bad',
+              feedback:
+                'Aus einer Lücke machst du einen Vorwurf. Die Führungskraft muss sich verteidigen, statt dir zuzuhören. Und deine Forderung steht danach als Ausgleich für Mühe da, nicht als Gegenwert für ein Ergebnis.',
+            },
+            {
+              text: '„Das verstehe ich. Frag am besten bei der Projektleiterin des Kunden nach, die kann dir alles bestätigen. Danach sprechen wir einfach noch einmal über mein Gehalt."',
+              quality: 'ok',
+              feedback:
+                'Der Kunde als Zeuge ist eine gute Idee. Aber du gibst die Arbeit an deine Führungskraft ab und vertagst dein eigenes Gespräch. Liefere den Beleg selbst und bleib im Termin.',
+            },
+          ],
+        },
+        {
           kind: 'freetext',
           id: 'salary-conversation-f1',
           task: 'Schreibe die beiden Kernpassagen deines Gesprächs aus: (1) deinen Einstieg in zwei bis drei Sätzen und (2) deine Forderung – mit kurzer Zusammenfassung deiner Leistung, Marktbezug und einer konkreten Zahl als Bruttojahresgehalt.',
@@ -832,12 +1093,37 @@ export const salaryNegotiation: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Ein Satz, und du gibst auf',
+          body: 'Du hast deine Bilanz vorgetragen und deine Zahl genannt. Dein Abteilungsleiter Stefan atmet aus: „Ich sehe, was du leistest. Aber ich kann das nicht allein entscheiden." Du hörst: abgelehnt. „Schon klar", sagst du, bedankst dich und bist nach zwölf Minuten wieder draußen.\n\nStefan hatte gerade gesagt, dass er auf deiner Seite steht und Hilfe braucht: Argumente für die Geschäftsführung. Mit einer einzigen Rückfrage, „Was brauchst du von mir, um das zu vertreten?", wäre aus dem Satz ein nächster Schritt geworden.',
+        },
+        {
+          kind: 'text',
           body: '„Dafür ist kein Budget da." – „Andere bekommen auch nicht mehr." – „Erst mal müssten Sie …" Fast jedes Gehaltsgespräch hat einen Moment, in dem die Führungskraft bremst. Viele hören darin ein Nein und geben auf. Dabei ist ein Einwand meist etwas anderes: eine Frage, ein Bedenken, eine Grenze, die sie selbst hat – oder schlicht ein Test, wie überzeugt du von deiner Forderung bist.\n\nDeine Aufgabe ist nicht, den Einwand wegzuargumentieren, sondern ihn zu verstehen – und dann einen Weg zu finden, der für beide funktioniert.',
         },
         {
           kind: 'text',
           heading: 'Das Grundmuster: anerkennen, nachfragen, Lösung anbieten',
           body: 'Für fast alle Einwände funktioniert derselbe Dreischritt. Erstens anerkennen: Zeig, dass du den Einwand gehört hast und ernst nimmst – ohne ihm zuzustimmen. „Ich verstehe, dass das Budget dieses Jahr eng ist." Zweitens nachfragen: Finde heraus, was hinter dem Einwand steckt. Ist das Budget wirklich ausgeschöpft oder nur für das Grundgehalt? Fehlt der Führungskraft ein Argument für die nächste Ebene? Zweifelt sie an deiner Leistung? „Heißt das, grundsätzlich siehst du meine Entwicklung genauso, und es geht nur um den Rahmen?" Drittens Lösung anbieten: Je nachdem, was dahintersteckt – andere Bausteine, ein späterer Zeitpunkt, Argumentationshilfe für die nächste Ebene, messbare Kriterien.\n\nWas du vermeiden solltest: sofort widersprechen („Das stimmt doch gar nicht"), dich rechtfertigen (lange Verteidigungsreden) oder einknicken („Okay, dann halt nicht"). Und: Drohe nicht mit Kündigung, wenn du nicht wirklich bereit bist zu gehen. Ein Bluff, der auffliegt, kostet dich Verhandlungsmacht für Jahre.',
+        },
+        {
+          kind: 'flow',
+          title: 'Der Dreischritt bei jedem Einwand',
+          steps: [
+            {
+              label: 'Anerkennen',
+              text: 'Zeigen, dass du den Einwand gehört hast, ohne ihm zuzustimmen.',
+            },
+            {
+              label: 'Nachfragen',
+              text: 'Klären, was dahintersteckt: Rahmen, Zweifel oder Test?',
+            },
+            {
+              label: 'Lösung anbieten',
+              text: 'Andere Bausteine, späterer Termin oder messbare Kriterien.',
+            },
+          ],
+          caption:
+            'Die Reihenfolge zählt: Wer eine Lösung anbietet, bevor er nachgefragt hat, löst oft das falsche Problem.',
         },
         {
           kind: 'table',
@@ -881,6 +1167,42 @@ export const salaryNegotiation: Module = {
           body: 'Ein echtes Angebot eines anderen Arbeitgebers ist eine starke BATNA. Trotzdem gehört es nicht als Drohung an den Anfang. Besser: Verhandle zuerst mit deinen Argumenten. Bringst du das Angebot ins Spiel, dann sachlich und ohne Ultimatum: „Ich will offen sein: Ich habe ein Angebot vorliegen, das bei 76.000 Euro liegt. Ich arbeite gern hier und würde lieber bleiben – deshalb spreche ich zuerst mit dir."\n\nZwei Warnungen. Erstens: Nutze das nur, wenn das Angebot real ist und du es auch annehmen würdest. Sagt die Führungskraft „Dann nimm es an", musst du handeln können. Zweitens: Ein Gegenangebot zu bekommen heißt nicht, dass alles gut ist. Frag dich ehrlich, ob das Geld der eigentliche Grund für deine Wechselgedanken war – oder ob Themen wie Entwicklung, Führung oder Aufgaben ungelöst bleiben.',
         },
         {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Du erkennst den Einwand an, ohne ihm zuzustimmen',
+              phrase: 'Ich verstehe, dass du dabei das ganze Team im Blick haben musst.',
+            },
+            {
+              situation: 'Der Einwand bleibt vage („Das ist schwierig")',
+              phrase: 'Was genau macht es schwierig?',
+            },
+            {
+              situation: 'Du willst wissen, ob es am Rahmen liegt oder an deiner Leistung',
+              phrase:
+                'Angenommen, das Budget wäre kein Thema: Würdest du meinem Vorschlag dann zustimmen?',
+            },
+            {
+              situation: 'Die Führungskraft zweifelt an deiner Entwicklung',
+              phrase: 'Woran machst du das fest? Ich möchte verstehen, was dir noch fehlt.',
+            },
+            {
+              situation: 'Die Führungskraft braucht Argumente für die nächste Ebene',
+              phrase:
+                'Ich schreibe dir meine Ergebnisse und die Marktdaten auf eine Seite. Reicht dir das bis Freitag?',
+            },
+            {
+              situation: 'Du machst aus einer Vertröstung eine Vereinbarung',
+              phrase: 'Woran messen wir das, bis wann, und welches Gehalt gilt dann?',
+            },
+            {
+              situation: 'Ein Einwand überrascht dich, und du brauchst einen Moment',
+              phrase: 'Den Punkt will ich ernst nehmen. Lass mich kurz darüber nachdenken.',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -896,6 +1218,7 @@ export const salaryNegotiation: Module = {
           title: 'Die Führungskraft sagt: „Dafür ist dieses Jahr kein Budget da."',
           bad: '„Ach so … okay, verstehe ich. Dann versuchen wir es halt nächstes Jahr wieder."',
           good: '„Danke für die Offenheit. Gilt das für das Grundgehalt oder generell? Ich frage, weil es mir um eine Anerkennung meiner neuen Rolle geht. Wenn das Grundgehalt in diesem Jahr nicht geht – wäre eine Einmalzahlung für das Portalprojekt möglich? Und wann plant ihr das Budget für das nächste Jahr? Dann würde ich gern vorher konkret mit dir festlegen, wie es weitergeht."',
+          note: 'Die erste Antwort nimmt den Einwand als Endergebnis. Die zweite folgt dem Dreischritt: anerkennen („Danke für die Offenheit"), nachfragen (Grundgehalt oder generell?), Lösung anbieten (Einmalzahlung, Platz im nächsten Budget).',
         },
         {
           kind: 'example',
@@ -903,6 +1226,7 @@ export const salaryNegotiation: Module = {
             'Die Führungskraft sagt: „Wenn Sie die Teamleitung erst mal ein Jahr gut machen, reden wir."',
           bad: '„Ein ganzes Jahr? Ich mache den Job doch schon seit drei Monaten. Das ist doch nur eine Ausrede, um nichts zahlen zu müssen."',
           good: '„Das ist ein fairer Gedanke – ich will mich gern beweisen. Lass uns das konkret machen: Welche zwei, drei Ziele müsste ich erreichen, damit du sagst ‚Das passt‘? Wenn ich die erreiche – könnten wir dann jetzt schon festhalten, dass mein Gehalt zum 1. Juli auf 70.000 Euro steigt? Und nach sechs Monaten setzen wir uns zu einer Zwischenbilanz zusammen."',
+          note: 'Der Vorwurf „Ausrede" zwingt die Führungskraft, ihre Bedingung zu verteidigen. Die zweite Antwort nimmt die Bedingung an und macht sie verbindlich: Ziele, Datum, Betrag. Aus „dann reden wir" wird eine Vereinbarung, auf die du dich später berufen kannst.',
         },
       ],
       exercises: [
@@ -1036,6 +1360,32 @@ export const salaryNegotiation: Module = {
           ],
         },
         {
+          kind: 'scenario',
+          id: 'salary-objections-s2',
+          situation:
+            'Du bist seit einem Jahr als Berater bei einem Kunden im Einsatz. Im Gehaltsgespräch sagt dein Bereichsleiter: „Solange der Kunde das Folgeprojekt nicht beauftragt hat, kann ich nichts zusagen. Wenn der Auftrag ausbleibt, habe ich ein Auslastungsproblem."',
+          choices: [
+            {
+              text: '„Übrigens hat der Kunde schon angedeutet, dass er mich auch direkt einstellen würde. Vielleicht solltest du das bei deiner Entscheidung berücksichtigen."',
+              quality: 'bad',
+              feedback:
+                'Das ist eine Drohung mit einer Alternative, die du nicht in der Hand hast: Eine Andeutung ist kein Angebot. Fragt er nach, stehst du ohne Substanz da, und das Vertrauen ist beschädigt.',
+            },
+            {
+              text: '„Das Risiko sehe ich. Hängt es nur am Auftrag? Dann lass uns festhalten: Kommt er bis Ende März, steigt mein Gehalt zum 1. Mai auf 70.000 Euro."',
+              quality: 'best',
+              feedback:
+                'Der Dreischritt in drei Sätzen: anerkennen, nachfragen, ob der Auftrag das einzige Hindernis ist, und eine Lösung mit Bedingung, Datum und Betrag. Halte sie danach schriftlich fest.',
+            },
+            {
+              text: '„Das kann ich nachvollziehen. Dann warten wir die Entscheidung des Kunden ab, und ich melde mich wieder bei dir, sobald der Auftrag unterschrieben ist."',
+              quality: 'ok',
+              feedback:
+                'Verständnis zeigen ist richtig, aber du gehst ohne Vereinbarung aus dem Raum. Ist der Auftrag da, beginnt die Verhandlung von vorn. Mach jetzt aus der Bedingung eine Zusage mit Datum und Betrag.',
+            },
+          ],
+        },
+        {
           kind: 'freetext',
           id: 'salary-objections-f1',
           task: 'Notiere die drei Einwände, die du von deiner Führungskraft am ehesten erwartest, und formuliere zu jedem eine Antwort nach dem Dreischritt: anerkennen – nachfragen – Lösung anbieten.',
@@ -1059,12 +1409,41 @@ export const salaryNegotiation: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Zugesagt im November, vergessen im Februar',
+          body: 'Im November sagt dir deine Teamleiterin Aylin zu: Wenn der Kunde das Folgeprojekt beauftragt, steigt dein Gehalt zum April. Ihr gebt euch die Hand, aufgeschrieben wird nichts. Im Februar wechselt Aylin in einen anderen Bereich. Ihr Nachfolger hört dir freundlich zu und sagt: „Davon steht in der Übergabe nichts. Lass uns das Thema im Herbst neu aufmachen."\n\nNiemand hat gelogen. Die Zusage hing allein an Aylins Gedächtnis. Eine Mail mit vier Zeilen am selben Abend hätte gereicht, damit sie den Wechsel übersteht.',
+        },
+        {
+          kind: 'text',
           body: 'Wenn du aus dem Gespräch kommst, ist die Verhandlung noch nicht vorbei. Mündliche Zusagen sind schnell vergessen, falsch erinnert oder gehen unter, wenn die Führungskraft wechselt. Und wenn das Ergebnis enttäuschend war, entscheidet dein Verhalten in den nächsten Tagen darüber, ob die nächste Runde besser läuft.\n\nDiese Lektion behandelt die letzte Phase: das Ergebnis sichern, nachfassen und mit einem Nein so umgehen, dass es zu einem „Noch nicht" wird.',
         },
         {
           kind: 'text',
           heading: 'Das Ergebnis sichern: zusammenfassen, Mail schicken, Umsetzung prüfen',
           body: 'Schon im Gespräch fasst du am Ende zusammen, was vereinbart ist: Betrag, Zeitpunkt, Bedingungen, nächste Schritte. Innerhalb von 24 Stunden folgt eine kurze Follow-up-Mail. Sie ist kein Misstrauensvotum, sondern professionell – und sie hilft auch deiner Führungskraft, die das Ergebnis vielleicht an HR weitergeben muss.\n\nDie Mail enthält: Dank für das Gespräch, die Vereinbarungen in Stichpunkten (Betrag als Bruttojahresgehalt, ab wann, ggf. Kriterien und Termine), offene Punkte mit Zuständigkeit und Frist – und die Bitte um kurze Bestätigung oder Korrektur. Sie enthält keine neuen Forderungen und keine Nachverhandlung.\n\nAnschließend prüfst du die Umsetzung: Eine Gehaltsänderung wird üblicherweise schriftlich bestätigt, etwa durch einen Nachtrag zum Arbeitsvertrag oder ein Schreiben von HR. Kontrolliere die erste Gehaltsabrechnung mit dem neuen Betrag. Und trag dir vereinbarte Folgetermine in den Kalender – lädst du selbst ein, geraten sie nicht in Vergessenheit.',
+        },
+        {
+          kind: 'flow',
+          title: 'Vom Gespräch bis zur Abrechnung',
+          steps: [
+            {
+              label: 'Zusammenfassen',
+              text: 'Noch im Gespräch: Betrag, Zeitpunkt, Bedingungen, nächste Schritte.',
+            },
+            {
+              label: 'Follow-up-Mail',
+              text: 'Innerhalb von 24 Stunden, mit der Bitte um Bestätigung.',
+            },
+            {
+              label: 'Schriftliche Bestätigung',
+              text: 'Nachtrag zum Arbeitsvertrag oder Schreiben von HR.',
+            },
+            {
+              label: 'Abrechnung prüfen',
+              text: 'Steht der neue Betrag darauf? Sind die Folgetermine im Kalender?',
+            },
+          ],
+          caption:
+            'Abgeschlossen ist die Verhandlung erst, wenn der neue Betrag auf der Abrechnung steht.',
         },
         {
           kind: 'text',
@@ -1098,6 +1477,48 @@ export const salaryNegotiation: Module = {
           ],
         },
         {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Am Ende des Gesprächs, bevor ihr aufsteht',
+              phrase:
+                'Ich wiederhole kurz Betrag, Datum und wer was klärt, damit wir beide dasselbe mitnehmen.',
+            },
+            {
+              situation: 'Auf deine Zusammenfassung kommt keine Antwort',
+              phrase: 'Passt meine Zusammenfassung von letzter Woche so für dich?',
+            },
+            {
+              situation: 'Die Frist für die Rücksprache mit HR ist verstrichen',
+              phrase: 'Du wolltest bis Ende November mit HR sprechen. Wie ist der Stand?',
+            },
+            {
+              situation: 'Nach der Zusage ist noch nichts Schriftliches gekommen',
+              phrase: 'Bekomme ich dazu noch ein Schreiben von HR oder einen Nachtrag zum Vertrag?',
+            },
+            {
+              situation: 'Nach einem Nein: Du willst eine Perspektive',
+              phrase:
+                'Welche zwei, drei Punkte müsste ich erfüllen, und wann schauen wir wieder darauf?',
+            },
+            {
+              situation: 'Die vereinbarten Kriterien sind erfüllt, der Termin steht an',
+              phrase:
+                'Wir hatten im Februar zwei Kriterien vereinbart. Beide sind erfüllt, die Belege habe ich dabei.',
+            },
+            {
+              situation: 'Nach einer Teilzusage',
+              phrase:
+                'Danke, dass du dich dafür eingesetzt hast. Den zweiten Schritt halten wir für Oktober fest.',
+            },
+            {
+              situation: 'Kollegen fragen, wie dein Gespräch gelaufen ist',
+              phrase: 'Wir haben einen guten Weg gefunden. Die Einzelheiten behalte ich für mich.',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -1113,12 +1534,14 @@ export const salaryNegotiation: Module = {
           title: 'Die Follow-up-Mail nach dem Gespräch',
           bad: 'Betreff: Gespräch\n\nHi Markus,\n\ndanke nochmal für vorhin! Ich gehe dann davon aus, dass das mit der Erhöhung klargeht, wie besprochen. Ach so, und wegen dem Homeoffice-Tag und der Zertifizierung hatten wir ja auch gesprochen, das wäre auch super.\n\nLG Jana',
           good: 'Betreff: Zusammenfassung unseres Gesprächs vom 12.11.\n\nHallo Markus,\n\nvielen Dank für das offene Gespräch heute. Ich fasse kurz zusammen, was wir vereinbart haben:\n\n• Mein Jahresgehalt steigt zum 1. Januar auf 70.000 € brutto.\n• Die Kosten für die Mendix-Advanced-Zertifizierung im ersten Quartal übernimmt das Unternehmen.\n• Du stimmst die Erhöhung bis Ende November mit HR ab.\n• Im Juni setzen wir uns zu einer Zwischenbilanz zur Teamleitung zusammen – ich schicke dir dafür eine Einladung.\n\nGib mir gern kurz Bescheid, ob das so passt oder ich etwas anders verstanden habe.\n\nViele Grüße\nJana',
+          note: 'In der ersten Mail steht weder Betrag noch Datum, dafür zwei Wünsche, bei denen offenbleibt, ob sie vereinbart sind. Die zweite kann Markus mit einem Wort bestätigen oder an HR weiterleiten: Jeder Punkt hat einen Betrag, einen Termin oder eine Zuständigkeit.',
         },
         {
           kind: 'example',
           title: 'Reaktion auf ein klares Nein',
           bad: '„Okay. Dann weiß ich ja Bescheid, was meine Arbeit hier wert ist. Ich denke, dann muss ich mir mal überlegen, ob ich hier noch richtig bin."',
           good: '„Das enttäuscht mich, ehrlich gesagt – ich hatte mir mehr erhofft. Mir ist aber wichtig, dass wir eine Perspektive haben: Was müsste aus deiner Sicht passieren, damit du meinem Vorschlag zustimmen kannst? … Gut. Dann lass uns diese zwei Ziele festhalten und uns im Mai noch einmal zusammensetzen. Ich schicke dir eine kurze Zusammenfassung."',
+          note: 'Die erste Reaktion ist eine verdeckte Drohung und beendet das Gespräch. Die zweite benennt die Enttäuschung in einem Satz und fragt dann nach den Bedingungen für ein Ja. Am Ende stehen zwei Ziele und ein Termin: ein „Noch nicht" statt eines Neins.',
         },
       ],
       exercises: [
@@ -1252,6 +1675,32 @@ export const salaryNegotiation: Module = {
           ],
         },
         {
+          kind: 'scenario',
+          id: 'salary-follow-up-s2',
+          situation:
+            'Dein Gespräch endete mit einem Nein und einem Plan: Wenn der Kunde das Folgeprojekt beauftragt und du bis März die Zertifizierung hast, sprecht ihr im April über 70.000 Euro. Du hast das am selben Abend per Mail zusammengefasst und um Bestätigung gebeten. Nach zehn Tagen hat deine Führungskraft nicht geantwortet.',
+          choices: [
+            {
+              text: 'Du lässt es dabei. Die Mail ist verschickt, und den Termin im April trägst du dir vorsorglich selbst in den Kalender ein.',
+              quality: 'ok',
+              feedback:
+                'Besser als nichts: Die Mail existiert, der Termin steht. Aber im April kann es heißen: „So hatte ich das nicht gemeint." Ob Kriterien und Zahl gelten, weißt du erst mit einer Bestätigung.',
+            },
+            {
+              text: 'Du schickst die Mail noch einmal, diesmal mit HR in Kopie, damit die Vereinbarung auch offiziell dokumentiert ist.',
+              quality: 'bad',
+              feedback:
+                'HR in Kopie zu setzen, bevor du nachgefragt hast, wirkt wie ein Misstrauensvotum. Wahrscheinlich ist die Mail nur im Tagesgeschäft untergegangen. Erst direkt klären.',
+            },
+            {
+              text: 'Du fragst am Ende des nächsten Jour fixe nach, ob die Zusammenfassung passt, und hältst ihr Ja in einer Zeile fest.',
+              quality: 'best',
+              feedback:
+                'Eine unbestätigte Zusammenfassung ist nur deine Sicht. Die Nachfrage kostet eine Minute und klärt, ob Kriterien und Zahl bei ihr genauso angekommen sind. Ihr „Passt so" hältst du mit einer kurzen Antwort auf deine eigene Mail fest.',
+            },
+          ],
+        },
+        {
           kind: 'freetext',
           id: 'salary-follow-up-f1',
           task: 'Dein Gespräch ist mit einem Teilergebnis zu Ende gegangen: Das Gehalt steigt ab April von 64.000 auf 67.000 Euro, über weitere 3.000 Euro wird im Oktober gesprochen, wenn du die Teamleitung erfolgreich übernommen hast (Kriterien: Team-Onboarding abgeschlossen, zwei Releases termingerecht). Die Führungskraft stimmt die Erhöhung mit HR ab. Schreibe die Follow-up-Mail.',
@@ -1264,6 +1713,21 @@ export const salaryNegotiation: Module = {
             'Die Kriterien für die zweite Stufe sind konkret und messbar festgehalten.',
             'Zuständigkeiten und nächste Schritte (HR-Abstimmung, Einladung für Oktober) sind klar.',
             'Die Mail endet mit der Bitte um Bestätigung und enthält keine neuen Forderungen.',
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'salary-follow-up-f2',
+          task: 'Nimm ein Gespräch aus den letzten Wochen, in dem etwas nur mündlich vereinbart wurde: mit deiner Führungskraft, der Projektleitung oder einem Kunden, zum Beispiel eine Zusage im Jour fixe oder eine Absprache nach dem Sprint-Review. Schreibe die Zusammenfassungs-Mail, die du innerhalb von 24 Stunden hättest schicken können: Vereinbarungen in Stichpunkten, offene Punkte mit Zuständigkeit und Frist, Bitte um Bestätigung. Steht ein solches Gespräch erst in den nächsten Tagen an, schreibe das Gerüst der Mail schon jetzt.',
+          placeholder: 'Gespräch: …\n\nBetreff: …\n\nHallo …,\n\n…',
+          sampleSolution:
+            'Hier gibt es keine einzig richtige Lösung. Entscheidend ist, dass jemand, der nicht dabei war, die Mail ohne Rückfrage versteht. Ein Beispiel:\n\nGespräch: Jour fixe mit der Projektleiterin des Kunden. Sie hat mündlich zugesagt, zwei Key-User für den Abnahmetest freizustellen.\n\nBetreff: Zusammenfassung Jour fixe vom 2. Dezember: Abnahmetest\n\nHallo Frau Demir,\n\nvielen Dank für das Gespräch heute. Ich fasse kurz zusammen, was wir zum Abnahmetest vereinbart haben:\n\n• Der Abnahmetest läuft vom 12. bis 16. Januar.\n• Sie stellen dafür zwei Key-User aus dem Einkauf an allen fünf Tagen frei und nennen mir die Namen bis zum 11. Dezember.\n• Ich schicke Ihnen die Testfälle bis zum 18. Dezember.\n• Offen ist noch der Raum für die Testwoche. Das klären Sie bis zum 11. Dezember mit dem Standort.\n\nGeben Sie mir gern kurz Bescheid, ob das so passt oder ob ich etwas anders verstanden habe.\n\nViele Grüße\nJonas Brandt',
+          checklist: [
+            'Ich habe ein echtes Gespräch aus den letzten Wochen oder den kommenden Tagen gewählt.',
+            'Jede Vereinbarung steht als eigener Stichpunkt da, mit Datum, Betrag oder Menge.',
+            'Offene Punkte haben eine Zuständigkeit und eine Frist.',
+            'Die Mail enthält nichts, was im Gespräch nicht vereinbart wurde.',
+            'Sie endet mit der Bitte um Bestätigung oder Korrektur.',
           ],
         },
       ],

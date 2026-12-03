@@ -24,8 +24,138 @@ export type TheoryBlock =
   /** Highlighted key takeaways box */
   | { kind: 'keypoints'; title: string; points: string[] }
   /** Good/bad side-by-side example */
-  | { kind: 'example'; title: string; good?: string; bad?: string }
+  | {
+      kind: 'example'
+      title: string
+      good?: string
+      bad?: string
+      /** Why the better version works, shown below the wording */
+      note?: string
+    }
   | { kind: 'table'; headers: string[]; rows: string[][] }
+  /** Ready-to-use wording, each tied to the situation it fits */
+  | { kind: 'phrases'; title: string; items: PhraseItem[] }
+  /** Schulz von Thun's message square: one sentence read on its four sides */
+  | {
+      kind: 'fourSides'
+      title: string
+      /** Who says the sentence and where, e.g. "Sandra, Projektleiterin, im Daily" */
+      speaker?: string
+      /** The spoken sentence, without quotation marks */
+      message: string
+      sides: Record<MessageSide, string>
+      caption?: string
+    }
+  /** A sequence of steps in reading order, e.g. the phases of a conversation */
+  | { kind: 'flow'; title: string; steps: FlowStep[]; caption?: string }
+  /** Iceberg: the small visible part above the waterline, the large hidden part below */
+  | { kind: 'iceberg'; title: string; above: IcebergPart; below: IcebergPart; caption?: string }
+  /** Pyramid principle: one core message, its supporting arguments, their evidence */
+  | {
+      kind: 'pyramid'
+      title: string
+      /** The core message at the top */
+      top: string
+      /** Two to four supporting arguments, each with its evidence */
+      branches: { label: string; points: string[] }[]
+      /** Names of the three levels; defaults to Kernaussage, Argumente, Belege */
+      levels?: [string, string, string]
+      caption?: string
+    }
+  /** Negotiation range: both parties' goal and walk-away point on one scale */
+  | {
+      kind: 'zopa'
+      title: string
+      /** Ends of the drawn scale; must enclose all four values */
+      scale: { min: number; max: number; unit: string }
+      /** Exactly two parties; one wants a high value, the other a low one */
+      parties: [NegotiationParty, NegotiationParty]
+      caption?: string
+    }
+  /** Two axes, four fields, e.g. importance against urgency */
+  | {
+      kind: 'matrix'
+      title: string
+      xAxis: MatrixAxis
+      yAxis: MatrixAxis
+      cells: {
+        /** y high, x low */
+        topLeft: MatrixCell
+        /** y high, x high */
+        topRight: MatrixCell
+        /** y low, x low */
+        bottomLeft: MatrixCell
+        /** y low, x high */
+        bottomRight: MatrixCell
+      }
+      caption?: string
+    }
+  /** Descending staircase of stages in named groups, e.g. escalation levels */
+  | {
+      kind: 'stairs'
+      title: string
+      groups: { label: string; steps: string[] }[]
+      caption?: string
+    }
+  /** The same slide before and after, drawn as two small slide mock-ups */
+  | { kind: 'slides'; title: string; bad: SlideMock; good: SlideMock; note?: string }
+
+export interface FlowStep {
+  /** Shown in the circle instead of the running number, e.g. "S" for a STAR step */
+  marker?: string
+  label: string
+  text?: string
+}
+
+export interface IcebergPart {
+  /** Name of the level, e.g. "Sachebene – sichtbar" */
+  label: string
+  items: string[]
+}
+
+export interface NegotiationParty {
+  /** e.g. "Du (Anbieter)" */
+  label: string
+  /** What this party hopes to reach */
+  goal: number
+  /** The point beyond which this party walks away */
+  walkAway: number
+}
+
+export interface MatrixAxis {
+  /** What the axis measures, e.g. "Einfluss" */
+  label: string
+  low: string
+  high: string
+}
+
+export interface MatrixCell {
+  label: string
+  text: string
+  /** Marks the field the lesson recommends or focuses on */
+  highlight?: boolean
+}
+
+/** Content of one slide mock-up; use title plus one of bullets, bigNumber or bars */
+export interface SlideMock {
+  title: string
+  bullets?: string[]
+  bigNumber?: { value: string; label: string }
+  bars?: { label: string; value: number; highlight?: boolean }[]
+  /** Paints every bar in a different colour, to show the mistake */
+  rainbow?: boolean
+  /** Small print at the bottom, e.g. a source line */
+  footer?: string
+}
+
+export interface PhraseItem {
+  /** When to use it, e.g. "Du bist unsicher, wie etwas gemeint ist" */
+  situation: string
+  /** The wording itself, without quotation marks */
+  phrase: string
+}
+
+export type MessageSide = 'fact' | 'self' | 'relationship' | 'appeal'
 
 export interface QuizOption {
   text: string

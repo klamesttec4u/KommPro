@@ -1,6 +1,15 @@
-import { CheckIcon, HighlighterIcon, XIcon } from '@/components/ui/icons'
+import { ChatIcon, CheckIcon, HighlighterIcon, XIcon } from '@/components/ui/icons'
 import { assertNever } from '@/lib/assertNever'
 import type { TheoryBlock } from '@/types/content'
+
+import { FlowDiagram } from './diagrams/FlowDiagram'
+import { FourSidesDiagram } from './diagrams/FourSidesDiagram'
+import { IcebergDiagram } from './diagrams/IcebergDiagram'
+import { MatrixDiagram } from './diagrams/MatrixDiagram'
+import { PyramidDiagram } from './diagrams/PyramidDiagram'
+import { SlideComparison } from './diagrams/SlideComparison'
+import { StairsDiagram } from './diagrams/StairsDiagram'
+import { ZopaDiagram } from './diagrams/ZopaDiagram'
 
 function Paragraphs({ text }: { text: string }) {
   return (
@@ -8,7 +17,8 @@ function Paragraphs({ text }: { text: string }) {
       {text.split('\n\n').map((paragraph, index) => (
         <p
           key={index}
-          className="max-w-[68ch] text-[1.0625rem] leading-[1.7] text-slate-700 not-first:mt-4 dark:text-slate-300"
+          // pre-line keeps single line breaks, used for short enumerations inside a paragraph
+          className="max-w-[68ch] text-[1.0625rem] leading-[1.7] whitespace-pre-line text-slate-700 not-first:mt-4 dark:text-slate-300"
         >
           {paragraph}
         </p>
@@ -103,6 +113,11 @@ export function TheoryBlockView({ block }: { block: TheoryBlock }) {
               />
             )}
           </div>
+          {block.note && (
+            <p className="mt-3 max-w-[68ch] leading-relaxed text-slate-600 dark:text-slate-400">
+              {block.note}
+            </p>
+          )}
         </section>
       )
 
@@ -144,6 +159,55 @@ export function TheoryBlockView({ block }: { block: TheoryBlock }) {
           </table>
         </section>
       )
+
+    case 'phrases':
+      return (
+        <section className="rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+          <h2 className="flex items-center gap-2 px-5 pt-5 text-lg font-bold sm:px-6 sm:pt-6">
+            <ChatIcon className="h-5 w-5 shrink-0 text-slate-500 dark:text-slate-400" />
+            {block.title}
+          </h2>
+          <dl className="mt-3 divide-y divide-slate-200 dark:divide-slate-800">
+            {block.items.map((item, index) => (
+              <div
+                key={index}
+                className="px-5 py-4 sm:grid sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] sm:gap-6 sm:px-6"
+              >
+                <dt className="text-[0.9375rem] leading-relaxed text-slate-600 dark:text-slate-400">
+                  {item.situation}
+                </dt>
+                <dd className="mt-1 font-serif text-[1.0625rem] leading-[1.6] text-ink sm:mt-0 dark:text-slate-100">
+                  „{item.phrase}“
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )
+
+    case 'fourSides':
+      return <FourSidesDiagram block={block} />
+
+    case 'flow':
+      return <FlowDiagram block={block} />
+
+    case 'iceberg':
+      return <IcebergDiagram block={block} />
+
+    case 'pyramid':
+      return <PyramidDiagram block={block} />
+
+    case 'zopa':
+      return <ZopaDiagram block={block} />
+
+    case 'matrix':
+      return <MatrixDiagram block={block} />
+
+    case 'stairs':
+      return <StairsDiagram block={block} />
+
+    case 'slides':
+      return <SlideComparison block={block} />
 
     default:
       return assertNever(block)

@@ -13,7 +13,13 @@ export const salesPsychology: Module = {
       theory: [
         {
           kind: 'text',
-          body: 'Top-Vertriebler verkaufen nicht durch Druck und nicht durch Gerede – sie nutzen Muster, nach denen Menschen Entscheidungen treffen. Die bekannteste Sammlung dieser Muster stammt vom Psychologen Robert Cialdini, der jahrelang undercover bei Verkäufern, Spendensammlern und Werbern mitgearbeitet hat: sechs Prinzipien, die in Studien immer wieder belegt wurden.\n\nVorab das Wichtigste: Diese Prinzipien wirken – genau deshalb gehören sie in verantwortungsvolle Hände. Für dich als Consultant gilt: Überzeugen ja, manipulieren nein. Manipulation fliegt auf, spätestens im Projekt, und dein wichtigstes Kapital ist Vertrauen. Seriös eingesetzt sind die Prinzipien nichts anderes als gute Kommunikation: Du machst es dem Gegenüber leichter, eine Entscheidung zu treffen, die ohnehin in seinem Interesse liegt.',
+          heading: 'Der Satz mit dem Freitag',
+          body: 'Angebotstermin bei einem Großhändler für Elektrobedarf. Du hast gezeigt, wie Reklamationen künftig in einer Mendix-App statt in E-Mail-Ketten laufen. Frau Petersen, die Leiterin der Auftragsabwicklung, nickt und fragt nach dem Zeitplan. Dann sagt dein Vertriebskollege Jens: „Den Preis kann ich Ihnen allerdings nur bis Freitag halten." Frau Petersen legt den Stift hin: „Was passiert denn am Freitag?" Jens hat keine Antwort. Das Gespräch endet höflich und ohne Folgetermin.\n\nFrau Petersen war fast überzeugt. Bekommen hat sie Druck, der sich mit einer Rückfrage als erfunden herausstellte – und damit stand auch alles in Frage, was vorher gestimmt hatte. Diese Lektion zeigt dir die sechs Muster, nach denen Menschen Ja sagen, wie du sie mit wahren Aussagen nutzt und wo die Grenze zur Manipulation liegt.',
+        },
+        {
+          kind: 'text',
+          heading: 'Sechs Prinzipien, nach denen Menschen Ja sagen',
+          body: 'Top-Vertriebler verkaufen nicht durch Druck und nicht durch Gerede – sie nutzen Muster, nach denen Menschen Entscheidungen treffen. Die bekannteste Sammlung dieser Muster stammt vom Psychologen Robert Cialdini. Für sein Buch „Influence" (1984, deutsch „Die Psychologie des Überzeugens") hat er sich jahrelang verdeckt bei Verkäufern, Spendensammlern und Werbern ausbilden lassen und daraus sechs Prinzipien abgeleitet, die in Studien immer wieder belegt wurden. Später hat er ein siebtes ergänzt, das Wir-Gefühl („Unity"); diese Lektion bleibt bei den sechs klassischen.\n\nVorab das Wichtigste: Diese Prinzipien wirken – genau deshalb gehören sie in verantwortungsvolle Hände. Für dich als Consultant gilt: Überzeugen ja, manipulieren nein. Manipulation fliegt auf, spätestens im Projekt, und dein wichtigstes Kapital ist Vertrauen. Seriös eingesetzt sind die Prinzipien nichts anderes als gute Kommunikation: Du machst es dem Gegenüber leichter, eine Entscheidung zu treffen, die ohnehin in seinem Interesse liegt.',
         },
         {
           kind: 'text',
@@ -21,9 +27,23 @@ export const salesPsychology: Module = {
           body: 'Reziprozität: Wer etwas bekommt, will etwas zurückgeben – dieses Urprinzip menschlichen Zusammenlebens nutzen gute Verkäufer, indem sie zuerst liefern. Im Pre-Sales heißt das: Gib im Erstgespräch echten Mehrwert, bevor du etwas willst – eine Beobachtung zum Prozess des Kunden, eine kleine Analyse, ein konkreter Tipp. Wer schon vor dem Vertrag hilfreich war, dem traut man auch das Projekt zu.\n\nSympathie: Menschen kaufen von Menschen, die sie mögen – und Sympathie entsteht vor allem durch Gemeinsamkeiten und ehrliches Interesse. Deshalb beginnen gute Verkaufsgespräche nie mit dem Produkt, sondern mit dem Gegenüber. Wichtig: Gespielte Herzlichkeit kippt ins Gegenteil; echtes Interesse an den Problemen des Kunden reicht völlig.\n\nSoziale Bewährtheit (Social Proof): Bei Unsicherheit orientieren sich Menschen daran, was andere – möglichst Ähnliche – tun. „Ein Maschinenbauer Ihrer Größe hat mit diesem Ansatz die Durchlaufzeit halbiert" wirkt stärker als jedes Eigenlob, weil es das Risiko gefühlt senkt: Andere sind den Weg schon gegangen.',
         },
         {
+          kind: 'example',
+          title: 'Erstgespräch mit einem potenziellen Kunden (Pre-Sales)',
+          bad: '„Wir sind der führende Mendix-Partner mit über 100 zufriedenen Kunden, und ich sage Ihnen gleich: Ein Angebot wie heute kann ich Ihnen nur bis Freitag halten, danach ziehen die Preise an. Wollen wir direkt über die Vertragslaufzeit sprechen?"',
+          good: '„Ich habe mir vor dem Termin Ihr Bestellportal angesehen – mir sind zwei Dinge aufgefallen, die Sie vermutlich Zeit kosten; die zeige ich Ihnen gleich kurz, egal wie unser Gespräch ausgeht. Ein Logistiker Ihrer Größe hat genau diesen Prozess mit uns in acht Wochen automatisiert – die Projektleiterin dort können Sie gern anrufen. Sehen Sie die zwei Punkte auch als Ihre größten Zeitfresser, oder liegt der Schmerz woanders?"',
+          note: 'Die bessere Fassung gibt zuerst (Reziprozität), nennt eine nachprüfbare Referenz (soziale Bewährtheit) und holt eine Bestätigung ab (Konsistenz). Die schwächere behauptet Größe, erfindet eine Frist und springt zum Vertrag.',
+        },
+        {
           kind: 'text',
           heading: 'Autorität, Konsistenz, Knappheit',
           body: 'Autorität: Menschen folgen erkennbarer Expertise. Der Trick der Profis: Autorität wird gezeigt, nicht behauptet. Statt „Ich bin Experte für Integration" sagt der Profi „Bei der letzten OData-Anbindung sind wir über drei typische Fallstricke gestolpert – die prüfe ich bei Ihnen zuerst." Die Präzision belegt die Expertise nebenbei.\n\nKonsistenz: Menschen wollen zu dem stehen, was sie gesagt und entschieden haben. Verkäufer sammeln deshalb kleine Jas: „Sehen Sie das Problem auch bei sich?" – „Wäre es wertvoll, das zu lösen?" Wer dreimal zugestimmt hat, trägt die große Entscheidung eher mit. Seriös eingesetzt heißt das: Hol dir Zwischen-Bestätigungen, statt am Ende mit einem Gesamtpaket zu überfallen.\n\nKnappheit: Was begrenzt verfügbar ist, wirkt wertvoller. Hier liegt die größte Manipulationsgefahr – künstliche Deadlines und erfundene Konkurrenzangebote zerstören Vertrauen, wenn sie auffliegen. Die seriöse Variante: echte Knappheit transparent machen. „Ich kann ab März starten, ab Mai bin ich für ein anderes Projekt angefragt" ist keine Drohung, sondern eine ehrliche Information – und sie wirkt trotzdem.',
+        },
+        {
+          kind: 'example',
+          title: 'Lenkungsausschuss: Du empfiehlst, den Go-live um vier Wochen zu verschieben',
+          bad: '„Ich gehe jetzt die 18 Folien durch, und am Ende bitte ich Sie um Zustimmung zum neuen Termin."',
+          good: '„Bevor ich zum Termin komme: Sind wir uns einig, dass die Schnittstelle zum Lager vor dem Start fehlerfrei laufen muss? … Gut. Und dass wir dafür einen Lasttest mit echten Daten brauchen? … Dann schlage ich vor, den Go-live um vier Wochen zu verschieben."',
+          note: 'Wer den Voraussetzungen einzeln zugestimmt hat, trägt die Folgerung eher mit. Seriös bleibt das, weil jede Frage ehrlich gemeint ist: Ein Nein zeigt dir den Einwand vor der Entscheidung statt danach.',
         },
         {
           kind: 'table',
@@ -62,6 +82,117 @@ export const salesPsychology: Module = {
           ],
         },
         {
+          kind: 'text',
+          heading: 'Wo Überzeugen aufhört und Manipulation anfängt',
+          body: 'Die Prinzipien selbst sind neutral. Ob du überzeugst oder manipulierst, entscheiden zwei Fragen:\n\n1. Stimmt, was ich sage? Eine erfundene Frist, eine ausgedachte Referenz oder gespielte Herzlichkeit sind Täuschung, auch wenn das Projekt dem Kunden nützen würde.\n2. Kann die Entscheidung im Interesse des Kunden liegen? Auch mit wahren Aussagen lässt sich jemand in etwas hineindrängen, das er nicht braucht.\n\nNur bei zweimal Ja überzeugst du. Eine schnelle Probe: Könntest du dem Kunden offen sagen, was du gerade tust? „Ich nenne Ihnen die Referenz, weil Sie das Risiko scheuen" kannst du aussprechen, „Ich erfinde eine Frist, damit Sie schneller unterschreiben" nicht.',
+        },
+        {
+          kind: 'matrix',
+          title: 'Überzeugen oder manipulieren?',
+          xAxis: { label: 'Was du sagst', low: 'erfunden oder verzerrt', high: 'wahr und prüfbar' },
+          yAxis: { label: 'Die Entscheidung nützt', low: 'nur dir', high: 'auch dem Kunden' },
+          cells: {
+            topLeft: {
+              label: 'Täuschen in guter Absicht',
+              text: 'Erfundene Frist für ein sinnvolles Projekt.',
+            },
+            topRight: {
+              label: 'Überzeugen',
+              text: 'Echte Referenz, echte Verfügbarkeit, ehrliches Interesse.',
+              highlight: true,
+            },
+            bottomLeft: {
+              label: 'Betrügen',
+              text: 'Ausgedachte Belege für ein unnötiges Projekt.',
+            },
+            bottomRight: {
+              label: 'Überrumpeln',
+              text: 'Wahre Aussagen als Druckmittel.',
+            },
+          },
+          caption:
+            'Die sechs Prinzipien wirken in allen vier Feldern. Seriös ist nur das Feld oben rechts.',
+        },
+        {
+          kind: 'example',
+          title: 'E-Mail nach dem Angebot: Der Kunde hat sich zwei Wochen nicht gemeldet',
+          bad: '„Bitte geben Sie mir bis Freitag Bescheid. Danach kann ich Ihnen weder den Preis noch das Team garantieren."',
+          good: '„Eine Information für Ihre Planung: Die beiden Entwickler aus dem Angebot sind bis zum 14. März für Sie reserviert. Danach sind sie für ein anderes Projekt angefragt, und wir könnten erst im Mai starten. Fehlt Ihnen für die Entscheidung noch etwas von mir?"',
+          note: 'Beide Mails arbeiten mit Knappheit. Die bessere nennt den echten Grund und ein prüfbares Datum, und die Schlussfrage zeigt, dass es um seine Entscheidung geht und nicht um deine Auslastung.',
+        },
+        {
+          kind: 'text',
+          heading: 'Vier Gewohnheiten, die Vertrauen kosten',
+          body: 'Die meisten Fehler entstehen aus Gewohnheit, nicht aus böser Absicht. Wer aus der Entwicklung kommt, kennt vor allem die zweite Zeile: aus Sorge, aufdringlich zu wirken, gar nicht erst überzeugen.',
+        },
+        {
+          kind: 'table',
+          headers: ['Gewohnheit', 'Daran erkennst du sie', 'Gegenmittel'],
+          rows: [
+            [
+              'Eigenlob statt Beleg',
+              'Du sagst „erfahren" oder „kundenorientiert" und nennst weder Projekt noch Ergebnis.',
+              'Jedes Adjektiv durch ein Beispiel ersetzen: welcher Kunde, was kam heraus.',
+            ],
+            [
+              'Nur Fakten, keine Einordnung',
+              'Du zählst korrekt auf, was die Lösung kann. Am Ende heißt es „Wir melden uns".',
+              'Sagen, was die Fakten für diesen Kunden bedeuten, und es belegen.',
+            ],
+            [
+              'Vorleistung mit Rechnung',
+              'Du erinnerst an Geliefertes: „Nach der Analyse, die ich Ihnen gemacht habe …"',
+              'Geben, ohne aufzurechnen. Nur eine freie Vorleistung wirkt.',
+            ],
+            [
+              'Fangfragen statt Zwischen-Bestätigung',
+              'Deine Fragen lassen nur Ja zu: „Sie wollen doch auch Kosten sparen, oder?"',
+              'Fragen stellen, auf die ein Nein möglich ist, und es ernst nehmen.',
+            ],
+          ],
+        },
+        {
+          kind: 'text',
+          heading: 'Im Termin: vier Handgriffe',
+          body: 'Du musst im Gespräch nicht alle sechs Prinzipien im Kopf haben. Vier Handgriffe reichen:\n\n1. Vorher etwas vorbereiten, das du verschenken kannst: eine Beobachtung, einen Tipp, eine kleine Analyse.\n2. Jede Behauptung über dich durch einen Beleg ersetzen: ein Projektdetail oder eine Referenz zum Anrufen.\n3. Zwischendurch fragen, ob du richtig liegst, statt am Ende alles auf einmal vorzulegen.\n4. Vor jeder Frist, Referenz oder Zahl prüfen: Stimmt das, und könnte ich den Grund dazusagen? Wenn nicht, lass den Satz weg.',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Du willst im Erstgespräch zuerst etwas geben',
+              phrase:
+                'Mir sind bei der Vorbereitung zwei Dinge aufgefallen. Die zeige ich Ihnen kurz, egal wie wir heute verbleiben.',
+            },
+            {
+              situation: 'Der Kunde zweifelt, ob der Ansatz bei ihm trägt',
+              phrase:
+                'Ein Kunde mit einem ähnlichen Prozess hat das in acht Wochen umgestellt. Ich stelle gern den Kontakt her.',
+            },
+            {
+              situation: 'Du willst Erfahrung zeigen, ohne dich zu loben',
+              phrase:
+                'An dieser Stelle hakt es in solchen Projekten oft. Deshalb prüfe ich das bei Ihnen zuerst.',
+            },
+            {
+              situation: 'Deine Verfügbarkeit ist wirklich begrenzt',
+              phrase:
+                'Zur Planung: Ich kann im März starten. Ab Mai bin ich für ein anderes Projekt angefragt.',
+            },
+            {
+              situation: 'Du wirst etwas gefragt, das du nicht sicher weißt',
+              phrase:
+                'Da bin ich nicht der Richtige. Ich frage unseren Architekten und melde mich bis Donnerstag.',
+            },
+            {
+              situation: 'Ein Kollege hat im Termin übertrieben',
+              phrase:
+                'Ich ergänze kurz: Der Preis gilt bis Quartalsende. Knapp ist das Team, das ist ab Mitte März verplant.',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -70,13 +201,8 @@ export const salesPsychology: Module = {
             'Social Proof schlägt Eigenlob: vergleichbarer Kunde + konkretes Ergebnis statt Selbstbeschreibung.',
             'Autorität wird durch Präzision gezeigt, nicht behauptet – Details belegen Expertise nebenbei.',
             'Die Grenze zur Manipulation: Alles, was auffliegen kann (falsche Knappheit, gespielte Sympathie), zerstört das Kapital des Beraters – Vertrauen.',
+            'Zwei Prüffragen ziehen die Grenze: Stimmt, was ich sage? Kann die Entscheidung im Interesse des Kunden liegen?',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Erstgespräch mit einem potenziellen Kunden (Pre-Sales)',
-          good: '„Ich habe mir vor dem Termin Ihr Bestellportal angesehen – mir sind zwei Dinge aufgefallen, die Sie vermutlich Zeit kosten; die zeige ich Ihnen gleich kurz, egal wie unser Gespräch ausgeht. Ein Logistiker Ihrer Größe hat genau diesen Prozess mit uns in acht Wochen automatisiert – die Projektleiterin dort können Sie gern anrufen. Sehen Sie die zwei Punkte auch als Ihre größten Zeitfresser, oder liegt der Schmerz woanders?"',
-          bad: '„Wir sind der führende Mendix-Partner mit über 100 zufriedenen Kunden, und ich sage Ihnen gleich: Ein Angebot wie heute kann ich Ihnen nur bis Freitag halten, danach ziehen die Preise an. Wollen wir direkt über die Vertragslaufzeit sprechen?"',
         },
       ],
       exercises: [
@@ -223,6 +349,48 @@ export const salesPsychology: Module = {
             'Die Sätze klingen nach mir – ich könnte sie morgen wirklich sagen.',
           ],
         },
+        {
+          kind: 'scenario',
+          id: 'sales-principles-s2',
+          situation:
+            'Discovery Call mit einem Ersatzteilhändler. Der IT-Leiter fragt: „Haben Sie schon einmal eine Mendix-App an unser Lagerverwaltungssystem angebunden?" Mit genau diesem System hast du noch nie gearbeitet. Zwei vergleichbare Lagersysteme hast du über REST angebunden.',
+          choices: [
+            {
+              text: 'Zusagen: „Ja, solche Anbindungen haben wir schon mehrfach gemacht, das ist für uns Routine. Technisch sehe ich bei Ihrem Lagersystem kein Risiko, da können Sie ganz beruhigt sein."',
+              quality: 'bad',
+              feedback:
+                'Das ist eine erfundene Referenz. Spätestens wenn der IT-Leiter nach dem Projekt fragt oder die Anbindung länger dauert, als „Routine" erwarten lässt, zählt dein Wort nicht mehr – auch dort nicht, wo es stimmt.',
+            },
+            {
+              text: 'Abgrenzen: „Mit genau diesem System noch nicht. Zwei vergleichbare Lagersysteme habe ich über REST angebunden. Heikel waren dort die Bestandsbuchungen, die würde ich bei Ihnen zuerst prüfen."',
+              quality: 'best',
+              feedback:
+                'Die Grenze zuzugeben macht dich glaubwürdiger, nicht schwächer. Das Detail zu den Bestandsbuchungen zeigt Erfahrung genauer als jedes Ja (Autorität durch Präzision), und der Kunde weiß, worauf er sich einlässt.',
+            },
+            {
+              text: 'Allgemein bleiben: „Mendix bringt für solche Anbindungen fertige Konnektoren mit, und unser Team hat sehr viel Erfahrung mit Integrationen aller Art. Das bekommen wir bei Ihnen ganz sicher auch hin."',
+              quality: 'ok',
+              feedback:
+                'Nichts davon ist gelogen, aber die Frage bleibt unbeantwortet. Der IT-Leiter merkt, dass du ausweichst, und behauptete Erfahrung („sehr viel") überzeugt weniger als ein einziges konkretes Projekt.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'sales-principles-f2',
+          task: 'Transfer auf deinen Alltag: Nimm ein Gespräch aus den kommenden Tagen, in dem du jemanden für etwas gewinnen willst – ein Erstgespräch, eine Demo, einen Zusatzaufwand im Jour fixe, eine Empfehlung im Lenkungsausschuss. Bereite es vor: Was willst du erreichen, und welche Sorge hat dein Gegenüber vermutlich? Was gibst du zuerst, womit belegst du, welche Zwischen-Bestätigung holst du? Prüfe am Ende jeden Satz mit den beiden Fragen aus der Lektion.',
+          placeholder:
+            'Gespräch und Ziel: …\nVermutliche Sorge: …\nDas gebe ich zuerst: …\nMein Beleg: „…"\nMeine Zwischenfrage: „…"\nPrüfung (wahr? im Interesse des anderen?): …',
+          sampleSolution:
+            'Für dein Gespräch gibt es keine einzig richtige Lösung. So kann eine vollständige Vorbereitung aussehen:\n\nGespräch und Ziel: Jour fixe am Donnerstag. Ich will, dass die Projektleitung zwei Tage für automatisierte Tests freigibt.\nVermutliche Sorge: Der Go-live-Termin rutscht.\nDas gebe ich zuerst: eine Liste der drei Fehler aus dem letzten Sprint, jeweils mit der Zeit, die das Nachtesten gekostet hat.\nMein Beleg: „Im letzten Sprint haben wir fünf Stunden mit Nachtesten verbracht. Im Portal-Projekt vom Vorjahr war es nach der Umstellung noch eine Stunde."\nMeine Zwischenfrage: „Sehen Sie das Nachtesten auch als das, was uns gerade am meisten aufhält?"\nPrüfung: Beide Zahlen stammen aus der Zeiterfassung. Die zwei Tage kosten jetzt Zeit und sparen sie erst ab dem übernächsten Sprint – das sage ich dazu.',
+          checklist: [
+            'Ich habe ein echtes, bevorstehendes Gespräch gewählt und mein Ziel in einem Satz benannt.',
+            'Ich habe die vermutliche Sorge meines Gegenübers aufgeschrieben, nicht nur meine Argumente.',
+            'Mein Beleg nennt ein konkretes Projekt, eine Zahl oder eine Person, die man fragen kann.',
+            'Meine Zwischenfrage lässt auch ein Nein zu.',
+            'Jeder Satz besteht beide Prüffragen: Er stimmt, und die Entscheidung kann im Interesse des anderen liegen.',
+          ],
+        },
       ],
     },
     {
@@ -231,17 +399,30 @@ export const salesPsychology: Module = {
       theory: [
         {
           kind: 'text',
-          body: 'Der häufigste Fehler im Vertrieb ist derselbe wie in der Beratung: pitchen, bevor man verstanden hat. Wer mit der Lösung ins Gespräch geht, redet über sich – wer mit Fragen beginnt, redet über den Kunden. Studien über erfolgreiche Verkäufer zeigen ein klares Muster: Die besten reden deutlich weniger als der Durchschnitt und lassen den Kunden den Großteil des Gesprächs bestreiten.\n\nDas ist kein Trick, sondern Logik: Niemand kauft eine Lösung, solange ihm das Problem nicht bewusst und wichtig ist. Die eigentliche Verkaufsarbeit passiert deshalb in der Bedarfsanalyse – die Fragetechniken dafür kennst du aus dem Modul „Aktives Zuhören & Fragetechniken"; hier geht es darum, sie gezielt zum Verkaufen einzusetzen.',
+          heading: 'Zwanzig Minuten Demo, dann die eigentliche Frage',
+          body: 'Discovery Call per Video mit einem Maschinenbauer. Dein Vertrieb hat dir mitgegeben: „Die wollen eine App für ihre Serviceaufträge." Du teilst den Bildschirm und zeigst zwanzig Minuten lang, was du vorbereitet hast: Auftragsliste, Dashboard, Offline-Modus, Workflow-Editor. Dann sagt der Serviceleiter, Herr Aydin: „Schön. Unser Problem ist, dass die Techniker beim Kunden in der Halle kein Netz haben und die Berichte erst Tage später im Büro ankommen. Geht das damit auch?" Es geht, du hattest es in Minute vier gezeigt. Die Zeit ist um, man verbleibt mit „Schicken Sie uns gern Unterlagen".\n\nDie passende Funktion war da. Herr Aydin hat sie nicht als Antwort erkannt, weil sein Problem bis dahin niemand ausgesprochen hatte. Diese Lektion zeigt dir, mit welchen Fragen du den Bedarf vor der Lösung klärst und wie daraus eine Demo wird, in der der Kunde sein Problem wiedererkennt.',
+        },
+        {
+          kind: 'text',
+          heading: 'Erst verstehen, dann zeigen',
+          body: 'Der häufigste Fehler im Vertrieb ist derselbe wie in der Beratung: pitchen, bevor man verstanden hat. Wer mit der Lösung ins Gespräch geht, redet über sich – wer mit Fragen beginnt, redet über den Kunden. Der Verkaufsforscher Neil Rackham hat für sein Buch „SPIN Selling" (1988) mit seinem Team eine große Zahl von Verkaufsgesprächen beobachtet. Ein klares Muster daraus: In erfolgreichen Gesprächen bestreitet der Kunde den Großteil – die besten Verkäufer reden deutlich weniger als der Durchschnitt und steuern über Fragen. Eine feste Quote gibt es nicht; in der Bedarfsphase soll der Kunde klar überwiegen.\n\nDas ist kein Trick, sondern Logik: Niemand kauft eine Lösung, solange ihm das Problem nicht bewusst und wichtig ist. Die eigentliche Verkaufsarbeit passiert deshalb in der Bedarfsanalyse – die Fragetechniken dafür kennst du aus dem Modul „Aktives Zuhören & Fragetechniken"; hier geht es darum, sie gezielt zum Verkaufen einzusetzen.',
         },
         {
           kind: 'text',
           heading: 'Vom Problem zum Schmerz: die Fragetreppe des Vertriebs',
-          body: 'Profi-Verkäufer führen den Kunden über eine Treppe aus vier Frage-Typen. Situationsfragen klären den Ist-Zustand: „Wie läuft die Freigabe heute?" Sparsam einsetzen – was du recherchieren kannst, fragst du nicht. Problemfragen machen Schwierigkeiten explizit: „Wo hakt es dabei am meisten?" Jetzt spricht der Kunde selbst sein Problem aus – das wirkt stärker, als wenn du es ihm erzählst (Konsistenz-Prinzip!).\n\nDer entscheidende Schritt sind Auswirkungsfragen: „Was bedeutet das für Ihre Liefertermine? Was kostet Sie das pro Monat?" Sie verwandeln ein benanntes Problem in einen spürbaren Schmerz mit Preisschild – erst jetzt ist das Problem wichtig genug, um Geld für die Lösung auszugeben. Den Abschluss machen Nutzenfragen: „Angenommen, die Freigabe liefe in vier Stunden statt fünf Tagen – was würde das für Sie ändern?" Der Kunde beschreibt den Nutzen deiner Lösung selbst, in seinen Worten. Besser kann kein Verkäufer argumentieren.',
+          body: 'Profi-Verkäufer führen den Kunden über eine Treppe aus vier Frage-Typen, die Rackham unter dem Kürzel SPIN beschrieben hat. Situationsfragen klären den Ist-Zustand: „Wie läuft die Freigabe heute?" Sparsam einsetzen – was du recherchieren kannst, fragst du nicht. Problemfragen machen Schwierigkeiten explizit: „Wo hakt es dabei am meisten?" Jetzt spricht der Kunde selbst sein Problem aus – das wirkt stärker, als wenn du es ihm erzählst (Konsistenz-Prinzip!).\n\nDer entscheidende Schritt sind Auswirkungsfragen: „Was bedeutet das für Ihre Liefertermine? Was kostet Sie das pro Monat?" Sie verwandeln ein benanntes Problem in einen spürbaren Schmerz mit Preisschild – erst jetzt ist das Problem wichtig genug, um Geld für die Lösung auszugeben. Den Abschluss machen Nutzenfragen: „Angenommen, die Freigabe liefe in vier Stunden statt fünf Tagen – was würde das für Sie ändern?" Der Kunde beschreibt den Nutzen deiner Lösung selbst, in seinen Worten. Besser kann kein Verkäufer argumentieren.\n\nAuch hier gilt die Grenze aus der letzten Lektion: Du fragst nach Folgen, die es gibt, und redest keine herbei. Kostet das Problem den Kunden wenig, dann sag ihm das. Es bringt dir mehr Vertrauen als jede Demo.',
         },
         {
-          kind: 'text',
-          heading: 'Die Demo: zeige die Lösung ihres Problems, nicht dein Produkt',
-          body: 'Mit dem ermittelten Bedarf ändert sich alles Folgende. Die Nutzenargumentation – Merkmal, Vorteil, Nutzen aus dem Modul „Verhandeln & Überzeugen" – koppelst du jetzt an den konkret ausgesprochenen Schmerz: nicht irgendein Nutzen, sondern genau der, den der Kunde selbst benannt hat, möglichst in seinen eigenen Worten und mit seinen Zahlen.\n\nDasselbe gilt für die Produkt-Demo, das Herzstück im Pre-Sales: Die schlechte Demo ist ein Feature-Rundflug („und hier kann man auch noch …"). Die gute Demo erzählt die Geschichte des Kunden: Sie beginnt bei seinem Prozess, zeigt die zwei, drei Stellen, an denen sein benannter Schmerz verschwindet, und benutzt seine Begriffe, seine Beispiele, idealerweise seine Daten. Faustregel der Profis: Jede gezeigte Funktion muss sich auf einen im Gespräch ermittelten Bedarf zurückführen lassen – alles andere ist Eitelkeit und kostet Aufmerksamkeit.',
+          kind: 'flow',
+          title: 'Die Fragetreppe: vom Ist-Zustand zum selbst formulierten Nutzen',
+          steps: [
+            { marker: 'S', label: 'Situation', text: 'Wie läuft es heute?' },
+            { marker: 'P', label: 'Problem', text: 'Wo hakt es?' },
+            { marker: 'A', label: 'Auswirkung', text: 'Was kostet Sie das?' },
+            { marker: 'N', label: 'Nutzen', text: 'Was würde sich ändern, wenn es gelöst wäre?' },
+          ],
+          caption:
+            'Nach Neil Rackham, „SPIN Selling" (1988). Im englischen Original: Situation, Problem, Implication, Need-payoff.',
         },
         {
           kind: 'table',
@@ -270,6 +451,103 @@ export const salesPsychology: Module = {
           ],
         },
         {
+          kind: 'example',
+          title: 'Discovery Call: „Wir brauchen eine App für unsere Serviceaufträge"',
+          bad: '„Da sind Sie bei uns richtig. So etwas bauen wir mit Mendix in wenigen Wochen, inklusive Offline-Modus und Dashboard. Ich teile mal meinen Bildschirm."',
+          good: '„Erzählen Sie mir bitte zuerst, wo es heute hakt. … Die Berichte kommen also erst nach Tagen im Büro an. Was heißt das für die Rechnung an Ihren Kunden? … Drei Wochen später. Über wie viele Einsätze im Monat reden wir?"',
+          note: 'Die bessere Fassung zeigt noch nichts und erreicht mehr: Nach drei Fragen hat der Kunde selbst gesagt, dass ihn die späten Berichte Geld kosten. Darauf kannst du in Demo und Angebot zurückkommen.',
+        },
+        {
+          kind: 'text',
+          heading: 'Die Demo: zeige die Lösung ihres Problems, nicht dein Produkt',
+          body: 'Mit dem ermittelten Bedarf ändert sich alles Folgende. Die Nutzenargumentation – Merkmal, Vorteil, Nutzen aus dem Modul „Verhandeln & Überzeugen" – koppelst du jetzt an den konkret ausgesprochenen Schmerz: nicht irgendein Nutzen, sondern genau der, den der Kunde selbst benannt hat, möglichst in seinen eigenen Worten und mit seinen Zahlen.\n\nDasselbe gilt für die Produkt-Demo, das Herzstück im Pre-Sales: Die schlechte Demo ist ein Feature-Rundflug („und hier kann man auch noch …"). Die gute Demo erzählt die Geschichte des Kunden: Sie beginnt bei seinem Prozess, zeigt die zwei, drei Stellen, an denen sein benannter Schmerz verschwindet, und benutzt seine Begriffe, seine Beispiele, idealerweise seine Daten. Faustregel der Profis: Jede gezeigte Funktion muss sich auf einen im Gespräch ermittelten Bedarf zurückführen lassen – alles andere ist Eitelkeit und kostet Aufmerksamkeit.',
+        },
+        {
+          kind: 'example',
+          title: 'Pre-Sales-Demo einer Mendix-App beim Fachbereich',
+          bad: '„Ich zeige Ihnen mal, was Mendix alles kann: Hier ist der Modeler mit den Microflows, das ist unser Widget-Katalog – über 200 Stück –, hier könnte man auch Machine Learning integrieren, und besonders stolz sind wir auf das neue Theming-Modul. Ach, und Offline-Fähigkeit haben wir natürlich auch …"',
+          good: '„Sie sagten vorhin: Das Schlimmste sind die fünf Tage, bis ein Auftrag freigegeben ist – rund 2.000 Euro Verzugskosten pro Fall. Genau diesen Weg gehen wir jetzt einmal durch: Hier kommt Ihr Auftrag rein, hier sehen Sie, wie die Vertretungsregel greift, wenn Herr Maier im Urlaub ist – und hier ist der Auftrag freigegeben. Vier Minuten. Rechnen Sie das gern auf Ihre 300 Fälle pro Monat hoch."',
+          note: 'Die bessere Demo beginnt mit dem Satz und den Zahlen des Kunden und zeigt genau einen Weg: seinen. Jede Funktion hängt an einem Problem, das er selbst genannt hat. Die schwächere zeigt, was das Produkt kann, und überlässt ihm die Suche nach dem Nutzen.',
+        },
+        {
+          kind: 'text',
+          heading: 'Vier Gewohnheiten, die den Bedarf verdecken',
+          body: 'Für Entwickler ist die erste Zeile die schwerste: Wer Lösungen baut, hat beim ersten Stichwort eine im Kopf. Prüfe an deinem letzten Kundentermin, welche Zeile auf dich zutrifft.',
+        },
+        {
+          kind: 'table',
+          headers: ['Gewohnheit', 'Daran erkennst du sie', 'Gegenmittel'],
+          rows: [
+            [
+              'Lösung im Kopf',
+              'Beim ersten Stichwort baust du innerlich schon die App und hörst nur noch halb zu.',
+              'Die Idee notieren und weiterfragen. Zeigen kannst du sie später.',
+            ],
+            [
+              'Beim Problem stehen bleiben',
+              'Der Kunde nennt ein Problem, du sagst „Das können wir lösen" und fragst nicht, was es ihn kostet.',
+              'Erst eine Auswirkungsfrage stellen, dann über die Lösung sprechen.',
+            ],
+            [
+              'Den Nutzen selbst vortragen',
+              'Du rechnest dem Kunden vor, was er spart. Er hört zu und sagt wenig.',
+              'Fragen, was sich für ihn ändern würde, und seine Antwort wörtlich notieren.',
+            ],
+            [
+              'Feature-Rundflug',
+              'In der Demo sagst du mehrmals „und hier kann man auch noch …".',
+              'Vorher zu jeder Funktion den Bedarf notieren. Ohne Bedarf fliegt sie raus.',
+            ],
+          ],
+        },
+        {
+          kind: 'example',
+          title: 'E-Mail nach dem Discovery Call',
+          bad: '„Vielen Dank für das angenehme Gespräch. Anbei finden Sie unsere Unternehmenspräsentation und die Funktionsübersicht. Für einen Demo-Termin stehe ich gern zur Verfügung."',
+          good: '„Danke für das Gespräch. Ich habe mitgenommen: Ihre Serviceberichte kommen im Schnitt vier Tage nach dem Einsatz im Büro an. Dadurch gehen die Rechnungen rund drei Wochen später raus, bei etwa 250 Einsätzen im Monat. Habe ich das richtig verstanden? Dann zeige ich Ihnen am Dienstag genau diesen Weg: vom Einsatz bis zur Rechnung."',
+          note: 'Die bessere Mail gibt dem Kunden seinen Bedarf in seinen eigenen Zahlen zurück und lässt ihn bestätigen. Er kann sie intern weiterleiten, und die Demo hat damit schon ihre Tagesordnung.',
+        },
+        {
+          kind: 'text',
+          heading: 'Im Termin: fünf Schritte',
+          body: '1. Vorher recherchieren, was sich recherchieren lässt, und drei Problemfragen aufschreiben.\n2. Die Reihenfolge ankündigen: erst verstehen, dann zeigen.\n3. Zu jedem genannten Problem eine Auswirkungsfrage stellen und die Zahlen des Kunden mitschreiben.\n4. Den Bedarf in seinen Worten zusammenfassen und bestätigen lassen.\n5. Erst dann zeigen – und nur, was auf einen bestätigten Punkt einzahlt.',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Jemand will sofort die Demo sehen',
+              phrase:
+                'Bevor ich etwas zeige, möchte ich 15 Minuten verstehen, wo es bei Ihnen hakt. Dann zeige ich Ihnen genau das.',
+            },
+            {
+              situation: 'Der Kunde hat ein Problem genannt',
+              phrase:
+                'Was bedeutet das für Ihre Liefertermine? Und was kostet es Sie im Monat, grob geschätzt?',
+            },
+            {
+              situation: 'Der Kunde soll den Nutzen selbst beschreiben',
+              phrase:
+                'Angenommen, das liefe in vier Stunden statt in fünf Tagen. Was würde sich für Sie ändern?',
+            },
+            {
+              situation: 'Du willst prüfen, ob du den Bedarf richtig verstanden hast',
+              phrase:
+                'Ich fasse zusammen, was ich verstanden habe. Korrigieren Sie mich bitte, wenn etwas nicht stimmt.',
+            },
+            {
+              situation: 'In der Demo fragt jemand nach einer Funktion ohne Bezug zum Bedarf',
+              phrase:
+                'Das geht, ja. Wofür würden Sie es brauchen? Dann zeige ich es an Ihrem Fall.',
+            },
+            {
+              situation: 'Das Problem ist kleiner als gedacht',
+              phrase: 'Ehrlich gesagt: Bei 20 Fällen im Jahr lohnt sich dafür keine eigene App.',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -278,13 +556,8 @@ export const salesPsychology: Module = {
             'Auswirkungsfragen sind der Hebel: Sie geben dem Problem ein Preisschild und machen die Lösung dringlich.',
             'Nutzenargumentation an den ermittelten Schmerz koppeln – in den Worten und Zahlen des Kunden.',
             'Demo-Regel: Jede gezeigte Funktion muss auf einen benannten Bedarf einzahlen – kein Feature-Rundflug.',
+            'Fragen decken echte Folgen auf und reden keine herbei. Ist der Schmerz klein, sag es dem Kunden.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Pre-Sales-Demo einer Mendix-App beim Fachbereich',
-          good: '„Sie sagten vorhin: Das Schlimmste sind die fünf Tage, bis ein Auftrag freigegeben ist – rund 2.000 Euro Verzugskosten pro Fall. Genau diesen Weg gehen wir jetzt einmal durch: Hier kommt Ihr Auftrag rein, hier sehen Sie, wie die Vertretungsregel greift, wenn Herr Maier im Urlaub ist – und hier ist der Auftrag freigegeben. Vier Minuten. Rechnen Sie das gern auf Ihre 300 Fälle pro Monat hoch."',
-          bad: '„Ich zeige Ihnen mal, was Mendix alles kann: Hier ist der Modeler mit den Microflows, das ist unser Widget-Katalog – über 200 Stück –, hier könnte man auch Machine Learning integrieren, und besonders stolz sind wir auf das neue Theming-Modul. Ach, und Offline-Fähigkeit haben wir natürlich auch …"',
         },
       ],
       exercises: [
@@ -430,6 +703,48 @@ export const salesPsychology: Module = {
             'Keine Frage lässt sich durch zehn Minuten Recherche vorab beantworten.',
           ],
         },
+        {
+          kind: 'scenario',
+          id: 'sales-discovery-s2',
+          situation:
+            'Discovery Call mit der Einkaufsleiterin eines Möbelherstellers. Sie hat ihr Problem genannt: Auftragsbestätigungen der Lieferanten kommen per E-Mail und werden von Hand ins System abgetippt. Du fragst, was das im Monat kostet. Sie antwortet: „Schwer zu sagen. Es nervt halt."',
+          choices: [
+            {
+              text: 'Weitergehen: Du nimmst „es nervt" als Bedarf, wechselst zur Demo und zeigst ausführlich, wie die Bestätigungen künftig automatisch im System landen, ohne dass jemand noch etwas abtippen muss.',
+              quality: 'ok',
+              feedback:
+                'Die Demo passt zum Thema, aber dem Problem fehlt das Preisschild. Spätestens wenn sie intern ein Budget begründen muss, hat sie nur „es nervt" in der Hand – und das reicht selten für eine Freigabe.',
+            },
+            {
+              text: 'Gemeinsam schätzen: „Lassen Sie uns grob rechnen: Wie viele Bestätigungen sind es pro Woche, und wie lange dauert das Abtippen einer einzelnen?" Du rechnest laut mit und lässt sie das Ergebnis bestätigen.',
+              quality: 'best',
+              feedback:
+                'Aus „es nervt" wird eine Zahl, die von ihr stammt und die sie intern vertreten kann. Kleine, leicht zu beantwortende Fragen ersetzen die große, auf die sie keine Antwort hatte. Kommt wenig heraus, weißt du es vor dem Angebot.',
+            },
+            {
+              text: 'Selbst beziffern: „Aus Erfahrung kostet so etwas schnell 50.000 Euro im Jahr." Du stellst die Zahl in den Raum, damit das Problem endlich Gewicht bekommt, und baust darauf anschließend dein Angebot auf.',
+              quality: 'bad',
+              feedback:
+                'Eine Zahl ohne Grundlage ist erfunden, auch wenn sie plausibel klingt. Fragt sie nach, woher die 50.000 kommen, hast du keine Antwort. Und an einer fremden Zahl zweifelt ein Kunde sofort, an seiner eigenen nicht.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'sales-discovery-f2',
+          task: 'Transfer auf deinen Alltag: Nimm den nächsten Termin, in dem du etwas zeigst oder vorschlägst – eine Demo, ein Sprint-Review, ein Angebot. Schreibe auf: Welchen Bedarf hat dein Gegenüber selbst ausgesprochen, möglichst wörtlich und mit seinen Zahlen? Was vermutest du nur? Welche zwei Fragen stellst du, bevor du etwas zeigst? Was zeigst du, und was lässt du weg?',
+          placeholder:
+            'Termin: …\nAusgesprochener Bedarf (wörtlich): „…"\nNur vermutet: …\nMeine zwei Fragen vorab: …\nDas zeige ich: …\nDas lasse ich weg: …',
+          sampleSolution:
+            'Für deinen Termin gibt es keine einzig richtige Lösung. So kann eine vollständige Vorbereitung aussehen:\n\nTermin: Sprint-Review am Mittwoch mit dem Fachbereich Einkauf.\nAusgesprochener Bedarf: „Wir tippen jede Auftragsbestätigung von Hand ab, das sind rund 60 pro Woche."\nNur vermutet: dass auch die Rückfragen bei Lieferanten Zeit kosten. Danach hat bisher niemand gefragt.\nMeine zwei Fragen vorab: „Ist das Abtippen noch Ihr größter Zeitfresser?" und „Was passiert heute, wenn eine Bestätigung vom Auftrag abweicht?"\nDas zeige ich: den Eingang einer Bestätigung, den automatischen Abgleich mit dem Auftrag, die Liste der Abweichungen.\nDas lasse ich weg: das neue Rollenkonzept und die Exportfunktion. Beides ist fertig, zahlt aber auf keinen genannten Bedarf ein und kommt in die Release-Notiz.',
+          checklist: [
+            'Ich habe einen echten Termin aus den kommenden Tagen gewählt.',
+            'Der Bedarf steht in den Worten und Zahlen meines Gegenübers da, nicht in meinen.',
+            'Ich habe getrennt, was gesagt wurde und was ich nur vermute.',
+            'Meine Fragen vorab sind Problem- oder Auswirkungsfragen, keine Situationsfragen.',
+            'Zu jedem Punkt, den ich zeige, kann ich den Bedarf nennen, auf den er einzahlt.',
+          ],
+        },
       ],
     },
     {
@@ -438,22 +753,36 @@ export const salesPsychology: Module = {
       theory: [
         {
           kind: 'text',
-          body: 'Im Vorstellungs- oder Qualifizierungsgespräch bist du beides zugleich: das Produkt und der Vertriebler. Und genau deshalb funktioniert dort alles, was du in den letzten beiden Lektionen gelernt hast – die Überzeugungsprinzipien ebenso wie die Regel „Bedarf vor Lösung". Die besten Kandidaten verkaufen sich nicht lauter, sondern genau wie gute Verkäufer: Sie verstehen zuerst, was der Kunde braucht, und zeigen dann präzise, wie sie genau das liefern.\n\nDer Perspektivwechsel ist der Kern: Die meisten Kandidaten fragen sich „Wie präsentiere ich mich gut?" – die Vertriebsfrage lautet „Welches Problem will mein Gegenüber lösen, und wie werde ich sichtbar zur Lösung?"',
+          heading: 'Acht Minuten Profil, keine Minute Bedarf',
+          body: 'Qualifizierungsgespräch per Video mit Herrn Lorenz, Projektleiter beim Kunden, und Frau Haas, der Architektin. Auf „Erzählen Sie mal etwas über sich" gehst du acht Minuten lang Zertifikate, Projekte und Technik durch. Herr Lorenz erwähnt zweimal, dass der Fachbereich die letzte Anwendung nie richtig angenommen hat und die Key-User weiter mit Excel arbeiten. Du antwortest kurz und kommst zurück zur Technik. Am Ende sagst du: „Sie melden sich dann, oder?" Zwei Tage später kommt die Absage, mit der Rückmeldung: „Fachlich stark, aber wir hatten nicht das Gefühl, dass er unser Problem verstanden hat."\n\nDu hast verkauft wie ein schwacher Verkäufer: Merkmale aufgezählt, ohne den Bedarf zu kennen, und ohne nächsten Schritt aufgehört. Diese Lektion überträgt Bedarfsanalyse und Überzeugungsprinzipien auf das Gespräch über dich selbst – und zeigt, wo Überzeugen aufhört und Manipulation anfängt.',
+        },
+        {
+          kind: 'text',
+          heading: 'Du bist Produkt und Vertriebler',
+          body: 'Im Vorstellungs- oder Qualifizierungsgespräch bist du beides zugleich: das Produkt und der Vertriebler. Genau deshalb funktioniert dort alles, was du in den letzten beiden Lektionen gelernt hast – die Überzeugungsprinzipien ebenso wie die Regel „Bedarf vor Lösung". Die besten Kandidaten verkaufen sich nicht lauter, sondern genau wie gute Verkäufer: Sie verstehen zuerst, was der Kunde braucht, und zeigen dann präzise, wie sie genau das liefern.\n\nDer Perspektivwechsel ist der Kern: Die meisten Kandidaten fragen sich „Wie präsentiere ich mich gut?". Die Vertriebsfrage lautet: „Welches Problem will mein Gegenüber lösen, und wie werde ich sichtbar zur Lösung?"',
+        },
+        {
+          kind: 'flow',
+          title: 'Das Vorstellungsgespräch als Verkaufsgespräch',
+          steps: [
+            { label: 'Vorbereiten', text: 'Die Stellenbeschreibung als Lastenheft lesen.' },
+            { label: 'Bedarf hören', text: 'Merken, was betont und nachgefragt wird.' },
+            { label: 'Nutzen belegen', text: 'Zum Bedarf den passenden Beleg erzählen.' },
+            { label: 'Abschließen', text: 'Interesse sagen, nach dem nächsten Schritt fragen.' },
+          ],
+          caption: 'Dieselbe Reihenfolge wie im Kundengespräch: erst der Bedarf, dann die Lösung.',
         },
         {
           kind: 'text',
           heading: 'Bedarfsanalyse: Die Stellenbeschreibung ist dein Lastenheft',
-          body: 'Ein guter Verkäufer recherchiert vor dem Termin und hört im Termin. Übertragen heißt das: Die Projekt- oder Stellenbeschreibung ist dein Lastenheft – markiere die drei Anforderungen, die dem Kunden offensichtlich am wichtigsten sind, und bereite zu jeder einen Beleg aus deiner Erfahrung vor. Das Material dafür liefern dir SEAT und STAR aus dem Modul zum Qualifizierungsgespräch.\n\nIm Gespräch selbst gilt: Höre, was dein Gegenüber betont und nachfragt – das ist der echte Bedarf, der im Text oft nicht steht. Wenn die Projektleiterin dreimal auf Teameinarbeitung zu sprechen kommt, ist ihr Schmerz vermutlich ein überlastetes Team, nicht die Technologie. Antworte auf diesen Bedarf statt dein vorbereitetes Skript abzuspulen. Und nutze deine Rückfragen als Bedarfsermittlung: „Was wäre aus Ihrer Sicht in den ersten drei Monaten der wichtigste Erfolg?" – die Antwort sagt dir, wofür du eingekauft wirst, und gibt dir die Vorlage, genau dazu deinen stärksten Beleg zu platzieren.',
+          body: 'Ein guter Verkäufer recherchiert vor dem Termin und hört im Termin. Übertragen heißt das: Die Projekt- oder Stellenbeschreibung ist dein Lastenheft, also die Liste der Anforderungen des Auftraggebers. Markiere die drei Anforderungen, die dem Kunden offensichtlich am wichtigsten sind, und bereite zu jeder einen Beleg aus deiner Erfahrung vor. Das Material dafür liefern dir SEAT und STAR aus dem Modul zum Qualifizierungsgespräch.\n\nIm Gespräch selbst gilt: Höre, was dein Gegenüber betont und nachfragt – das ist der echte Bedarf, der im Text oft nicht steht. Wenn die Projektleiterin dreimal auf Teameinarbeitung zu sprechen kommt, ist ihr Schmerz vermutlich ein überlastetes Team, nicht die Technologie. Antworte auf diesen Bedarf statt dein vorbereitetes Skript abzuspulen. Und nutze deine Rückfragen als Bedarfsermittlung: „Was wäre aus Ihrer Sicht in den ersten drei Monaten der wichtigste Erfolg?" – die Antwort sagt dir, wofür du eingekauft wirst, und gibt dir die Vorlage, genau dazu deinen stärksten Beleg zu platzieren.',
         },
         {
-          kind: 'text',
-          heading: 'Die Prinzipien am Gesprächstisch',
-          body: 'Soziale Bewährtheit: Lass Ergebnisse und Dritte für dich sprechen statt Eigenlob – „Der Fachbereich hat das Portal nach zwei Wochen ohne Support genutzt; der Kunde hat die Zusammenarbeit danach verlängert" wirkt stärker als jedes „Ich bin sehr kundenorientiert". Autorität durch Präzision: Details belegen Expertise nebenbei („Wir sind damals über die Vertretungsregeln gestolpert – das prüfe ich seitdem zuerst").\n\nReziprozität funktioniert auch hier: Gib schon im Gespräch Mehrwert – eine Beobachtung zu ihrem Vorhaben, eine Idee, ein Hinweis auf einen Stolperstein, den du aus ähnlichen Projekten kennst. Wer im Interview schon wie ein Berater handelt, wird als Berater eingekauft. Konsistenz: Hol dir kleine Bestätigungen ab („Deckt sich das mit dem, was Sie vorhaben?") – ein Gegenüber, das dreimal zugestimmt hat, redet sich dein Profil selbst schön. Und Knappheit nur ehrlich: Deine reale Verfügbarkeit und laufende Anfragen darfst du transparent nennen – als Information, nie als Druckmittel.',
-        },
-        {
-          kind: 'text',
-          heading: 'Der Abschluss: kein Gespräch ohne nächsten Schritt',
-          body: 'Kein Verkäufer verlässt einen Termin ohne vereinbarten nächsten Schritt – Kandidaten tun es ständig. Dabei ist der Gesprächsabschluss deine letzte und oft am besten erinnerte Wirkungschance.\n\nDrei Elemente gehören hinein: Erstens ein ehrliches Interessensignal – wenn du das Projekt willst, sag es klar („Das Projekt reizt mich aus zwei Gründen …"); Zurückhaltung wird oft als Desinteresse gelesen, nicht als Coolness. Zweitens die Prozessfrage: „Wie geht es von Ihrer Seite weiter – was ist der nächste Schritt, und bis wann entscheiden Sie?" Das ist die höfliche Form der Abschlussfrage: Sie zeigt Verbindlichkeit und gibt dir Planbarkeit. Drittens, wenn es passt, ein konkretes Angebot als Brücke: „Wenn es hilft, skizziere ich Ihnen gern auf einer Seite, wie ich die ersten 30 Tage angehen würde." Das ist Reziprozität, Eigeninitiative und ein Vorgeschmack auf die Zusammenarbeit in einem Satz. Was du weglässt: jede Form von Hard-Closing („Ich habe noch zwei andere Angebote, Sie müssten sich diese Woche entscheiden") – was beim Autokauf schon unangenehm ist, disqualifiziert einen Berater endgültig.',
+          kind: 'example',
+          title: 'Herr Lorenz erwähnt die Key-User, die bei Excel bleiben',
+          bad: '„Verstehe. Technisch würde ich das sauber aufsetzen: Domänenmodell, Microflows, CI/CD-Pipeline, Performance-Tests. Darin habe ich viel Erfahrung."',
+          good: '„Das kenne ich. Im Lieferantenportal habe ich die Key-User deshalb ab dem zweiten Sprint in jedes Review geholt und selbst testen lassen. Nach dem Go-live hat der Einkauf seine Excel-Listen abgeschaltet. Woran ist die letzte Anwendung aus Ihrer Sicht gescheitert?"',
+          note: 'Die erste Antwort beantwortet eine Frage, die niemand gestellt hat. Die zweite koppelt einen Beleg an den genannten Schmerz und fragt nach, was dahintersteckt.',
         },
         {
           kind: 'table',
@@ -492,6 +821,139 @@ export const salesPsychology: Module = {
           ],
         },
         {
+          kind: 'text',
+          heading: 'Die Prinzipien am Gesprächstisch',
+          body: 'Soziale Bewährtheit: Lass Ergebnisse und Dritte für dich sprechen statt Eigenlob – „Der Fachbereich hat das Portal nach zwei Wochen ohne Support genutzt; der Kunde hat die Zusammenarbeit danach verlängert" wirkt stärker als jedes „Ich bin sehr kundenorientiert". Autorität durch Präzision: Details belegen Expertise nebenbei („Wir sind damals über die Vertretungsregeln gestolpert – das prüfe ich seitdem zuerst").\n\nReziprozität funktioniert auch hier: Gib schon im Gespräch Mehrwert – eine Beobachtung zu ihrem Vorhaben, eine Idee, ein Hinweis auf einen Stolperstein, den du aus ähnlichen Projekten kennst. Wer im Interview schon wie ein Berater handelt, wird als Berater eingekauft. Konsistenz: Hol dir kleine Bestätigungen ab („Deckt sich das mit dem, was Sie vorhaben?") – wer mehrmals zugestimmt hat, sieht dein Profil eher als passend. Und Knappheit nur ehrlich: Deine reale Verfügbarkeit und laufende Anfragen darfst du transparent nennen – als Information, nie als Druckmittel.',
+        },
+        {
+          kind: 'example',
+          title: 'Am Ende: „Haben Sie noch Fragen an uns?"',
+          bad: '„Nein, eigentlich ist alles klar. Vielleicht noch: Wie viel Homeoffice ist möglich?"',
+          good: '„Ja, zwei. Was wäre aus Ihrer Sicht in den ersten drei Monaten der wichtigste Erfolg? … Und ein Hinweis aus einem ähnlichen Projekt: Die Vertretungsregeln in der Freigabe haben uns damals drei Wochen gekostet. Ist das bei Ihnen schon geklärt?"',
+          note: 'Die erste Frage ist Bedarfsermittlung: Die Antwort sagt dir, wofür du eingekauft wirst. Der Hinweis auf den Stolperstein ist Reziprozität und Autorität zugleich.',
+        },
+        {
+          kind: 'text',
+          heading: 'Wo Überzeugen aufhört und Manipulation anfängt',
+          body: 'Die Prinzipien wirken, weil sie Abkürzungen im Denken nutzen, und lassen sich deshalb missbrauchen. Die Grenze ziehst du mit zwei Fragen an jeden Satz: Ist er wahr und hält er einer Nachfrage stand? Würde er auch dann noch wirken, wenn dein Gegenüber wüsste, warum du ihn sagst? Zweimal Ja heißt: Du überzeugst. Ein Nein heißt: Du manipulierst – und das fliegt spätestens im Projekt auf.',
+        },
+        {
+          kind: 'table',
+          headers: ['Prinzip', 'Überzeugen', 'Manipulieren'],
+          rows: [
+            [
+              'Soziale Bewährtheit',
+              'Echte Ergebnisse, die sich nachfragen lassen',
+              'Referenzen aufblasen, Erfolge des Teams als eigene ausgeben',
+            ],
+            [
+              'Autorität',
+              'Präzise Details aus eigener Erfahrung',
+              'Fachbegriffe streuen, um Wissen vorzutäuschen',
+            ],
+            [
+              'Reziprozität',
+              'Eine Idee oder einen Hinweis schenken, der dem Kunden nützt',
+              'Ein großes Gratis-Konzept liefern, um Verpflichtung zu erzeugen',
+            ],
+            [
+              'Konsistenz',
+              'Fragen, ob dein Beleg zu ihrem Vorhaben passt',
+              'Suggestivfragen stellen, bis der andere Ja sagen muss',
+            ],
+            [
+              'Knappheit',
+              'Reale Verfügbarkeit und laufende Anfragen als Information nennen',
+              'Konkurrenzangebote erfinden oder Fristen setzen, um Druck zu machen',
+            ],
+          ],
+        },
+        {
+          kind: 'example',
+          title: 'Verfügbarkeit nennen, ohne Druck zu machen',
+          bad: '„Ich habe noch zwei andere Angebote. Sie müssten sich bis Freitag entscheiden, sonst bin ich weg."',
+          good: '„Zur Planung: Ich bin ab 1. Februar verfügbar. Bei einer anderen Anfrage soll ich mich Ende nächster Woche entscheiden. Dauert Ihr Prozess länger, sagen Sie es mir einfach."',
+          note: 'Die erste Fassung macht aus der Lage ein Ultimatum, die zweite eine Information, mit der der Kunde planen kann. Sie besteht beide Prüffragen.',
+        },
+        {
+          kind: 'text',
+          heading: 'Der Abschluss: kein Gespräch ohne nächsten Schritt',
+          body: 'Kein Verkäufer verlässt einen Termin ohne vereinbarten nächsten Schritt – Kandidaten tun es ständig. Dabei ist der Gesprächsabschluss deine letzte und oft am besten erinnerte Wirkungschance.\n\nDrei Elemente gehören hinein: Erstens ein ehrliches Interessensignal – wenn du das Projekt willst, sag es klar („Das Projekt reizt mich aus zwei Gründen …"); Zurückhaltung wird oft als Desinteresse gelesen, nicht als Coolness. Zweitens die Prozessfrage: „Wie geht es von Ihrer Seite weiter – was ist der nächste Schritt, und bis wann entscheiden Sie?" Das ist die höfliche Form der Abschlussfrage: Sie zeigt Verbindlichkeit und gibt dir Planbarkeit. Drittens, wenn es passt, ein konkretes Angebot als Brücke: „Wenn es hilft, skizziere ich Ihnen gern auf einer Seite, wie ich die ersten 30 Tage angehen würde." Das ist Reziprozität, Eigeninitiative und ein Vorgeschmack auf die Zusammenarbeit in einem Satz. Was du weglässt: jede Form von Hard-Closing, also Abschluss unter Druck („Ich habe noch zwei andere Angebote, Sie müssten sich diese Woche entscheiden") – was beim Autokauf schon unangenehm ist, disqualifiziert einen Berater endgültig.',
+        },
+        {
+          kind: 'example',
+          title: 'Die letzten zwei Minuten des Gesprächs',
+          bad: '„Ja, dann … danke für das Gespräch. Sie melden sich dann einfach, wenn es was wird, oder? Ach so, und falls es relevant ist: Ich habe noch zwei andere Anfragen laufen, lange kann ich Ihnen den Slot nicht freihalten."',
+          good: '„Ich will zum Schluss klar sagen: Das Projekt reizt mich – wegen der Kombination aus Neuaufbau und Team-Enablement, genau dafür bin ich gut. Wenn es Ihnen hilft, skizziere ich Ihnen gern auf einer Seite, wie ich die ersten 30 Tage angehen würde. Wie geht es denn von Ihrer Seite weiter – was ist der nächste Schritt, und bis wann wollen Sie entscheiden?"',
+          note: 'Die gute Fassung enthält alle drei Elemente: Interessensignal mit Begründung, Angebot als Brücke, Prozessfrage. Die schlechte lässt das Gespräch verpuffen und hängt ein Druckmittel an.',
+        },
+        {
+          kind: 'text',
+          heading: 'Woran du merkst, dass du am Bedarf vorbeiverkaufst',
+          body: 'Du erkennst sie an deinem eigenen Verhalten:',
+        },
+        {
+          kind: 'table',
+          headers: ['Gewohnheit', 'Daran erkennst du sie', 'Gegenmittel'],
+          rows: [
+            [
+              'Profil abspulen',
+              'Deine Vorstellung dauert mehrere Minuten und endet ohne Frage.',
+              'Kurz, mit einem Beleg zum vermuteten Bedarf, dann nachfragen.',
+            ],
+            [
+              'Am Bedarf vorbeireden',
+              'Ein Thema kommt zum zweiten Mal, und du bist schon beim nächsten Punkt.',
+              'Aufgreifen, passenden Beleg bringen, fragen, ob er trifft.',
+            ],
+            [
+              'Alles zusagen',
+              'Du versprichst Schulungen, Videos und Pairing auf einmal.',
+              'Ein, zwei Formate nennen, die du schon geleistet hast.',
+            ],
+            [
+              'Abschluss verpuffen lassen',
+              'Dein letzter Satz ist „Sie melden sich dann, oder?"',
+              'Interesse aussprechen und nach dem nächsten Schritt fragen.',
+            ],
+          ],
+        },
+        {
+          kind: 'text',
+          heading: 'Im Moment: das Gespräch wie ein Verkaufsgespräch führen',
+          body: '1. Vorher: drei Anforderungen markieren, zu jeder einen Beleg mit Ergebnis.\n2. Zu Beginn: kurz vorstellen, mit einem passenden Beleg, und mit einer Frage enden.\n3. Zuhören: Was zweimal vorkommt, ist der Bedarf.\n4. Antworten: den passenden Beleg erzählen und fragen, ob er trifft.\n5. Jeden Satz prüfen: wahr, und fair, auch wenn der andere wüsste, warum du ihn sagst?\n6. Zum Schluss: Interesse aussprechen, nach dem nächsten Schritt fragen.',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Du stellst dich zu Beginn vor',
+              phrase:
+                'Kurz gesagt: Ich baue Mendix-Anwendungen, die der Fachbereich auch wirklich benutzt. Darf ich Ihnen ein Beispiel geben?',
+            },
+            {
+              situation: 'Dein Gegenüber kommt auf ein Thema zurück',
+              phrase:
+                'Das haben Sie jetzt zweimal angesprochen. Was ist da beim letzten Mal passiert?',
+            },
+            {
+              situation: 'Du willst prüfen, ob dein Beleg trifft',
+              phrase: 'Deckt sich das mit dem, was Sie vorhaben?',
+            },
+            {
+              situation: 'Dir fehlt eine geforderte Erfahrung',
+              phrase:
+                'Damit habe ich direkt noch nicht gearbeitet. Am nächsten dran ist ein Projekt, in dem ich …',
+            },
+            {
+              situation: 'Du schließt das Gespräch ab',
+              phrase:
+                'Das Projekt reizt mich. Wie geht es von Ihrer Seite weiter, und bis wann wollen Sie entscheiden?',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -500,13 +962,8 @@ export const salesPsychology: Module = {
             'Im Gespräch auf den gehörten Bedarf antworten, nicht das Skript abspulen – was betont wird, ist der Schmerz.',
             'Social Proof statt Eigenlob: Ergebnisse und Dritte sprechen lassen; Autorität durch Präzision zeigen.',
             'Abschluss wie ein Profi: Interesse klar aussprechen, Prozessfrage stellen, ggf. Mehrwert anbieten – nie Hard-Closing.',
+            'Die Grenze zur Manipulation: Jeder Satz ist wahr, hält einer Nachfrage stand und wirkt auch dann, wenn das Gegenüber weiß, warum du ihn sagst.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Die letzten zwei Minuten des Gesprächs',
-          good: '„Ich will zum Schluss klar sagen: Das Projekt reizt mich – wegen der Kombination aus Neuaufbau und Team-Enablement, genau dafür bin ich gut. Wenn es Ihnen hilft, skizziere ich Ihnen gern auf einer Seite, wie ich die ersten 30 Tage angehen würde. Wie geht es denn von Ihrer Seite weiter – was ist der nächste Schritt, und bis wann wollen Sie entscheiden?"',
-          bad: '„Ja, dann … danke für das Gespräch. Sie melden sich dann einfach, wenn es was wird, oder? Ach so, und falls es relevant ist: Ich habe noch zwei andere Anfragen laufen, lange kann ich Ihnen den Slot nicht freihalten."',
         },
       ],
       exercises: [
@@ -650,6 +1107,32 @@ export const salesPsychology: Module = {
             'Jeder Beleg ist konkret: Projekt, Handlung, nachprüfbares Ergebnis (STAR-tauglich).',
             'Mein Abschluss enthält ein klares Interessensignal und die Prozessfrage.',
             'Nichts davon ist übertrieben oder erfunden – jeder Satz hält einer Nachfrage stand.',
+          ],
+        },
+        {
+          kind: 'scenario',
+          id: 'sales-interview-s2',
+          situation:
+            'Gegen Ende des Qualifizierungsgesprächs fragt die Architektin: „Haben Sie Erfahrung mit der SAP-Anbindung über OData?" Du hast OData-Dienste in einem Logistikprojekt angebunden, aber nicht an SAP. In der Projektbeschreibung steht SAP-Erfahrung ausdrücklich als Anforderung.',
+          choices: [
+            {
+              text: '„Mit SAP direkt nicht, aber OData-Dienste habe ich im Logistikprojekt angebunden. Wie viel davon ist bei Ihnen SAP-spezifisch?"',
+              quality: 'best',
+              feedback:
+                'Ehrlich und trotzdem stark: Du benennst die Lücke, bringst den nächstliegenden echten Beleg und fragst nach dem Bedarf. Die Antwort hält jeder Nachfrage stand, und die Rückfrage zeigt, ob die Lücke überhaupt ins Gewicht fällt.',
+            },
+            {
+              text: '„Ja, OData-Anbindungen habe ich schon mehrfach gebaut. Das ist bei SAP im Prinzip dasselbe Protokoll, kein Problem für mich."',
+              quality: 'ok',
+              feedback:
+                'Nicht gelogen, aber geschönt: Das „Ja" lässt die Architektin SAP-Erfahrung hören, die du nicht hast, und „kein Problem" ist eine Zusage ohne Beleg. Fragt sie nach SAP-Details, kippt der Eindruck. Die Lücke offen zu benennen wirkt souveräner.',
+            },
+            {
+              text: '„Ja, im Logistikprojekt haben wir genau so eine SAP-Anbindung gebaut. Das war damals einer meiner Schwerpunkte."',
+              quality: 'bad',
+              feedback:
+                'Das ist Manipulation: Ein erfundener Beleg wirkt nur, solange niemand nachfragt. Spätestens im Projekt fliegt er auf, und dann geht es nicht mehr um eine fehlende Erfahrung, sondern um deine Glaubwürdigkeit.',
+            },
           ],
         },
       ],

@@ -13,17 +13,13 @@ export const negotiation: Module = {
       theory: [
         {
           kind: 'text',
-          body: 'Verhandelt wird im Büro ständig – nicht nur mit Kunden und Lieferanten, sondern auch intern: über Deadlines, Budgets, Zuständigkeiten, Gehalt. Die meisten Menschen kennen dabei nur zwei Stile: hart (auf Positionen beharren, Druck machen) oder weich (nachgeben, um die Beziehung zu schonen). Beide haben einen hohen Preis – der harte Stil beschädigt Beziehungen, der weiche führt zu schlechten Ergebnissen und wachsendem Frust.\n\nDas Harvard-Konzept, entwickelt von Roger Fisher und William Ury an der Harvard-Universität, bietet einen dritten Weg: sachgerecht verhandeln. Hart in der Sache, weich zu den Menschen. Es ruht auf vier Prinzipien, die zusammen ein komplettes Verhandlungssystem bilden.',
+          heading: 'Der Go-live-Termin im Jour fixe',
+          body: 'Jour fixe mit dem Kunden. Projektleiter Herr Brandt sagt: „Das Genehmigungsmodul geht am 1. März live. Daran gibt es nichts zu rütteln." Du antwortest: „Realistisch ist der 15. April." Zwanzig Minuten lang wiederholt jeder sein Datum. Am Ende einigt ihr euch auf den 20. März – einen Termin, den dein Team nicht halten kann und der Herrn Brandt nichts nützt.\n\nEine Frage hat gefehlt: wofür er den 1. März braucht. An diesem Tag tritt beim Kunden eine neue Einkaufsrichtlinie in Kraft, und dafür hätte ein Teil des Moduls gereicht. Ihr habt um ein Datum gefeilscht, statt das Problem zu lösen. Das Harvard-Konzept zeigt, wie aus einem solchen Tauziehen eine gemeinsame Lösungssuche wird.',
         },
         {
           kind: 'text',
-          heading: 'Prinzip 1 und 2: Menschen und Probleme trennen, Interessen statt Positionen',
-          body: 'Menschen und Probleme getrennt behandeln: In Verhandlungen vermischen sich Sachfragen schnell mit Beziehungsfragen – eine harte Forderung wird als persönlicher Angriff gehört, ein Zugeständnis als Freundschaftsdienst erwartet. Das Harvard-Konzept trennt beides konsequent: In der Sache darfst du hartnäckig sein, der Person gegenüber bleibst du respektvoll und wertschätzend. „Ich schätze unsere Zusammenarbeit sehr – und genau deshalb will ich, dass wir bei den Konditionen eine Lösung finden, die wirklich trägt."\n\nInteressen statt Positionen verhandeln: Die Position ist das, was jemand fordert („Ich brauche das Feature bis Ende März"). Das Interesse ist das Warum dahinter („Ich habe dem Kunden eine Demo auf der Messe zugesagt"). Positionen kollidieren oft frontal, Interessen dagegen sind meist vereinbar: Vielleicht reicht für die Messe-Demo ein klickbarer Prototyp statt des fertigen Features. Die wichtigste Frage im Harvard-Stil lautet deshalb: „Wofür brauchst du das? Was ist dir daran wichtig?"',
-        },
-        {
-          kind: 'text',
-          heading: 'Prinzip 3 und 4: Optionen entwickeln, objektive Kriterien nutzen',
-          body: 'Optionen zum beiderseitigen Vorteil entwickeln: Die meisten Verhandlungen kreisen um eine einzige Stellschraube – meist den Preis – und werden damit zum Nullsummenspiel. Das Harvard-Konzept fordert eine eigene Kreativphase: Bevor entschieden wird, sammeln beide Seiten gemeinsam möglichst viele Optionen, ohne sie sofort zu bewerten. Laufzeit, Zahlungsziele, Leistungsumfang, Referenznennung, Pilotphase – je mehr Variablen auf dem Tisch liegen, desto eher findet sich ein Paket, das beiden mehr bringt als der simple Kompromiss in der Mitte.\n\nAuf objektiven Kriterien bestehen: Wenn es ans Entscheiden geht, sollte nicht Sturheit gewinnen, sondern ein fairer Maßstab – Marktpreise, Branchenbenchmarks, Gutachten, gesetzliche Standards, Präzedenzfälle. Der Satz dazu: „Ich will weder, dass Sie mir etwas schenken, noch umgekehrt – lassen Sie uns einen Maßstab finden, den wir beide fair finden." Wer nach Kriterien verhandelt, kann nachgeben, ohne das Gesicht zu verlieren: Man beugt sich dem Argument, nicht dem Druck.',
+          heading: 'Hart, weich – oder sachgerecht',
+          body: 'Verhandelt wird ständig, mit Kunden und intern: über Termine, Budgets, Zuständigkeiten, Gehalt. Die meisten Menschen kennen dabei nur zwei Stile: hart (auf Positionen beharren, Druck machen) oder weich (nachgeben, um die Beziehung zu schonen). Beide haben einen hohen Preis: Der harte Stil beschädigt Beziehungen, der weiche führt zu schlechten Ergebnissen und wachsendem Frust.\n\nDas Harvard-Konzept von Roger Fisher und William Ury, 1981 im Buch „Getting to Yes" beschrieben, bietet einen dritten Weg: sachgerecht verhandeln. Hart in der Sache, weich zu den Menschen. Es ruht auf vier Prinzipien.',
         },
         {
           kind: 'table',
@@ -52,6 +48,148 @@ export const negotiation: Module = {
           ],
         },
         {
+          kind: 'text',
+          heading: 'Prinzip 1: Menschen und Probleme trennen',
+          body: 'In Verhandlungen vermischen sich Sachfragen schnell mit Beziehungsfragen: Eine harte Forderung wird als persönlicher Angriff gehört, ein Zugeständnis als Freundschaftsdienst erwartet. Das Harvard-Konzept trennt beides konsequent. In der Sache darfst du hartnäckig sein, der Person gegenüber bleibst du respektvoll: „Ich schätze unsere Zusammenarbeit sehr – und genau deshalb will ich, dass wir bei den Konditionen eine Lösung finden, die wirklich trägt."\n\nDas gilt in beide Richtungen: Wertschätzung ist kein Zugeständnis, und eine klare Forderung ist kein Angriff. Wenn der Kunde deine Schätzung zerpflückt, kritisiert er eine Zahl, nicht dich.',
+        },
+        {
+          kind: 'example',
+          title: 'E-Mail des Kunden: „40 Tage für ein paar Masken? Das ist nicht Ihr Ernst."',
+          bad: '„Die Schätzung ist sorgfältig kalkuliert. Wenn Sie unserer Arbeit nicht vertrauen, sollten wir grundsätzlich über die Zusammenarbeit sprechen."',
+          good: '„Ich verstehe, dass die 40 Tage Sie überraschen – in der Demo sahen die Masken nach wenig Arbeit aus. Im Anhang finden Sie die Schätzung, aufgeschlüsselt nach Masken, Schnittstelle und Test. Gehen wir sie am Donnerstag zusammen durch? Wo Sie den Umfang anders sehen, passen wir ihn an."',
+          note: 'Die erste Antwort macht aus einer Zahl eine Vertrauensfrage. Die zweite bleibt freundlich zum Kunden und fest in der Sache: Die 40 Tage werden weder verteidigt noch gekürzt, sondern überprüfbar gemacht.',
+        },
+        {
+          kind: 'text',
+          heading: 'Prinzip 2: Interessen statt Positionen',
+          body: 'Die Position ist das, was jemand fordert („Ich brauche das Feature bis Ende März"). Das Interesse ist das Warum dahinter („Ich habe dem Kunden eine Demo auf der Messe zugesagt"). Positionen kollidieren oft frontal, Interessen dagegen sind meist vereinbar: Vielleicht reicht für die Messe-Demo ein klickbarer Prototyp statt des fertigen Features. Die wichtigste Frage lautet deshalb: „Wofür brauchst du das? Was ist dir daran wichtig?"\n\nWer nur fragt und selbst nichts preisgibt, klingt nach Verhör. Sag deshalb dazu, worum es dir geht: „Mir geht es darum, dass wir nichts ungetestet live nehmen."',
+        },
+        {
+          kind: 'iceberg',
+          title: 'Position und Interesse',
+          above: {
+            label: 'Position: was gefordert wird',
+            items: [
+              '„Go-live am 1. März"',
+              '„Das Feature bis Ende März"',
+              '„Anna bleibt im April bei mir"',
+            ],
+          },
+          below: {
+            label: 'Interessen: wofür es gebraucht wird',
+            items: [
+              'Neue Richtlinie gilt ab 1. März',
+              'Zugesagte Demo auf der Messe',
+              'Migration in der ersten Aprilwoche',
+              'Fast immer dabei: Wort halten, Gesicht wahren',
+            ],
+          },
+          caption:
+            'Positionen stoßen frontal aufeinander. Zu den Interessen darunter führen fast immer mehrere Wege.',
+        },
+        {
+          kind: 'example',
+          title: 'Interne Verhandlung um eine Entwicklerin',
+          bad: '„Anna bleibt im April bei mir, Punkt. Mein Projekt hat Priorität. Wenn dir das nicht passt, klären wir das eben beim Bereichsleiter."',
+          good: '„Du willst Anna im April voll in deinem Projekt – ich brauche sie für den Release. Lass uns sortieren, worum es uns geht: Mir geht es um die Datenbankmigration in Woche 1, dir um den Kundenworkshop ab Woche 2. Wenn das stimmt, könnten wir sie aufteilen: erste Aprilwoche bei mir, danach bei dir – und wir prüfen am Monatsende gemeinsam, ob der Schnitt gepasst hat."',
+          note: 'Die erste Fassung nennt eine Position und droht mit Eskalation. Die zweite legt beide Interessen offen – und dabei zeigt sich, dass sie sich zeitlich gar nicht überschneiden.',
+        },
+        {
+          kind: 'example',
+          title: 'Herr Brandt im Jour fixe: „Das Modul geht am 1. März live."',
+          bad: '„Der 1. März ist nicht zu schaffen. Vor dem 15. April geht es nicht, das habe ich schon letzte Woche gesagt."',
+          good: '„Bevor wir über das Datum reden: Was muss am 1. März funktionieren, und was passiert, wenn es das nicht tut? (Herr Brandt: Ab dem 1. März gilt die neue Einkaufsrichtlinie.) Dann brauchen Sie zum Stichtag den Freigabe-Workflow, nicht das ganze Modul. Den schaffen wir. Auswertungen und Archiv kämen am 15. April nach. Passt das für Sie?"',
+          note: 'Zwei Daten lassen sich nur mitteln. Liegt das Interesse hinter dem 1. März auf dem Tisch, gibt es eine Lösung, die beiden mehr bringt als der 20. März: Der Kunde erfüllt seine Richtlinie, dein Team liefert nichts Ungetestetes.',
+        },
+        {
+          kind: 'text',
+          heading: 'Prinzip 3: Optionen entwickeln',
+          body: 'Die meisten Verhandlungen kreisen um eine einzige Stellschraube – meist den Preis – und werden damit zum Nullsummenspiel: Was der eine gewinnt, verliert der andere. Das Harvard-Konzept fordert eine eigene Kreativphase: Bevor entschieden wird, sammeln beide Seiten gemeinsam möglichst viele Optionen, ohne sie sofort zu bewerten. Laufzeit, Zahlungsziele, Leistungsumfang, Referenznennung, Pilotphase – je mehr Variablen auf dem Tisch liegen, desto eher findet sich ein Paket, das beiden mehr bringt als der Kompromiss in der Mitte.\n\nIm Projekt gibt es mehr Stellschrauben als Termin und Preis: Lieferung in Stufen, Abnahmekriterien, Mitarbeit der Key-User, Zusammensetzung des Teams. Wer früh bewertet („Geht nicht, weil …"), verwirft Ideen zu schnell und landet wieder beim Feilschen.',
+        },
+        {
+          kind: 'text',
+          heading: 'Prinzip 4: Objektive Kriterien nutzen',
+          body: 'Wenn es ans Entscheiden geht, sollte nicht Sturheit gewinnen, sondern ein fairer Maßstab – Marktpreise, Branchenbenchmarks, Gutachten, gesetzliche Standards, Präzedenzfälle. Der Satz dazu: „Ich will weder, dass Sie mir etwas schenken, noch umgekehrt – lassen Sie uns einen Maßstab finden, den wir beide fair finden." Wer nach Kriterien verhandelt, kann nachgeben, ohne das Gesicht zu verlieren: Man beugt sich dem Argument, nicht dem Druck.\n\nIn deinem Alltag liegen die Maßstäbe meist schon vor: das Angebot, die abgenommene Anforderungsliste, der Aufwand vergleichbarer Funktionen aus früheren Sprints. Gibt es mehrere mögliche Maßstäbe, verhandelt ihr zuerst darüber, welcher gilt.',
+        },
+        {
+          kind: 'example',
+          title:
+            'Der Kunde zum Change Request: „Das ist eine Kleinigkeit, das gehört in den Festpreis."',
+          bad: '„Nein, das ist eindeutig ein Change Request. Das kostet extra, so ist das nun mal."',
+          good: '„Das sollten weder Sie noch ich nach Gefühl entscheiden. Schauen wir in die abgenommene Anforderungsliste: Steht die Funktion drin, bauen wir sie ohne Mehrkosten. Steht sie nicht drin, schätze ich den Aufwand zu den Sätzen aus dem Angebot, und Sie entscheiden."',
+          note: 'Bei Behauptung gegen Behauptung gewinnt, wer länger durchhält. Die Anforderungsliste ist ein Maßstab, dem beide zugestimmt haben. Wer sich ihr beugt, hat nicht verloren.',
+        },
+        {
+          kind: 'text',
+          heading: 'Woran du die alten Muster bei dir erkennst',
+          body: 'Unter Druck fällt fast jeder in den harten oder weichen Stil zurück. Prüf dich an einer Verhandlung der letzten Wochen.',
+        },
+        {
+          kind: 'table',
+          headers: ['Gewohnheit', 'Daran erkennst du sie', 'Gegenmittel'],
+          rows: [
+            [
+              'Zahl gegen Zahl',
+              'Auf jede Forderung nennst du sofort eine Gegenforderung. Am Ende steht ein Mittelwert.',
+              'Vor der nächsten Zahl eine Frage stellen: „Wofür brauchen Sie das?"',
+            ],
+            [
+              'Nachgeben für die Stimmung',
+              'Du sagst im Termin zu und ärgerst dich auf dem Heimweg. „Aus Kulanz" kommt bei dir oft vor.',
+              'Wertschätzung aussprechen und in der Sache bei deinem Punkt bleiben.',
+            ],
+            [
+              'Hart werden, wenn der Ton rau wird',
+              'Du antwortest auf den Seitenhieb statt auf die Forderung. Danach geht es ums Rechthaben.',
+              'Den Seitenhieb überhören und das Sachproblem benennen, das ihr beide lösen müsst.',
+            ],
+            [
+              'Druck statt Maßstab',
+              'Du sagst „mehr geht nicht" oder „das machen wir immer so" und kannst es nicht belegen.',
+              'Einen Maßstab vorschlagen: Angebot, Anforderungsliste, Vergleichsaufwand.',
+            ],
+          ],
+        },
+        {
+          kind: 'text',
+          heading: 'Im Gespräch: fünf Schritte',
+          body: 'Wenn dir jemand eine Forderung hinstellt:\n\n1. Die Forderung in eigenen Worten wiederholen, ohne ja oder nein zu sagen. Das verschafft dir Zeit.\n2. Nach dem Wofür fragen und dein eigenes Interesse dazusagen.\n3. Mindestens zwei Optionen sammeln, bevor ihr eine davon bewertet.\n4. Einen Maßstab vorschlagen, an dem ihr die Optionen messt.\n5. Das Ergebnis festhalten: wer was bis wann tut und wann ihr prüft, ob es trägt.',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Jemand stellt eine Forderung als nicht verhandelbar hin',
+              phrase: 'Bevor wir über das Datum reden: Was muss an dem Tag funktionieren?',
+            },
+            {
+              situation: 'Du willst in der Sache fest bleiben, ohne die Beziehung zu belasten',
+              phrase:
+                'Ich arbeite gern mit Ihnen zusammen. Genau deshalb will ich eine Lösung, die auch in drei Monaten noch trägt.',
+            },
+            {
+              situation: 'Du fragst nach dem Interesse und willst nicht nach Verhör klingen',
+              phrase:
+                'Mir geht es darum, dass wir nichts ungetestet live nehmen. Worum geht es Ihnen vor allem?',
+            },
+            {
+              situation: 'Das Gespräch hängt an einer einzigen Zahl fest',
+              phrase:
+                'Lassen Sie uns kurz sammeln, was außer dem Preis noch beweglich ist. Bewerten können wir danach.',
+            },
+            {
+              situation: 'Es steht Behauptung gegen Behauptung',
+              phrase: 'Woran könnten wir beide erkennen, was hier fair ist?',
+            },
+            {
+              situation: 'Der andere wird persönlich',
+              phrase:
+                'Ich höre, dass Sie verärgert sind. Lassen Sie uns klären, was Sie bis wann brauchen.',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -61,12 +199,6 @@ export const negotiation: Module = {
             'Erst Optionen sammeln (ohne Bewertung), dann entscheiden – mehr Variablen, bessere Pakete.',
             'Mit objektiven Kriterien entscheiden: Man beugt sich dem Argument, nicht dem Druck.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Interne Verhandlung um eine Entwicklerin',
-          good: '„Du willst Anna im April voll in deinem Projekt – ich brauche sie für den Release. Lass uns kurz sortieren, worum es uns wirklich geht: Mir geht es um die Datenbankmigration in Woche 1, dir um den Kundenworkshop ab Woche 2. Wenn das stimmt, könnten wir sie aufteilen: erste Aprilwoche bei mir, danach bei dir – und wir prüfen am Monatsende gemeinsam, ob der Schnitt gepasst hat."',
-          bad: '„Anna bleibt im April bei mir, Punkt. Mein Projekt hat Priorität, das weißt du genau. Wenn dir das nicht passt, klären wir das eben beim Bereichsleiter."',
         },
       ],
       exercises: [
@@ -213,6 +345,48 @@ export const negotiation: Module = {
             'Meine Frage ist offen formuliert und erfragt das „Warum" hinter der Position, ohne zu werten.',
           ],
         },
+        {
+          kind: 'scenario',
+          id: 'negotiation-harvard-s2',
+          situation:
+            'Sprint-Review beim Kunden. Frau Kolb, Leiterin des Fachbereichs, sagt nach der Demo: „Die Freigabe muss auch auf dem Handy laufen, sonst nehmen wir das Release nicht ab." In der abgenommenen Anforderungsliste steht davon nichts.',
+          choices: [
+            {
+              text: '„Gut, dann bauen wir die mobile Freigabe noch mit ein. Hauptsache, das Release wird abgenommen und wir halten den Go-live-Termin."',
+              quality: 'bad',
+              feedback:
+                'Das ist der weiche Stil: Du gibst nach, um die Stimmung zu retten. Du weißt nicht, wofür Frau Kolb die mobile Freigabe braucht, und der Mehraufwand fehlt jetzt im Sprint. Den Ärger darüber hast du später, nicht sie.',
+            },
+            {
+              text: '„Wer muss unterwegs freigeben, und wie oft? Wenn es um wenige Eilfälle geht, reicht vielleicht eine einfache mobile Ansicht. Ob die zum Umfang gehört, klären wir an der Anforderungsliste."',
+              quality: 'best',
+              feedback:
+                'Du fragst nach dem Interesse hinter der Forderung, bringst eine Option ins Spiel und schlägst einen Maßstab vor, dem beide zugestimmt haben. Frau Kolb kann zustimmen, ohne ihre Drohung zurücknehmen zu müssen.',
+            },
+            {
+              text: '„Die mobile Freigabe steht nicht in der Anforderungsliste. Ich schicke Ihnen dafür gern einen Change Request mit einer Aufwandsschätzung bis Freitag."',
+              quality: 'ok',
+              feedback:
+                'Der Verweis auf die Anforderungsliste ist ein fairer Maßstab, und ein Change Request ist ein sauberer Weg. Aber du antwortest auf die Position, ohne das Interesse zu kennen. Vielleicht reicht eine kleine Lösung, und Frau Kolb fühlt sich mit ihrem Anliegen abgewiesen.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'negotiation-harvard-f2',
+          task: 'Transfer auf deinen Alltag: Denk an eine Forderung, die dir in den letzten Wochen gestellt wurde oder die du in den nächsten Tagen erwartest – von einem Kunden, der Projektleitung oder einem Kollegen. Bereite das Gespräch nach den vier Prinzipien vor: die Position, mindestens zwei mögliche Interessen dahinter, dein eigenes Interesse, drei Optionen und einen Maßstab, an dem ihr sie messen könnt. Schreib dazu deinen ersten Satz im Gespräch auf.',
+          placeholder:
+            'Die Forderung (Position): „…"\nMögliche Interessen dahinter: …\nMein eigenes Interesse: …\nOptionen: …\nMaßstab: …\nMein erster Satz: „…"',
+          sampleSolution:
+            'Für deine eigene Situation gibt es keine einzig richtige Lösung. So kann eine vollständige Vorbereitung aussehen:\n\nDie Forderung (Position): „Ich brauche Deniz ab nächster Woche in meinem Projekt." (Projektleiter eines anderen Teams)\nMögliche Interessen dahinter: Sein Kunde hat den Go-live vorgezogen. Oder ihm fehlt jemand, der die SAP-Anbindung kennt, und das ist bei uns nur Deniz.\nMein eigenes Interesse: Unser Sprint-Review in drei Wochen darf nicht platzen, die Demo für den Lenkungsausschuss hängt daran.\nOptionen: 1. Deniz arbeitet zwei Tage pro Woche drüben. 2. Er gibt sein Wissen zur Anbindung in zwei Workshops an das andere Team weiter. 3. Er wechselt nach unserem Review ganz hinüber.\nMaßstab: Die Termine, die beiden Kunden zugesagt sind, und der Restaufwand laut Backlog.\nMein erster Satz: „Bevor wir über Tage reden: Wofür genau brauchst du ihn, und ab wann wird es kritisch? Mir geht es darum, dass unser Review in drei Wochen hält."',
+          checklist: [
+            'Ich habe die Position wörtlich festgehalten und getrennt davon nach Interessen gesucht.',
+            'Ich habe mindestens zwei plausible Interessen der anderen Seite und mein eigenes Interesse benannt.',
+            'Meine Optionen drehen nicht nur an einer Stellschraube.',
+            'Ich habe einen Maßstab gefunden, den auch die andere Seite als fair akzeptieren kann.',
+            'Mein erster Satz fragt nach dem Wofür und sagt, worum es mir geht.',
+          ],
+        },
       ],
     },
     {
@@ -221,17 +395,13 @@ export const negotiation: Module = {
       theory: [
         {
           kind: 'text',
-          body: 'Die wichtigste Verhandlungsvorbereitung findet statt, bevor du den Raum betrittst: Du klärst deine Alternativen. Denn deine Verhandlungsmacht hängt weniger davon ab, wie überzeugend du argumentierst – sondern davon, wie gut du ohne diesen Abschluss dastehst.\n\nDrei Konzepte bilden das Handwerkszeug dafür: BATNA (deine beste Alternative), ZOPA (der Einigungsbereich) und das Ankern (die Macht des ersten Angebots). Wer sie kennt, verhandelt mit klarem Kopf – und merkt sofort, wenn ein Deal schlechter wäre als gar keiner.',
+          heading: 'Der Tagessatz im Angebotsgespräch',
+          body: 'Angebotsgespräch für die zweite Ausbaustufe einer Mendix-App. Frau Petersen aus dem Einkauf des Kunden legt das Angebot zur Seite: „1.150 Euro Tagessatz? Unser Rahmen liegt bei 950. Mehr gibt die Freigabe nicht her." Du willst den Auftrag nicht verlieren und bietest 1.050 an. Am Ende stehen 1.000 Euro im Vertrag, und auf dem Rückweg rechnest du nach: So trägt sich das Projekt kaum.\n\nDabei hattest du gute Karten: Ein anderer Kunde wartet auf eine Zusage zu 1.100 Euro, und Frau Petersens Haus hat niemanden, der Mendix kann, aber einen festen Go-live-Termin. Du kanntest weder deine eigene Alternative noch ihre und hast an ihrer Zahl entlang verhandelt. Diese Lektion gibt dir drei Werkzeuge, mit denen dir das nicht mehr passiert: BATNA, ZOPA und den Anker.',
         },
         {
           kind: 'text',
-          heading: 'BATNA: Deine beste Alternative kennen und verbessern',
-          body: 'BATNA steht für „Best Alternative To a Negotiated Agreement" – die beste Alternative, die du hast, falls die Verhandlung scheitert. Verhandelst du mit einem Lieferanten, ist deine BATNA vielleicht das Angebot eines Wettbewerbers. Verhandelst du über dein Gehalt, ist es möglicherweise ein anderes Jobangebot – oder schlicht dein aktueller Vertrag.\n\nDie BATNA ist dein Maßstab: Jedes Verhandlungsergebnis, das schlechter ist als deine BATNA, lehnst du ab. Jedes bessere kannst du annehmen. Ohne klare BATNA verhandelst du blind – du akzeptierst aus Angst zu viel oder lehnst aus Trotz zu viel ab.\n\nUnd: Die BATNA ist kein fester Zustand, sondern gestaltbar. Vor wichtigen Verhandlungen lohnt es sich, aktiv an ihr zu arbeiten: ein zweites Angebot einholen, eine interne Alternative prüfen, einen Plan B konkretisieren. Jede Verbesserung deiner BATNA erhöht deine Verhandlungsmacht – oft mehr als jedes Argument am Tisch. Umgekehrt gilt: Schätze auch die BATNA der Gegenseite ein. Wie dringend braucht sie den Abschluss? Welche Alternativen hat sie wirklich? Daraus ergibt sich das reale Machtverhältnis.',
-        },
-        {
-          kind: 'text',
-          heading: 'ZOPA und Anker: Wo Einigung möglich ist und wer den Rahmen setzt',
-          body: 'Die ZOPA („Zone Of Possible Agreement") ist der Bereich, in dem eine Einigung für beide Seiten besser ist als ihre jeweilige Alternative. Beispiel: Du würdest einen Dienstleister bis maximal 80.000 Euro beauftragen, der Dienstleister macht den Auftrag ab 65.000 Euro – die ZOPA liegt zwischen 65.000 und 80.000. Gibt es keine Überlappung, gibt es keine ZOPA – dann ist Scheitern das richtige Ergebnis, und du gehst zu deiner BATNA.\n\nWo innerhalb der ZOPA ihr landet, beeinflusst maßgeblich der Anker: das erste konkrete Angebot. Zahlreiche Studien zeigen den Ankereffekt – die zuerst genannte Zahl zieht das Ergebnis messbar in ihre Richtung, selbst wenn alle Beteiligten wissen, dass sie taktisch gewählt ist. Daraus folgt: Wenn du den Markt gut kennst, setze den ersten Anker – ambitioniert, aber begründbar. Ein Anker ohne Begründung wirkt unseriös; ein Anker mit nachvollziehbarer Herleitung („auf Basis der Marktpreise für vergleichbare Projekte") verschiebt den Rahmen zu deinen Gunsten.\n\nWirst du selbst geankert, gilt: Anker benennen und neu rahmen, statt daran entlangzuverhandeln. „Die Zahl überrascht mich – lassen Sie uns erst klären, welcher Leistungsumfang dahintersteckt, bevor wir über Preise sprechen." Dann setzt du einen begründeten Gegenanker.',
+          heading: 'Deine Macht liegt außerhalb des Raums',
+          body: 'Die wichtigste Verhandlungsvorbereitung findet statt, bevor du den Raum betrittst: Du klärst deine Alternativen. Deine Verhandlungsmacht hängt weniger von deinen Argumenten ab als davon, wie gut du ohne diesen Abschluss dastehst. Mit drei Begriffen verhandelst du mit klarem Kopf und merkst sofort, wenn ein Deal schlechter wäre als gar keiner.',
         },
         {
           kind: 'table',
@@ -260,6 +430,140 @@ export const negotiation: Module = {
           ],
         },
         {
+          kind: 'text',
+          heading: 'BATNA: deine beste Alternative kennen und verbessern',
+          body: 'BATNA steht für „Best Alternative To a Negotiated Agreement": die beste Alternative, die du hast, falls die Verhandlung scheitert. Der Begriff stammt von Roger Fisher und William Ury, den Autoren des Harvard-Konzepts. Verhandelst du mit einem Lieferanten, ist deine BATNA vielleicht das Angebot eines Wettbewerbers. Verhandelst du über dein Gehalt, ist es ein anderes Jobangebot oder schlicht dein aktueller Vertrag.\n\nDie BATNA ist dein Maßstab: Jedes Ergebnis, das schlechter ist als deine BATNA, lehnst du ab. Jedes bessere kannst du annehmen. Ohne klare BATNA verhandelst du blind: Du akzeptierst aus Angst zu viel oder lehnst aus Trotz zu viel ab.\n\nDie BATNA ist kein fester Zustand, du kannst an ihr arbeiten: ein zweites Angebot einholen, eine interne Alternative prüfen, einen Plan B konkret machen. Jede Verbesserung erhöht deine Verhandlungsmacht, oft mehr als jedes Argument am Tisch. Schätze auch die BATNA der Gegenseite ein: Wie dringend braucht sie den Abschluss? Welche Alternativen hat sie wirklich? Erst der Vergleich beider Alternativen zeigt das reale Machtverhältnis, nicht Rang oder Lautstärke.',
+        },
+        {
+          kind: 'text',
+          heading: 'ZOPA: wo eine Einigung möglich ist',
+          body: 'Aus deiner BATNA ergibt sich deine Schmerzgrenze, der schlechteste Wert, den du gerade noch annimmst. Die ZOPA („Zone Of Possible Agreement") ist der Bereich zwischen den Schmerzgrenzen beider Seiten: Dort ist eine Einigung für beide besser als ihre jeweilige Alternative. Beispiel: Du würdest einen Dienstleister bis höchstens 80.000 Euro beauftragen, der Dienstleister macht den Auftrag ab 65.000 Euro. Die ZOPA liegt zwischen 65.000 und 80.000.\n\nIm Angebotsgespräch mit Frau Petersen: Dein Ziel sind 1.150 Euro. Unter 980 lohnt sich der Auftrag gegenüber dem anderen Projekt nicht. Der Kunde hofft auf 900 und könnte bis 1.080 gehen, weil ein neuer Anbieter mit Einarbeitung teurer wäre.',
+        },
+        {
+          kind: 'zopa',
+          title: 'Tagessatz: Wo liegt der Einigungsbereich?',
+          scale: { min: 850, max: 1200, unit: '€' },
+          parties: [
+            { label: 'Du (Anbieter)', goal: 1150, walkAway: 980 },
+            { label: 'Kunde', goal: 900, walkAway: 1080 },
+          ],
+          caption:
+            'Jede Zahl zwischen 980 und 1.080 Euro ist für beide besser als kein Abschluss. Wo genau ihr landet, entscheidet vor allem der erste Anker.',
+        },
+        {
+          kind: 'text',
+          heading: 'Wenn sich nichts überschneidet',
+          body: 'Gibt es keine Überlappung, gibt es keine ZOPA. Dann ist Scheitern das richtige Ergebnis, kein Verhandlungsversagen: Jede Seite geht zu ihrer BATNA. Prüfe vorher, ob sich außer der Zahl etwas bewegen lässt, etwa Umfang, Laufzeit oder Termin. Damit verschieben sich die Grenzen.',
+        },
+        {
+          kind: 'zopa',
+          title: 'Festpreis für Phase 1: keine Überlappung',
+          scale: { min: 50000, max: 90000, unit: '€' },
+          parties: [
+            { label: 'Du (Anbieter)', goal: 85000, walkAway: 72000 },
+            { label: 'Kunde', goal: 55000, walkAway: 64000 },
+          ],
+          caption:
+            'Zwischen 64.000 und 72.000 Euro klafft eine Lücke. Die Mitte wäre für beide schlechter als ihre Alternative.',
+        },
+        {
+          kind: 'example',
+          title: 'Die Projektleiterin des Kunden: „Mehr als 60.000 sind für Phase 1 nicht drin."',
+          bad: '„Gut, dann machen wir es für 64.000. Irgendwie kriegen wir das hin."',
+          good: '„Für 60.000 kann ich den Umfang aus dem Workshop nicht seriös liefern, wir würden draufzahlen. Was ich anbieten kann: Phase 1 ohne Auswertungen und Archiv. Das kommt auf etwa 58.000. Die beiden Teile schätzen wir für Phase 2 neu. Passt das zu Ihrem Budget?"',
+          note: 'Ohne ZOPA abzuschließen heißt, mit Verlust und unter Druck zu liefern. Der kleinere Umfang senkt deine Schmerzgrenze und schafft einen Einigungsbereich.',
+        },
+        {
+          kind: 'text',
+          heading: 'Der Anker: wer den Rahmen setzt',
+          body: 'Wo innerhalb der ZOPA ihr landet, beeinflusst vor allem der Anker: das erste konkrete Angebot. Der Ankereffekt ist in der Forschung gut belegt. Die zuerst genannte Zahl zieht das Ergebnis in ihre Richtung, selbst wenn alle Beteiligten wissen, dass sie taktisch gewählt ist. Wenn du den Markt gut kennst, setze den ersten Anker deshalb selbst, ambitioniert, aber begründbar. Ein Anker ohne Begründung wirkt unseriös. Ein Anker mit nachvollziehbarer Herleitung („auf Basis der Marktpreise für vergleichbare Projekte") verschiebt den Rahmen zu deinen Gunsten.\n\nWirst du selbst geankert, verhandelst du nicht an der fremden Zahl entlang: Jedes Gegenangebot in ihrer Nähe bestätigt ihren Rahmen. Ignorieren hilft auch nicht, die Zahl steht im Raum und wirkt weiter. Benenne den Anker und rahme neu: „Die Zahl überrascht mich. Lassen Sie uns erst klären, welcher Leistungsumfang dahintersteckt, bevor wir über Preise sprechen." Dann setzt du einen begründeten Gegenanker. Auch das scheinbar faire Treffen in der Mitte hängt ganz davon ab, wo der erste Anker lag.',
+        },
+        {
+          kind: 'example',
+          title: 'Frau Petersen im Angebotsgespräch: „Unser Rahmen liegt bei 950 Euro."',
+          bad: '„950 ist schwierig für uns. Könnten wir uns bei 1.050 treffen?"',
+          good: '„950 liegt deutlich unter unserer Kalkulation. Bevor wir über Zahlen reden: Ist in Ihrem Rahmen ein Team vorgesehen, das Ihre App und die SAP-Anbindung schon kennt? Genau dafür stehen die 1.150 Euro. Das ist auch der Satz, zu dem wir die erste Ausbaustufe geliefert haben."',
+          note: 'Die erste Antwort nimmt 950 als Ausgangspunkt, und jede Mitte liegt nun unter deiner Schmerzgrenze. Die zweite benennt den Anker, klärt den Umfang und setzt einen Gegenanker mit einem Maßstab, den der Kunde selbst kennt.',
+        },
+        {
+          kind: 'example',
+          title: 'E-Mail mit dem Angebot',
+          bad: '„Anbei unser Angebot. Der Tagessatz liegt bei 1.150 Euro, da sind wir aber flexibel. Sprechen Sie uns gern an."',
+          good: '„Anbei unser Angebot für die zweite Ausbaustufe. Wir kalkulieren mit 1.150 Euro pro Personentag, dem Satz aus der ersten Ausbaustufe. Sie bekommen dieselben zwei Entwickler, die Ihre SAP-Anbindung gebaut haben, ohne Einarbeitung. Gehen wir das Angebot am Donnerstag zusammen durch?"',
+          note: '„Da sind wir flexibel" gibt den eigenen Anker auf, bevor jemand verhandelt hat. Die zweite Fassung begründet die Zahl und erinnert nebenbei daran, was ein anderer Anbieter erst aufbauen müsste.',
+        },
+        {
+          kind: 'text',
+          heading: 'Woran du schwache Vorbereitung bei dir erkennst',
+          body: 'Die meisten Fehler passieren vor dem Termin oder in den ersten Minuten. Geh die Tabelle mit deinem letzten Angebot im Kopf durch.',
+        },
+        {
+          kind: 'table',
+          headers: ['Gewohnheit', 'Daran erkennst du sie', 'Gegenmittel'],
+          rows: [
+            [
+              'Ohne Plan B in den Termin',
+              'Jede Zahl der Gegenseite setzt dich unter Druck, weil du nicht weißt, was du bei einem Scheitern tust.',
+              'Vorher die BATNA aufschreiben und daraus eine Schmerzgrenze als Zahl ableiten.',
+            ],
+            [
+              'Am fremden Anker entlang',
+              'Deine Gegenangebote liegen alle in der Nähe der ersten Zahl der anderen Seite.',
+              'Anker benennen, Umfang klären, begründeten Gegenanker setzen.',
+            ],
+            [
+              'Abschluss um jeden Preis',
+              'Du sagst unter deiner Schmerzgrenze zu, weil sich Scheitern wie eine Niederlage anfühlt.',
+              'Ohne ZOPA ist Scheitern richtig. Vorher prüfen, ob Umfang oder Termin beweglich sind.',
+            ],
+            [
+              'Bluff mit schwacher BATNA',
+              'Du drohst mit Abbruch, obwohl du keine Alternative hast.',
+              'Die BATNA nur offenlegen, wenn sie belastbar ist. Als plumpe Drohung vergiftet sie das Klima.',
+            ],
+          ],
+        },
+        {
+          kind: 'example',
+          title: 'Gehaltsverhandlung vorbereiten',
+          bad: 'Jonas geht unvorbereitet ins Gespräch und wartet ab, was die Chefin anbietet. Sie ankert bei 62.000 Euro, er verhandelt mühsam auf 64.000 hoch – ohne zu wissen, dass vergleichbare Stellen bei 75.000 liegen und seine Chefin intern bis 72.000 freigegeben bekommen hatte.',
+          good: 'Vor dem Gespräch recherchiert Mara Gehaltsbenchmarks für ihre Rolle, führt zwei Gespräche mit anderen Arbeitgebern (eins davon mündet in einem konkreten Angebot – ihre BATNA) und legt ihre Zielzahl fest. Im Gespräch ankert sie zuerst: „Auf Basis der Marktdaten für vergleichbare Positionen und meiner Ergebnisse im letzten Jahr halte ich 78.000 Euro für angemessen."',
+          note: 'Jonas verhandelt ohne Alternative am Anker der Chefin entlang und endet 8.000 Euro unter ihrem Spielraum. Mara kennt BATNA, Markt und Ziel und ankert zuerst.',
+        },
+        {
+          kind: 'text',
+          heading: 'Vor und in der Verhandlung',
+          body: 'Vor dem Termin:\n1. BATNA aufschreiben: Was tust du konkret, wenn es keine Einigung gibt?\n2. Daraus Schmerzgrenze und Ziel als Zahlen ableiten.\n3. Die BATNA der Gegenseite schätzen: Wie dringend braucht sie den Abschluss?\n4. Den eigenen Anker mit Begründung vorbereiten.\n\nIm Termin:\n5. Fremde Anker sofort benennen und den Umfang klären.\n6. Unter deiner Schmerzgrenze sagst du nicht zu: Bedenkzeit erbitten oder Umfang und Termin ins Spiel bringen.',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Du setzt den ersten Anker',
+              phrase:
+                'Wir kalkulieren mit 1.150 Euro pro Tag. Das ist der Satz, zu dem wir die erste Ausbaustufe geliefert haben.',
+            },
+            {
+              situation: 'Die Gegenseite nennt eine überraschende Zahl',
+              phrase: 'Die Zahl überrascht mich. Welcher Umfang steckt für Sie dahinter?',
+            },
+            {
+              situation: 'Das Angebot liegt unter deiner Schmerzgrenze',
+              phrase:
+                'Zu diesem Preis kann ich den Umfang nicht seriös liefern. Was davon brauchen Sie zum Start?',
+            },
+            {
+              situation: 'Du brauchst Zeit, bevor du zusagst',
+              phrase: 'Das will ich durchrechnen. Sie hören morgen bis zwölf Uhr von mir.',
+            },
+            {
+              situation: 'Du willst die Lage der Gegenseite verstehen',
+              phrase: 'Was passiert bei Ihnen, wenn wir uns heute nicht einigen?',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -269,12 +573,6 @@ export const negotiation: Module = {
             'ZOPA = Bereich zwischen den Grenzwerten beider Seiten; ohne Überlappung ist kein Abschluss sinnvoll.',
             'Der erste begründete Anker zieht das Ergebnis in seine Richtung – fremde Anker benennen und mit Gegenanker neu rahmen.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Gehaltsverhandlung vorbereiten',
-          good: 'Vor dem Gespräch recherchiert Mara Gehaltsbenchmarks für ihre Rolle, führt zwei Gespräche mit anderen Arbeitgebern (eins davon mündet in einem konkreten Angebot – ihre BATNA) und legt ihre Zielzahl fest. Im Gespräch ankert sie zuerst: „Auf Basis der Marktdaten für vergleichbare Positionen und meiner Ergebnisse im letzten Jahr halte ich 78.000 Euro für angemessen."',
-          bad: 'Jonas geht unvorbereitet ins Gespräch und wartet ab, was die Chefin anbietet. Sie ankert bei 62.000 Euro, er verhandelt mühsam auf 64.000 hoch – ohne zu wissen, dass vergleichbare Stellen bei 75.000 liegen und seine Chefin intern bis 72.000 freigegeben bekommen hatte.',
         },
       ],
       exercises: [
@@ -422,6 +720,48 @@ export const negotiation: Module = {
             'Ich habe eine Zielzahl und eine Untergrenze unterschieden.',
           ],
         },
+        {
+          kind: 'scenario',
+          id: 'negotiation-batna-s2',
+          situation:
+            'Der Rahmenvertrag für die Weiterentwicklung einer Mendix-App läuft aus. Herr Kaiser aus dem Einkauf sagt: „Ein anderer Anbieter macht uns die Weiterentwicklung für 900 Euro am Tag. Sie liegen bei 1.100." Du weißt: Dein Team hat die App gebaut und kennt die SAP-Anbindung, ein neuer Anbieter bräuchte Wochen Einarbeitung. Und deine Firma hat genug andere Anfragen.',
+          choices: [
+            {
+              text: '„Wir kommen Ihnen entgegen: 1.000 Euro, wenn Sie den Vertrag auf zwei Jahre verlängern. Dann haben Sie Planungssicherheit, und der Abstand zum anderen Angebot wird kleiner."',
+              quality: 'ok',
+              feedback:
+                'Laufzeit gegen Preis zu tauschen ist eine gute Idee. Aber du nimmst die 900 Euro ungeprüft als Maßstab und bewegst dich schon in der ersten Runde auf seinen Anker zu. Ob das andere Angebot überhaupt vergleichbar ist, weißt du nicht.',
+            },
+            {
+              text: '„Dann nehmen Sie doch den anderen Anbieter. Mal sehen, wie weit der ohne Kenntnis Ihrer App kommt. Wir haben genug andere Projekte."',
+              quality: 'bad',
+              feedback:
+                'Deine BATNA ist stark, aber du setzt sie als Drohung ein. Herr Kaiser kann jetzt kaum noch nachgeben, ohne das Gesicht zu verlieren. Selbst wenn er bleibt, hast du die Zusammenarbeit beschädigt.',
+            },
+            {
+              text: '„Danke, dass Sie das offen sagen. Enthalten die 900 Euro auch die Einarbeitung in Ihre App? Wir arbeiten ab dem ersten Tag weiter. Deshalb bleiben wir bei 1.100."',
+              quality: 'best',
+              feedback:
+                'Du benennst den Anker, prüfst, ob er vergleichbar ist, und begründest deinen Satz mit dem, was der Kunde ohne dich erst aufbauen müsste. Deine eigene BATNA gibt dir die Ruhe, nicht nachzugeben. Du musst sie nicht als Drohung aussprechen.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'negotiation-batna-f2',
+          task: 'Transfer auf deinen Alltag: Welche Verhandlung steht in den nächsten Wochen an oder liegt kurz zurück – ein Angebot, ein Change Request, ein Termin, Personal für dein Projekt, dein Gehalt? Bereite sie schriftlich vor: deine BATNA, deine Schmerzgrenze und dein Ziel, die vermutete BATNA der Gegenseite, deinen Anker mit Begründung und deine Antwort, falls die andere Seite zuerst eine Zahl nennt.',
+          placeholder:
+            'Verhandlung: …\nMeine BATNA: …\nSchmerzgrenze / Ziel: …\nBATNA der Gegenseite: …\nMein Anker mit Begründung: „…"\nWenn sie zuerst ankern: „…"',
+          sampleSolution:
+            'Für deine eigene Verhandlung gibt es keine einzig richtige Lösung. So kann eine vollständige Vorbereitung aussehen:\n\nVerhandlung: Change Request für ein Genehmigungs-Dashboard, Gespräch mit der Projektleiterin des Kunden am Dienstag.\nMeine BATNA: Ohne Einigung bleibt das Dashboard draußen, und das Team arbeitet wie geplant am Backlog weiter. Kein Verlust, aber auch kein Zusatzumsatz.\nSchmerzgrenze / Ziel: Unter 10 Tagen könnten wir nur ohne ausreichenden Test liefern, das ist meine Grenze. Ziel sind die geschätzten 14 Tage.\nBATNA der Gegenseite: Sie hat das Dashboard ihrem Bereichsleiter zum Quartalsende versprochen. Ein anderer Dienstleister müsste sich erst einarbeiten. Sie braucht die Einigung dringender als wir.\nMein Anker mit Begründung: „Wir schätzen 14 Tage. Die Aufschlüsselung nach Masken, Rechten und Test hänge ich an. Sie folgt denselben Sätzen wie die letzten drei Change Requests."\nWenn sie zuerst ankern: „Acht Tage überraschen mich. Welchen Umfang haben Sie dabei im Kopf? Dann zeige ich Ihnen, wo unsere Schätzung herkommt."',
+          checklist: [
+            'Ich habe meine BATNA konkret und ehrlich benannt, nicht schöngerechnet.',
+            'Ich habe Schmerzgrenze und Ziel als zwei getrennte Werte festgelegt.',
+            'Ich habe die BATNA der Gegenseite eingeschätzt und weiß, wer den Abschluss dringender braucht.',
+            'Mein Anker ist ambitioniert und mit einem nachvollziehbaren Maßstab begründet.',
+            'Ich habe eine Antwort vorbereitet, falls die andere Seite zuerst eine Zahl nennt.',
+          ],
+        },
       ],
     },
     {
@@ -430,22 +770,171 @@ export const negotiation: Module = {
       theory: [
         {
           kind: 'text',
-          body: '„Zu teuer." – „Dafür haben wir keine Zeit." – „Das haben wir schon mal probiert." Einwände gehören zu jedem Überzeugungsprozess, ob im Kundengespräch oder im internen Meeting. Die meisten Menschen reagieren darauf falsch: Sie argumentieren sofort dagegen – und erzeugen damit Gegendruck, der den anderen nur tiefer in seine Ablehnung treibt.\n\nProfis behandeln Einwände anders: Sie verstehen sie zunächst als Information. Ein Einwand zeigt, dass sich der andere mit dem Vorschlag beschäftigt – totales Desinteresse äußert sich in Schweigen, nicht in Widerspruch. Die Kunst liegt darin, den Einwand ernst zu nehmen, seinen Kern zu verstehen und dann passgenau zu antworten.',
+          heading: 'Die Demo, die mit „Wir melden uns" endet',
+          body: 'Pre-Sales-Demo beim Kunden. Du zeigst eine Mendix-App für den Monatsabschluss, und Herr Vogt, Leiter Controlling, unterbricht: „Das ist uns zu teuer. Excel funktioniert doch auch." Du hältst sofort dagegen: Rollen und Rechte, Freigabe-Workflow, Audit-Trail, Schnittstelle zu SAP. Herr Vogt nickt, wird immer stiller und verabschiedet sich mit „Wir melden uns". Er meldet sich nicht.\n\nSpäter erfährst du, was los war: Herr Vogt hatte vor zwei Jahren ein Tool eingeführt, das gescheitert ist, und will kein zweites Mal vor der Geschäftsführung stehen. Der Preis war nicht das Hindernis, und deine Funktionsliste hat seine Sorge nicht einmal berührt. Diese Lektion zeigt dir, wie du einen Einwand erst verstehst und dann so beantwortest, dass dein Gegenüber seinen Nutzen erkennt.',
+        },
+        {
+          kind: 'text',
+          heading: 'Ein Einwand ist eine Information',
+          body: '„Zu teuer." – „Dafür haben wir keine Zeit." – „Das haben wir schon mal probiert." Einwände gehören zu jedem Überzeugungsprozess, beim Kunden wie im Team. Die meisten Menschen argumentieren sofort dagegen und erzeugen damit Gegendruck, der den anderen nur tiefer in seine Ablehnung treibt.\n\nVerstehe einen Einwand zuerst als Information. Er zeigt, dass sich der andere mit deinem Vorschlag beschäftigt: Desinteresse äußert sich in Schweigen, nicht in Widerspruch. Die Kunst liegt darin, den Einwand ernst zu nehmen, seinen Kern zu verstehen und dann passgenau zu antworten. Daraus ergibt sich eine feste Reihenfolge.',
+        },
+        {
+          kind: 'flow',
+          title: 'Vom Einwand zur Antwort',
+          steps: [
+            { label: 'Annehmen', text: 'Ausreden lassen, nicht sofort widersprechen.' },
+            { label: 'Präzisieren', text: 'Nachfragen, was genau gemeint ist.' },
+            { label: 'Prüfen', text: 'Klären, ob es der wirkliche Grund ist.' },
+            { label: 'Beantworten', text: 'Den wahren Kern anerkennen, mit Nutzen antworten.' },
+          ],
+          caption:
+            'Erst verstehen, dann überzeugen. Wer bei Schritt 4 anfängt, antwortet oft auf den falschen Einwand.',
+        },
+        {
+          kind: 'text',
+          heading: 'Rückfrage: den Einwand präzisieren lassen',
+          body: 'Die Rückfragetechnik dreht den Spieß um: Statt sofort zu antworten, lässt du den Einwand präzisieren. „Zu teuer – im Vergleich wozu?" oder „Was genau meinen Sie mit zu aufwendig – die Einführung oder den laufenden Betrieb?" Das hat drei Effekte: Du gewinnst Zeit, du zwingst Pauschalkritik zur Konkretisierung, und oft entkräftet sich der Einwand beim Präzisieren von selbst. Außerdem signalisiert die Rückfrage echtes Interesse statt Verteidigungsreflex.\n\nEine Rückfrage ist kein Verhör. Ein, zwei Fragen genügen, dann antwortest du. Einen Einwand auf später zu verschieben, hilft dagegen nicht: Unbeantwortet arbeitet er im Hintergrund weiter.',
+        },
+        {
+          kind: 'example',
+          title: 'Reaktion auf „Das ist uns zu teuer"',
+          bad: '„Teuer? Also unsere Lösung hat immerhin eine KI-gestützte Analyse, ein konfigurierbares Dashboard, Single Sign-on, eine REST-API und über 40 Integrationen – das ist der Preis absolut wert, das kann sonst keiner am Markt."',
+          good: '„Verstehe ich – zu teuer im Vergleich zu Ihrem Budget oder zu einem anderen Angebot? (Kunde: Zum Budget, wir haben 40.000 eingeplant.) Danke, das hilft. Dann lassen Sie uns schauen, welcher Leistungsumfang in die 40.000 passt – die Module für die Jahresabschlüsse, die Ihr Team die meiste Zeit kosten, bekommen wir darin unter."',
+          note: 'Die erste Antwort verteidigt den Preis mit Funktionen, nach denen niemand gefragt hat. Die zweite findet mit einer Rückfrage heraus, dass es um eine Budgetgrenze geht, und macht daraus eine lösbare Aufgabe.',
         },
         {
           kind: 'text',
           heading: 'Einwand oder Vorwand?',
-          body: 'Zuerst gilt es zu unterscheiden: Ein Einwand ist ein echtes sachliches Bedenken – der andere hat ein reales Problem mit deinem Vorschlag (Budget, Risiko, Aufwand) und ist bei einer guten Antwort gesprächsbereit. Ein Vorwand dagegen ist ein vorgeschobener Grund: Die wahre Ablehnung liegt woanders (keine Entscheidungsbefugnis, kein Vertrauen, kein Interesse), wird aber nicht ausgesprochen.\n\nDer Unterschied ist entscheidend, denn gegen Vorwände kannst du nicht anargumentieren – widerlegst du einen, taucht sofort der nächste auf. Der klassische Test ist die hypothetische Frage: „Angenommen, wir lösen das Budgetthema – würden Sie dann starten?" Kommt ein klares Ja, war es ein echter Einwand, und du weißt, woran du arbeiten musst. Kommt ein Zögern oder ein „Na ja, da wäre auch noch …", liegt das eigentliche Hindernis woanders – und genau das solltest du dann behutsam erfragen.',
+          body: 'Ein Einwand ist ein echtes sachliches Bedenken: Der andere hat ein reales Problem mit deinem Vorschlag (Budget, Risiko, Aufwand) und ist bei einer guten Antwort gesprächsbereit. Ein Vorwand ist ein vorgeschobener Grund: Die wahre Ablehnung liegt woanders (keine Entscheidungsbefugnis, kein Vertrauen, kein Interesse, eine schlechte Erfahrung), wird aber nicht ausgesprochen. Am Thema erkennst du den Unterschied nicht und am Tonfall auch nicht: Ein Preiseinwand kann eine echte Budgetgrenze sein oder fehlendes Vertrauen verdecken.\n\nGegen Vorwände kannst du nicht anargumentieren. Widerlegst du einen, taucht sofort der nächste auf. Der klassische Test ist die hypothetische Frage: „Angenommen, wir lösen das Budgetthema – würden Sie dann starten?" Kommt ein klares Ja, war es ein echter Einwand, und du weißt, woran du arbeiten musst. Kommt ein Zögern oder ein „Na ja, da wäre auch noch …", liegt das eigentliche Hindernis woanders. Das erfragst du dann behutsam.',
+        },
+        {
+          kind: 'example',
+          title: 'Angebotsgespräch: „Für so ein Projekt haben wir gerade keine Zeit."',
+          bad: '„Das ist kaum Aufwand für Sie. Wir brauchen nur zwei Workshops mit Ihren Key-Usern, den Rest machen wir."',
+          good: '„Angenommen, wir legen den Start so, dass Ihr Team in den nächsten acht Wochen nur zwei Workshops hat – würden Sie dann starten? (Zögern.) Ich habe den Eindruck, es geht um mehr als die Zeit. Was müsste passieren, damit Sie sich mit dem Projekt sicher fühlen?"',
+          note: 'Die erste Antwort widerlegt den Zeiteinwand und erfährt nichts. Die zweite prüft mit der hypothetischen Frage, ob er echt ist. Das Zögern zeigt, dass das Hindernis woanders liegt. Die offene Frage lädt ein, es zu nennen.',
         },
         {
           kind: 'text',
-          heading: 'Techniken: Bedingte Zustimmung und Rückfrage',
-          body: 'Die bedingte Zustimmung (auch Ja-aber-Technik, besser: Ja-und-Technik) nimmt dem Gespräch die Konfrontation: Du erkennst den berechtigten Kern des Einwands an, bevor du deine Sicht ergänzt. „Sie haben recht, die Umstellung kostet zunächst Zeit – gerade deshalb lohnt der Blick auf die Monate danach: Ab dem zweiten Quartal spart das Team pro Woche etwa einen Tag Handarbeit." Wichtig: Die Zustimmung muss ehrlich sein. Ein gespieltes „Da haben Sie völlig recht, ABER…" durchschaut jeder – das „aber" entwertet sonst die Zustimmung. Deshalb möglichst mit „und" oder „gerade deshalb" fortsetzen statt mit „aber".\n\nDie Rückfragetechnik dreht den Spieß um: Statt sofort zu antworten, lässt du den Einwand präzisieren. „Zu teuer – im Vergleich wozu?" oder „Was genau meinst du mit zu aufwendig – die Einführung oder den laufenden Betrieb?" Das hat drei Effekte: Du gewinnst Zeit, du zwingst Pauschalkritik zur Konkretisierung, und oft entkräftet sich der Einwand beim Präzisieren von selbst. Außerdem signalisiert die Rückfrage echtes Interesse statt Verteidigungsreflex.',
+          heading: 'Bedingte Zustimmung: den wahren Kern anerkennen',
+          body: 'Die bedingte Zustimmung (auch Ja-aber-Technik, besser: Ja-und-Technik) nimmt dem Gespräch die Konfrontation: Du erkennst den berechtigten Kern des Einwands an, bevor du deine Sicht ergänzt. „Sie haben recht, die Umstellung kostet zunächst Zeit – gerade deshalb lohnt der Blick auf die Monate danach: Ab dem zweiten Quartal spart das Team pro Woche etwa einen Tag Handarbeit."\n\nDie Zustimmung muss ehrlich sein. Ein gespieltes „Da haben Sie völlig recht, ABER …" durchschaut jeder, und das „aber" entwertet die Zustimmung. Setze deshalb mit „und" oder „gerade deshalb" fort. Du versteckst deine Meinung nicht, du schließt sie an den anerkannten Kern an, statt sie dagegenzusetzen.',
+        },
+        {
+          kind: 'example',
+          title:
+            'E-Mail der Projektleiterin: „Die Key-User-Schulung können wir uns sparen. Die App ist doch selbsterklärend."',
+          bad: '„Da haben Sie völlig recht, aber ohne Schulung wird es nach dem Go-live Probleme geben."',
+          good: '„Die App ist tatsächlich einfach zu bedienen, das hat die Demo gezeigt. Gerade deshalb reicht eine kurze Schulung: zwei Stunden pro Standort statt eines ganzen Tages. Für Sie heißt das: Ihre Key-User beantworten die Fragen der Kollegen in der ersten Woche selbst, und es landet nicht alles bei Ihnen."',
+          note: 'Das „aber" nimmt die Zustimmung sofort zurück, übrig bleibt eine Warnung. Die zweite Fassung erkennt den wahren Kern an, baut mit „gerade deshalb" darauf auf und endet mit einem Nutzen für die Projektleiterin.',
         },
         {
           kind: 'text',
           heading: 'Nutzenargumentation: Merkmal – Vorteil – Nutzen',
-          body: 'Überzeugen scheitert oft nicht an schwachen Argumenten, sondern an falsch gebauten: Viele zählen Merkmale auf („Das Tool hat eine automatische Berichtsfunktion und eine API") und hoffen, dass der andere sich den Nutzen selbst zusammenreimt. Tut er aber meist nicht.\n\nDie Nutzenargumentation baut jedes Argument in drei Stufen: Merkmal (was es ist) – Vorteil (was es generell bringt) – Nutzen (was es konkret für DIESEN Gesprächspartner bedeutet, angedockt an dessen Interessen). Aus „Das Tool hat eine automatische Berichtsfunktion" wird: „Das Tool erstellt die Monatsberichte automatisch (Merkmal). Das spart die manuelle Auswertung (Vorteil). Für dich heißt das: Die zwei Tage, die dein Team jeden Monatsanfang mit Excel verbringt, fallen weg – genau die Zeit, die dir für die Projektarbeit fehlt (Nutzen)."\n\nVoraussetzung dafür: Du musst die Interessen des anderen kennen – womit sich der Kreis zum Harvard-Konzept schließt. Wer erst fragt und zuhört, kann danach Nutzen statt Merkmale argumentieren. Deshalb gilt die Reihenfolge: erst verstehen, dann überzeugen.',
+          body: 'Überzeugen scheitert oft nicht an schwachen Argumenten, sondern an falsch gebauten. Viele zählen Merkmale auf („Das Tool hat eine automatische Berichtsfunktion und eine API") und hoffen, dass der andere sich den Nutzen selbst zusammenreimt. Das tut er meist nicht, und lange Listen ermüden. Drei präzise Nutzenargumente schlagen zehn aufgezählte Funktionen.\n\nDie Nutzenargumentation baut jedes Argument in drei Stufen. Das Merkmal ist der Fakt und bleibt die Basis. Der Vorteil ist das, was er allgemein bringt. Der Nutzen ist das, was er für genau diesen Gesprächspartner bedeutet. Dafür musst du seine Interessen kennen, und hier schließt sich der Kreis zum Harvard-Konzept: Wer erst fragt und zuhört, kann danach Nutzen statt Merkmale argumentieren.',
+        },
+        {
+          kind: 'flow',
+          title: 'Ein Argument in drei Stufen',
+          steps: [
+            {
+              marker: 'M',
+              label: 'Merkmal',
+              text: 'Das Tool erstellt die Monatsberichte automatisch.',
+            },
+            { marker: 'V', label: 'Vorteil', text: 'Die manuelle Auswertung entfällt.' },
+            {
+              marker: 'N',
+              label: 'Nutzen',
+              text: 'Die zwei Tage Excel zu Monatsbeginn fallen für dein Team weg.',
+            },
+          ],
+          caption:
+            'Derselbe Vorteil bedeutet für einen Controller etwas anderes als für eine Teamleiterin. Der Nutzen gehört immer zu einer Person.',
+        },
+        {
+          kind: 'example',
+          title: 'Herr Vogt in der Demo: „Excel funktioniert doch auch."',
+          bad: '„Die App kann viel mehr als Excel: Rollen und Rechte, Freigabe-Workflow, Audit-Trail und eine Schnittstelle zu SAP."',
+          good: '„Excel funktioniert, da haben Sie recht. Die App sammelt die Zahlen aller Standorte an einer Stelle, statt dass zwölf Dateien per Mail kommen. Für Sie heißt das: Der Abschluss steht am dritten Arbeitstag statt am sechsten, und niemand muss Versionen abgleichen. Wie lange dauert das bei Ihnen heute?"',
+          note: 'Die Funktionsliste überlässt Herrn Vogt die Übersetzung. Die zweite Antwort erkennt den Kern an, führt ein Merkmal bis zum Nutzen für ihn und fragt nach, ob der Nutzen trifft.',
+        },
+        {
+          kind: 'text',
+          heading: 'Woran du die alten Reflexe bei dir erkennst',
+          body: 'Einwände kommen, wenn du etwas durchsetzen willst. Genau dann springen diese Reflexe an:',
+        },
+        {
+          kind: 'table',
+          headers: ['Gewohnheit', 'Daran erkennst du sie', 'Gegenmittel'],
+          rows: [
+            [
+              'Sofort dagegenhalten',
+              'Du sagst „Das stimmt so nicht", bevor der andere fertig ist.',
+              'Ausreden lassen und eine Rückfrage stellen.',
+            ],
+            [
+              'Funktionen aufzählen',
+              'Deine Antwort auf einen Einwand ist eine Liste von Funktionen.',
+              'Ein Merkmal bis zum Nutzen für diese Person führen.',
+            ],
+            [
+              'Gegen Vorwände argumentieren',
+              'Du hast drei Einwände widerlegt, und ein vierter kommt.',
+              'Die hypothetische Frage stellen, dann nach dem eigentlichen Grund fragen.',
+            ],
+            [
+              'Gespielte Zustimmung',
+              'Auf „Sie haben recht" folgt bei dir fast immer „aber".',
+              'Nur zustimmen, wo du es meinst, und mit „gerade deshalb" weitermachen.',
+            ],
+            [
+              'Einwand vertagen',
+              '„Dazu kommen wir später", und später kommt nie.',
+              'Jetzt aufnehmen oder sichtbar notieren und sagen, wann du antwortest.',
+            ],
+          ],
+        },
+        {
+          kind: 'text',
+          heading: 'Was du im Moment tun kannst',
+          body: '1. Ausreden lassen, kurz Pause machen.\n2. Eine Rückfrage stellen: „Im Vergleich wozu?" oder „Was genau …?"\n3. Wenn du einen Vorwand vermutest: die hypothetische Frage.\n4. Den wahren Kern ehrlich anerkennen und mit „gerade deshalb" weitermachen.\n5. Mit einem Nutzen antworten, der an das Interesse deines Gegenübers anknüpft.\n6. Nachfragen, ob der Punkt damit geklärt ist.',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Der Kunde sagt „zu teuer"',
+              phrase: 'Zu teuer im Vergleich wozu: zu Ihrem Budget oder zu einem anderen Angebot?',
+            },
+            {
+              situation: 'Ein Einwand bleibt pauschal',
+              phrase: 'Was meinen Sie mit aufwendig: die Einführung oder den laufenden Betrieb?',
+            },
+            {
+              situation: 'Du vermutest einen Vorwand',
+              phrase: 'Angenommen, wir lösen das Budgetthema. Würden Sie dann starten?',
+            },
+            {
+              situation: 'Nach der hypothetischen Frage zögert dein Gegenüber',
+              phrase:
+                'Ich habe den Eindruck, es geht noch um etwas anderes. Was müsste passieren, damit Sie sich sicher fühlen?',
+            },
+            {
+              situation: 'Der Einwand hat einen wahren Kern',
+              phrase:
+                'Sie haben recht, die Umstellung kostet erst einmal Zeit. Gerade deshalb lohnt der Blick auf die Monate danach.',
+            },
+            {
+              situation: 'Jemand sagt: „Das haben wir schon mal probiert"',
+              phrase:
+                'Was hat den Versuch damals scheitern lassen? Ich will verstehen, ob das heute noch gilt.',
+            },
+            {
+              situation: 'Du willst wissen, ob der Einwand ausgeräumt ist',
+              phrase: 'Ist der Punkt damit für Sie geklärt, oder fehlt noch etwas?',
+            },
+          ],
         },
         {
           kind: 'keypoints',
@@ -457,12 +946,6 @@ export const negotiation: Module = {
             'Rückfragetechnik: Einwände präzisieren lassen („Zu teuer im Vergleich wozu?") statt reflexhaft zu verteidigen.',
             'Nutzenargumentation statt Merkmalsliste: Merkmal – Vorteil – konkreter Nutzen für genau diesen Gesprächspartner.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Reaktion auf „Das ist uns zu teuer"',
-          good: '„Verstehe ich – zu teuer im Vergleich zu Ihrem Budget oder zu einem anderen Angebot? (Kunde: Zum Budget, wir haben 40.000 eingeplant.) Danke, das hilft. Dann lassen Sie uns schauen, welcher Leistungsumfang in die 40.000 passt – die Module für die Jahresabschlüsse, die Ihr Team die meiste Zeit kosten, bekommen wir darin unter."',
-          bad: '„Teuer? Also unsere Lösung hat immerhin eine KI-gestützte Analyse, ein konfigurierbares Dashboard, Single Sign-on, eine REST-API und über 40 Integrationen – das ist der Preis absolut wert, das kann sonst keiner am Markt."',
         },
       ],
       exercises: [
@@ -607,6 +1090,48 @@ export const negotiation: Module = {
             'Meine bedingte Zustimmung erkennt den berechtigten Kern des Einwands ehrlich an.',
             'Ich habe mit „gerade deshalb" oder „und" fortgesetzt statt mit einem entwertenden „aber".',
             'Ich habe auf eine reine Feature-Aufzählung verzichtet.',
+          ],
+        },
+        {
+          kind: 'scenario',
+          id: 'negotiation-objections-s2',
+          situation:
+            'Anforderungs-Workshop beim Kunden. Du schlägst vor, das neue Reklamationsportal mit Mendix zu bauen. Herr Lange, Architekt des Kunden, verschränkt die Arme: „Low-Code ist doch was für Prototypen. Für unsere Kernprozesse ist das nichts."',
+          choices: [
+            {
+              text: '„Das ist ein veraltetes Vorurteil. Mendix läuft heute bei großen Unternehmen mit Tausenden Nutzern, mit CI/CD und voller Skalierbarkeit."',
+              quality: 'bad',
+              feedback:
+                'Du hältst sofort dagegen und nennst seine Erfahrung ein Vorurteil. Herr Lange muss jetzt sein Urteil verteidigen, und die Funktionsliste beantwortet keine Sorge, die du kennst.',
+            },
+            {
+              text: '„Was macht Sie da skeptisch: Performance, Wartbarkeit oder etwas, das Sie erlebt haben? Dann zeige ich Ihnen gezielt, wie wir genau das lösen."',
+              quality: 'best',
+              feedback:
+                'Die Rückfrage macht aus dem Pauschalurteil einen konkreten Punkt, auf den du passgenau antworten kannst. Herr Lange wird als Fachmann ernst genommen, und du erfährst, ob hinter dem Einwand eine schlechte Erfahrung steckt.',
+            },
+            {
+              text: '„Die Sorge höre ich öfter. Wir haben schon mehrere Kernprozesse mit Mendix umgesetzt. Ich schicke Ihnen gern zwei Referenzprojekte dazu."',
+              quality: 'ok',
+              feedback:
+                'Ruhig und mit Belegen, das ist besser als Widerspruch. Aber du antwortest auf einen Einwand, den du noch nicht verstanden hast. Geht es Herrn Lange um Wartbarkeit, helfen ihm Referenzen über Nutzerzahlen wenig.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'negotiation-objections-f2',
+          task: 'Transfer auf deinen Alltag: Welcher Einwand begegnet dir immer wieder, oder welchen erwartest du im nächsten Termin – in einer Demo, einem Angebotsgespräch, einem Sprint-Review oder im Team? Schreib ihn wörtlich auf und bereite deine Antwort vor: eine Rückfrage, die hypothetische Frage für den Fall eines Vorwands, eine bedingte Zustimmung und ein Nutzenargument, das an das Interesse deines Gegenübers anknüpft.',
+          placeholder:
+            'Der Einwand: „…"\nWer sagt ihn, und was ist ihm wichtig: …\nMeine Rückfrage: „…"\nHypothetische Frage: „…"\nBedingte Zustimmung: „…"\nNutzen: „…"',
+          sampleSolution:
+            'Für deinen eigenen Einwand gibt es keine einzig richtige Lösung. So kann eine vollständige Vorbereitung aussehen:\n\nDer Einwand: „Automatisierte Tests? Dafür haben wir kein Budget." (Projektleiterin des Kunden, nächster Jour fixe)\nWer sagt ihn, und was ist ihr wichtig: Sie muss dem Lenkungsausschuss einen stabilen Go-live melden und hat ein festes Budget.\nMeine Rückfrage: „Kein Budget im Vergleich wozu – im aktuellen Sprint oder im Gesamtprojekt?"\nHypothetische Frage: „Angenommen, die Tests kosten im Gesamtprojekt nichts extra, weil dafür weniger manuell getestet wird – wären Sie dann dabei?"\nBedingte Zustimmung: „Sie haben recht, die Tests aufzusetzen kostet erst einmal drei Tage. Gerade deshalb schlage ich es jetzt vor, solange die App noch klein ist."\nNutzen: „Für Sie heißt das: Vor jedem Release läuft der Regressionstest in zehn Minuten statt an zwei Tagen mit Ihren Key-Usern. Ihr Go-live-Termin hängt dann nicht mehr an der Testphase."',
+          checklist: [
+            'Ich habe den Einwand wörtlich aufgeschrieben, nicht meine Deutung davon.',
+            'Meine Rückfrage lässt den Einwand präzisieren, ohne zu verhören.',
+            'Ich habe eine hypothetische Frage, mit der ich Einwand und Vorwand unterscheiden kann.',
+            'Meine bedingte Zustimmung erkennt einen echten Kern an und geht mit „und" oder „gerade deshalb" weiter.',
+            'Mein Nutzen knüpft an das an, was meinem Gegenüber wichtig ist, nicht an eine Funktion.',
           ],
         },
       ],

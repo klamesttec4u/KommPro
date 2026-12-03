@@ -13,12 +13,38 @@ export const listeningQuestioning: Module = {
       theory: [
         {
           kind: 'text',
-          body: 'Die meisten Menschen hören nicht zu, um zu verstehen – sie hören zu, um zu antworten. Während das Gegenüber noch spricht, formulieren wir innerlich schon unsere Erwiderung, suchen nach Gegenargumenten oder schweifen gedanklich zur nächsten Deadline ab. Das Ergebnis: Wir verpassen die Hälfte, interpretieren den Rest und wundern uns über Missverständnisse.\n\nAktives Zuhören – geprägt durch Carl Rogers – ist das Gegenprogramm: Du richtest deine volle Aufmerksamkeit auf das Gegenüber, prüfst dein Verständnis laut und gibst dem anderen das Gefühl, wirklich gehört zu werden. Das ist kein weiches „Nice-to-have", sondern ein Werkzeug mit messbarem Business-Nutzen: weniger Rückfragen, bessere Anforderungsklärung, schnellere Deeskalation in Konflikten.',
+          heading: 'Ein Workshop, in dem alle genickt haben',
+          body: 'Anforderungs-Workshop für eine Reklamations-App. Frau Brandt, Key-Userin aus dem Kundenservice, erklärt den heutigen Ablauf: „Die Gutschrift gibt eigentlich der Teamleiter frei, meistens jedenfalls." Du hast den Freigabe-Workflow in diesem Moment schon im Kopf modelliert, nickst und notierst: „Freigabe: Teamleiter". Drei Wochen später im Sprint-Review fragt sie: „Und wo sind die Fälle über 500 Euro? Die gehen doch an die Bereichsleitung."\n\nFrau Brandt hatte die Ausnahme angekündigt, mit „eigentlich" und „meistens jedenfalls". Du hast die Wörter gehört, aber nicht aufgenommen, weil du innerlich schon bei der Lösung warst. Eine Rückfrage von zehn Sekunden hätte zwei Tage Umbau gespart. Diese Lektion zeigt dir, wie du so zuhörst, dass dir solche Stellen auffallen, und wie du dein Verständnis prüfst, bevor du darauf baust.',
+        },
+        {
+          kind: 'text',
+          heading: 'Zuhören, um zu verstehen',
+          body: 'Die meisten Menschen hören nicht zu, um zu verstehen – sie hören zu, um zu antworten. Während das Gegenüber noch spricht, formulieren wir innerlich schon unsere Erwiderung, suchen nach Gegenargumenten oder schweifen gedanklich zur nächsten Deadline ab. In der Beratung kommt eine weitere Variante dazu: Wir bauen im Kopf schon die Lösung. Das Ergebnis ist dasselbe: Wir verpassen einen Teil, interpretieren den Rest und wundern uns über Missverständnisse.\n\nAktives Zuhören ist das Gegenprogramm. Der Begriff geht auf den Psychologen Carl Rogers zurück. Du richtest deine volle Aufmerksamkeit auf das Gegenüber, prüfst dein Verständnis laut und gibst dem anderen das Gefühl, wirklich gehört zu werden. Das ist kein weiches „Nice-to-have", sondern Handwerk mit handfestem Nutzen: weniger Rückfragen, bessere Anforderungsklärung, schnellere Deeskalation in Konflikten.',
         },
         {
           kind: 'text',
           heading: 'Die drei Stufen des aktiven Zuhörens',
           body: 'Aktives Zuhören lässt sich in drei aufeinander aufbauende Stufen gliedern. Stufe 1 ist das aufmerksame Zuhören: Blickkontakt, zugewandte Haltung, kurze Bestätigungssignale („mhm", Nicken) – und vor allem: nicht unterbrechen, Handy weg, Laptop zu.\n\nStufe 2 ist das Paraphrasieren: Du gibst den Sachinhalt mit eigenen Worten wieder („Wenn ich dich richtig verstehe, geht es dir vor allem darum, dass der Termin unrealistisch ist?"). Das klingt simpel, hat aber doppelte Wirkung: Du prüfst dein Verständnis, und das Gegenüber kann sofort korrigieren.\n\nStufe 3 ist das Verbalisieren von Gefühlen: Du spiegelst die emotionale Ebene, die mitschwingt („Ich habe den Eindruck, das ärgert dich ziemlich."). Gerade in angespannten Situationen wirkt das oft wie ein Ventil – das Gegenüber fühlt sich ernst genommen und kann wieder sachlich werden.',
+        },
+        {
+          kind: 'flow',
+          title: 'Drei Stufen und was sie bewirken',
+          steps: [
+            {
+              label: 'Aufmerksam zuhören',
+              text: 'Der andere merkt, dass du bei ihm bist, und erzählt weiter.',
+            },
+            {
+              label: 'Paraphrasieren',
+              text: 'Du gibst die Sache zurück, er bestätigt oder korrigiert.',
+            },
+            {
+              label: 'Gefühle verbalisieren',
+              text: 'Du sprichst an, was mitschwingt, und der Druck lässt nach.',
+            },
+          ],
+          caption:
+            'Jede Stufe baut auf der vorigen auf. Die Gliederung in drei Stufen ist eine verbreitete Darstellung aus dem Kommunikationstraining.',
         },
         {
           kind: 'table',
@@ -42,6 +68,121 @@ export const listeningQuestioning: Module = {
           ],
         },
         {
+          kind: 'example',
+          title: 'Im Workshop: Frau Brandt beschreibt die Freigabe',
+          bad: 'Du nickst, notierst „Freigabe: Teamleiter" und fragst: „Gut. Und wie geht es nach der Freigabe weiter?"',
+          good: '„Ich fasse kurz zusammen, damit ich es richtig aufnehme: Im Normalfall gibt der Teamleiter die Gutschrift frei. Sie sagen meistens – in welchen Fällen läuft es anders?"',
+          note: 'Die Paraphrase gibt Frau Brandt die Gelegenheit zu korrigieren, und die Nachfrage greift genau das Wort auf, hinter dem die Ausnahme steckt. Weichmacher wie „eigentlich", „meistens" oder „normalerweise" weisen in Anforderungsgesprächen oft auf einen Sonderfall hin.',
+        },
+        {
+          kind: 'text',
+          heading: 'Paraphrasieren, ohne wie ein Papagei zu klingen',
+          body: 'Eine gute Paraphrase ist kürzer als das Original und steht in deinen eigenen Worten. Wörtliches Wiederholen wirkt papageienhaft und prüft nichts: Einen Satz kannst du nachsprechen, ohne ihn verstanden zu haben. Drei Dinge machen sie brauchbar:\n\n1. Verdichten: aus drei Minuten Erzählung den Kern in ein bis zwei Sätzen.\n2. Als Frage formulieren, nicht als Feststellung: „Verstehe ich richtig, dass …?" lässt Raum für Korrektur.\n3. Ordnen, wenn vieles durcheinander kam: „Ich höre zwei Themen, den Termin und die Zuständigkeit."\n\nIm Kundengespräch lohnt sich die Paraphrase immer dann, wenn du gleich etwas aufschreibst, schätzt oder baust. Ein „Nein, nicht ganz" ist dabei kein Misserfolg, sondern genau der Zweck.',
+        },
+        {
+          kind: 'example',
+          title: 'Ein Kollege berichtet frustriert von einem Kundentermin',
+          bad: '„Ach, das kenne ich, mir ist letztes Jahr was viel Schlimmeres passiert – warte, das muss ich dir erzählen. Und übrigens: Du hättest das von Anfang an schriftlich festhalten müssen."',
+          good: '„Verstehe ich richtig: Der Kunde hat die Anforderungen mitten im Projekt geändert, und du sollst es trotzdem im alten Zeitplan schaffen? Das klingt richtig frustrierend. Was wäre aus deiner Sicht jetzt der nächste Schritt?"',
+          note: 'Die erste Antwort zieht das Thema auf sich und schiebt einen Ratschlag nach, um den niemand gebeten hat. Die zweite paraphrasiert die Sache, benennt das Gefühl und gibt dem Kollegen mit einer offenen Frage das Steuer zurück.',
+        },
+        {
+          kind: 'text',
+          heading: 'Gefühle ansprechen – auch beim Kunden',
+          body: 'Stufe 3 fällt in der IT vielen am schwersten, weil sie nach Psychologie klingt. Gemeint ist etwas Einfaches: Du sagst in einem Satz, was du wahrnimmst, und zwar als Eindruck, nicht als Diagnose. „Ich merke, das ärgert Sie" kann der andere annehmen oder zurechtrücken. „Sie sind ja ganz schön aufgebracht" ist ein Urteil.\n\nWer sich mit seinem Ärger ernst genommen fühlt, muss ihn nicht mehr lauter beweisen. Beim Kunden nennst du das Gefühl und seinen Grund in einem Atemzug und gehst erst danach zur Sache über. Verständnis zeigen heißt dabei weder zustimmen noch Schuld übernehmen.',
+        },
+        {
+          kind: 'example',
+          title: 'Im Jour fixe: Herr Demir ärgert sich über die zweite Terminverschiebung',
+          bad: '„Die Verschiebung liegt an den Testdaten, die wir aus Ihrem Haus erst letzte Woche bekommen haben. Das stand auch so im Statusbericht."',
+          good: '„Zwei Verschiebungen nacheinander, und Sie haben den Termin intern schon angekündigt – ich verstehe, dass Sie das ärgert. Was ist für Sie jetzt am wichtigsten: ein neuer Termin, auf den Sie sich verlassen können, oder ein Teil der Funktionen zum alten Datum?"',
+          note: 'Die erste Antwort mag stimmen, kommt aber als Schuldzuweisung an, und Herr Demir wird lauter. Die zweite nimmt erst den Ärger und seinen Grund auf und fragt dann, was er braucht. Über die Testdaten könnt ihr reden, sobald er wieder zuhört.',
+        },
+        {
+          kind: 'text',
+          heading: 'Typische Zuhör-Fehler',
+          body: 'Die häufigsten Fehler wirken harmlos, zerstören aber genau das, was Zuhören leisten soll. Meist sind sie gut gemeint; entscheidend ist, was beim anderen ankommt. Lies die Tabelle mit einem Gespräch der letzten Tage im Kopf.\n\nDie Faustregel für alle sechs: erst vollständig verstehen, dann – und nur wenn gewünscht – bewerten oder raten.',
+        },
+        {
+          kind: 'table',
+          headers: ['Gewohnheit', 'Daran erkennst du sie', 'Gegenmittel'],
+          rows: [
+            [
+              'Unterbrechen und Sätze zu Ende führen',
+              'Du beendest die Sätze anderer. Das signalisiert: „Ich weiß schon, was du sagen willst."',
+              'Ausreden lassen und danach zwei Sekunden warten.',
+            ],
+            [
+              'Ungefragte Ratschläge',
+              'Deine Sätze beginnen mit „Du musst einfach …". Du überspringst das Verstehen und belehrst.',
+              'Fragen, ob ein Rat gewünscht ist.',
+            ],
+            [
+              'Das Gespräch auf sich selbst ziehen',
+              'Du sagst „Das kenne ich, bei mir war das so …". Aus dem Zuhören wird eine Bühne für den Zuhörer.',
+              'Die eigene Geschichte zurückhalten, bis sie gefragt ist.',
+            ],
+            [
+              'Scheinzuhören',
+              'Du nickst, sagst „mhm" und checkst nebenbei Mails. Das fliegt fast immer auf, spätestens bei der ersten Rückfrage.',
+              'Ganz zuhören oder ehrlich einen späteren Zeitpunkt anbieten.',
+            ],
+            [
+              'Vorschnelles Bewerten',
+              'Du sagst „Das siehst du falsch", bevor der andere fertig ist. Wer sich beim Erzählen schon verurteilt fühlt, hört auf, offen zu sprechen.',
+              'Erst paraphrasieren, dann die eigene Sicht sagen.',
+            ],
+            [
+              'Im Kopf schon die Lösung bauen',
+              'Du denkst beim Zuhören an Datenmodell und Workflow und überhörst Wörter wie „eigentlich" oder „meistens".',
+              'Stichworte notieren statt Lösungen. Modelliert wird nach dem Gespräch.',
+            ],
+          ],
+        },
+        {
+          kind: 'example',
+          title:
+            'E-Mail einer Key-Userin: „Schon wieder testen? Wir haben auch noch ein Tagesgeschäft."',
+          bad: '„Hallo Frau Kessler, der Test ist im Projektplan vorgesehen und Voraussetzung für die Abnahme. Bitte führen Sie ihn bis Freitag durch."',
+          good: '„Hallo Frau Kessler, Sie testen die Erfassungsmaske jetzt zum dritten Mal, und das neben dem Tagesgeschäft – ich verstehe, dass das zu viel wird. Geht es Ihnen vor allem um den Zeitaufwand? Dann grenze ich den Test auf die zwei geänderten Felder ein, das sind etwa zehn Minuten. Wenn mehr dahintersteckt, rufe ich Sie gern an."',
+          note: 'Schriftlich fehlen Nicken und Tonfall, deshalb muss das Zuhören im Text stehen: erst wiedergeben, was angekommen ist, dann das Verständnis als Frage prüfen, danach der Vorschlag. Die erste Antwort ist korrekt und sagt Frau Kessler trotzdem, dass ihr Einwand niemanden interessiert.',
+        },
+        {
+          kind: 'text',
+          heading: 'Im Gespräch: vier Handgriffe',
+          body: 'Wenn jemand etwas Wichtiges erzählt oder du merkst, dass du innerlich schon antwortest:\n\n1. Störquellen weg: Laptop zu, oder ansagen, dass du mitschreibst. Geht es gerade nicht, biete einen festen späteren Zeitpunkt an.\n2. Ausreden lassen und auf Weichmacher achten: „eigentlich", „meistens", „im Prinzip".\n3. Paraphrasieren, bevor du antwortest: den Kern in ein bis zwei Sätzen, als Frage.\n4. Wenn Ärger oder Sorge mitschwingt: das Gefühl in einem Satz ansprechen. Erst danach kommt deine Sicht, dein Vorschlag oder die nächste Frage.',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Du willst prüfen, ob du eine Anforderung richtig verstanden hast',
+              phrase:
+                'Ich fasse kurz zusammen, was bei mir angekommen ist. Korrigieren Sie mich bitte.',
+            },
+            {
+              situation: 'Jemand sagt „eigentlich", „meistens" oder „normalerweise"',
+              phrase: 'Sie sagen meistens. Wann läuft es anders?',
+            },
+            {
+              situation: 'Der Kunde ist verärgert',
+              phrase:
+                'Ich merke, dass Sie das ärgert, und kann es nachvollziehen. Was ist für Sie jetzt am wichtigsten?',
+            },
+            {
+              situation:
+                'Ein Kollege will etwas loswerden, und dir liegt schon ein Rat auf der Zunge',
+              phrase: 'Willst du eine Idee dazu hören, oder erst mal nur erzählen?',
+            },
+            {
+              situation: 'Du kannst gerade nicht richtig zuhören',
+              phrase:
+                'Ich will dir richtig zuhören, und das geht gerade nicht. Passt es um Viertel nach zwei?',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -50,18 +191,8 @@ export const listeningQuestioning: Module = {
             'Paraphrasieren prüft Verständnis und gibt dem Gegenüber die Chance zur Korrektur.',
             'Gefühle verbalisieren deeskaliert – wer sich verstanden fühlt, kann wieder sachlich werden.',
             'Typische Fehler: unterbrechen, ungefragte Ratschläge, das Thema auf sich selbst ziehen.',
+            'Im Kundengespräch: Wörter wie „eigentlich" und „meistens" kündigen Ausnahmen an. Nachfragen, bevor du baust.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Ein Kollege berichtet frustriert von einem Kundentermin',
-          good: '„Verstehe ich richtig: Der Kunde hat die Anforderungen mitten im Projekt geändert, und du sollst es trotzdem im alten Zeitplan schaffen? Das klingt richtig frustrierend. Was wäre aus deiner Sicht jetzt der nächste Schritt?"',
-          bad: '„Ach, das kenne ich, mir ist letztes Jahr was viel Schlimmeres passiert – warte, das muss ich dir erzählen. Und übrigens: Du hättest das von Anfang an schriftlich festhalten müssen."',
-        },
-        {
-          kind: 'text',
-          heading: 'Typische Zuhör-Fehler',
-          body: 'Die häufigsten Fehler wirken harmlos, zerstören aber genau das, was Zuhören leisten soll. Unterbrechen und Sätze zu Ende führen signalisiert: „Ich weiß schon, was du sagen willst." Ungefragte Ratschläge („Du musst einfach …") überspringen das Verstehen und degradieren das Gegenüber zum Empfänger von Belehrungen. Das Gespräch auf sich selbst ziehen („Das kenne ich, bei mir war das so …") macht aus Zuhören eine Bühne für den Zuhörer.\n\nAuch Scheinzuhören ist verbreitet: nicken, „mhm" sagen, nebenbei Mails checken. Das fliegt fast immer auf – spätestens bei der ersten Rückfrage. Und schließlich das vorschnelle Bewerten („Das siehst du falsch"): Wer sich beim Erzählen schon verurteilt fühlt, hört auf, offen zu sprechen. Die Faustregel: erst vollständig verstehen, dann – und nur wenn gewünscht – bewerten oder raten.',
         },
       ],
       exercises: [
@@ -208,6 +339,48 @@ export const listeningQuestioning: Module = {
             'Ich habe keinen Ratschlag gegeben und das Thema nicht auf mich gezogen.',
           ],
         },
+        {
+          kind: 'scenario',
+          id: 'listening-active-s2',
+          situation:
+            'Anforderungs-Workshop für eine Reisekosten-App. Du hast noch sechs Punkte auf der Agenda und vierzig Minuten Zeit. Frau Albers, Key-Userin aus der Buchhaltung, lehnt sich zurück und sagt: „Uns wurden schon zwei Tools versprochen, die Arbeit abnehmen sollten. Am Ende haben wir alles doppelt gepflegt."',
+          choices: [
+            {
+              text: '„Das kann ich gut verstehen. Diesmal sind Sie ja von Anfang an eingebunden, das macht den Unterschied. Lassen Sie uns mit den Belegarten weitermachen."',
+              quality: 'ok',
+              feedback:
+                'Du zeigst Verständnis, aber als Floskel: Was du verstanden hast, sagst du nicht. Dass es diesmal anders wird, hat Frau Albers schon zweimal gehört. Ihre Erfahrung bleibt ungenutzt, und ihre Skepsis sitzt weiter mit am Tisch.',
+            },
+            {
+              text: '„Zweimal ein neues Tool und danach doppelte Pflege – da wäre ich auch skeptisch. Was genau mussten Sie damals doppelt erfassen?"',
+              quality: 'best',
+              feedback:
+                'Du gibst die Sache in eigenen Worten wieder, nimmst die Skepsis ernst und fragst nach. Die Antwort ist zugleich eine Anforderung: Du erfährst, welche doppelte Erfassung die neue App auf keinen Fall wiederholen darf. Die zwei Minuten sind gut angelegt, denn wer sich gehört fühlt, arbeitet im Rest des Workshops mit.',
+            },
+            {
+              text: '„Das lag vermutlich an den damaligen Tools. Mendix ist deutlich flexibler, das sehen Sie gleich in der Demo. Kommen wir zu den Belegarten."',
+              quality: 'bad',
+              feedback:
+                'Du erklärst ihre Erfahrung weg und verkaufst, statt zuzuhören. Bei Frau Albers kommt an: Mein Einwand stört den Ablauf. Sie wird für den Rest des Workshops höflich nicken und ihre Bedenken dort äußern, wo du sie nicht mehr hörst.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'listening-active-f2',
+          task: 'Transfer auf deinen Alltag: Nimm ein Gespräch aus den letzten zwei Wochen, in dem du zu früh geantwortet, eine Lösung angeboten oder nur nebenbei zugehört hast – im Workshop, im Jour fixe, im Daily oder am Telefon. Schreibe auf, was dein Gegenüber gesagt hat und wie du reagiert hast. Benenne deinen Zuhör-Fehler und formuliere, was du heute sagen würdest: eine Paraphrase, wenn es passt eine Verbalisierung des Gefühls, und eine offene Frage.',
+          placeholder:
+            'Gesagt wurde: „…"\nMeine Reaktion damals: …\nMein Zuhör-Fehler: …\nParaphrase: „…"\nGefühl (falls passend): „…"\nOffene Frage: „…"',
+          sampleSolution:
+            'Für dein eigenes Gespräch gibt es keine einzig richtige Lösung. So kann eine vollständige Bearbeitung aussehen:\n\nGesagt wurde: „Die Maske ist ja ganz hübsch, aber im Lager hat keiner Zeit, zwölf Felder auszufüllen." (Lagerleiter in der Demo)\nMeine Reaktion damals: Ich habe sofort erklärt, dass acht der zwölf Felder vorbelegt sind, und weiterpräsentiert.\nMein Zuhör-Fehler: Ich war schon bei der Lösung und habe seinen Einwand bewertet, statt zu verstehen, was ihm Sorgen macht.\nParaphrase: „Wenn ich Sie richtig verstehe, ist die Maske für den Alltag im Lager zu lang – Ihre Leute haben pro Wareneingang nur wenige Sekunden?"\nGefühl: „Ich höre die Sorge heraus, dass die App im Lager am Ende nicht genutzt wird."\nOffene Frage: „Wie läuft ein Wareneingang heute ab, wenn es schnell gehen muss?"',
+          checklist: [
+            'Ich habe aufgeschrieben, was wirklich gesagt wurde, nicht meine Deutung davon.',
+            'Ich habe meinen Zuhör-Fehler konkret benannt.',
+            'Meine Paraphrase gibt den Sachinhalt in eigenen Worten wieder und ist als Frage formuliert.',
+            'Meine neue Antwort enthält weder Ratschlag noch Rechtfertigung noch eine eigene Geschichte.',
+            'Ich habe mir ein Gespräch der nächsten Tage vorgenommen, in dem ich vor dem Antworten paraphrasiere.',
+          ],
+        },
       ],
     },
     {
@@ -216,6 +389,12 @@ export const listeningQuestioning: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Ein Erstgespräch mit lauter Ja-Antworten',
+          body: 'Erstgespräch mit Herrn Winkler, Leiter Logistik bei einem möglichen Neukunden. Er möchte „eine App für die Tourenplanung". Du hast eine halbe Stunde und eine Liste: „Planen Sie heute in Excel?" – „Ja." „Brauchen Sie eine Anbindung an SAP?" – „Ja, sicher." Am Ende hast du zwölf Häkchen und schreibst ein Angebot. Zwei Wochen später kommt die Absage: Ein anderer Anbieter habe „das eigentliche Problem besser verstanden".\n\nDas eigentliche Problem waren Lieferscheine auf Papier, die erst drei Tage nach der Tour in der Abrechnung ankommen. Danach hast du nicht gefragt, und Herr Winkler hat nur beantwortet, was gefragt war. Deine Fragen haben dein eigenes Bild bestätigt, statt seins sichtbar zu machen. Diese Lektion zeigt dir, welche Frageform was leistet, in welcher Reihenfolge du sie einsetzt und womit du ein Gespräch löst, das festhängt.',
+        },
+        {
+          kind: 'text',
+          heading: 'Wer fragt, führt',
           body: 'Wer fragt, führt – dieser alte Vertriebssatz gilt für jedes Business-Gespräch. Mit Fragen steuerst du, worüber gesprochen wird, in welcher Tiefe und in welchem Ton. Gute Fragen öffnen Räume, bringen verdeckte Informationen ans Licht und lassen das Gegenüber selbst auf Lösungen kommen. Schlechte Fragen verhören, manipulieren oder würgen das Gespräch ab.\n\nDas wichtigste Handwerkszeug ist die Unterscheidung zwischen offenen und geschlossenen Fragen – und das Wissen, wann welche Form die richtige ist.',
         },
         {
@@ -224,9 +403,38 @@ export const listeningQuestioning: Module = {
           body: 'Offene Fragen beginnen mit einem W-Wort (Was, Wie, Welche, Wodurch, Wozu) und laden zu ausführlichen Antworten ein: „Wie ist der Termin aus deiner Sicht gelaufen?" Sie eignen sich zum Gesprächseinstieg, zur Bedarfsklärung und immer dann, wenn du Informationen gewinnen willst, die du noch nicht kennst. Vorsicht nur bei „Warum"-Fragen an Personen: „Warum hast du das so gemacht?" klingt schnell nach Rechtfertigungsdruck – „Was war der Grund für diese Entscheidung?" fragt dasselbe, ohne anzuklagen.\n\nGeschlossene Fragen lassen sich mit Ja oder Nein beantworten: „Schaffen wir den Termin am Freitag?" Sie verengen das Gespräch – und genau das ist manchmal gewollt: um Entscheidungen herbeizuführen, Vereinbarungen zu bestätigen oder Vielredner zu fokussieren. Als Einstiegsfrage sind sie dagegen Gift: Auf „Gibt es Probleme im Projekt?" folgt oft ein reflexhaftes „Nein" – und das Gespräch ist vorbei, bevor es begonnen hat.',
         },
         {
+          kind: 'example',
+          title: 'Erstgespräch mit Herrn Winkler: der Einstieg',
+          bad: '„Planen Sie Ihre Touren heute in Excel? Und brauchen Sie eine Anbindung an SAP?"',
+          good: '„Nehmen Sie mich mal mit durch eine Tour: Was passiert vom Auftrag bis zur Rechnung? … Und an welcher Stelle kostet Sie das heute am meisten Zeit oder Nerven?"',
+          note: 'Die geschlossenen Fragen prüfen nur, was du dir schon gedacht hast. Die offene Frage lässt Herrn Winkler seinen Ablauf erzählen, und dabei kommen die Lieferscheine von selbst zur Sprache. Nach Excel und SAP kannst du später immer noch fragen.',
+        },
+        {
           kind: 'text',
-          heading: 'Trichtertechnik und systemische Fragen',
-          body: 'Die Trichtertechnik kombiniert beide Frageformen in einer bewährten Reihenfolge: Du startest breit mit offenen Fragen („Wie läuft die Zusammenarbeit mit dem Dienstleister?"), verengst dann mit konkretisierenden Fragen („Welche der Lieferungen war verspätet?") und schließt mit geschlossenen Fragen ab, die Ergebnisse festnageln („Sind wir uns einig, dass wir die Abnahmekriterien schriftlich festhalten?"). So sammelst du erst das ganze Bild und sicherst am Ende konkrete Vereinbarungen.\n\nSystemische Fragen stammen aus Coaching und Beratung und lohnen sich, wenn ein Gespräch festgefahren ist. Zirkuläre Fragen wechseln die Perspektive: „Was würde der Kunde sagen, wenn er unsere Diskussion hören könnte?" Hypothetische Fragen öffnen Denkräume: „Angenommen, das Budget wäre kein Thema – was würdest du dann vorschlagen?" Skalierungsfragen machen Diffuses greifbar: „Auf einer Skala von 1 bis 10 – wie zufrieden bist du mit dem Projektstand? Was müsste passieren, damit es ein Punkt mehr wird?"',
+          heading: 'Die Trichtertechnik: von breit nach eng',
+          body: 'Die Trichtertechnik kombiniert beide Frageformen in einer bewährten Reihenfolge: Du startest breit mit offenen Fragen („Wie läuft die Zusammenarbeit mit dem Dienstleister?"), verengst dann mit konkretisierenden Fragen („Welche der Lieferungen war verspätet?") und schließt mit geschlossenen Fragen ab, die Ergebnisse festnageln („Sind wir uns einig, dass wir die Abnahmekriterien schriftlich festhalten?"). So sammelst du erst das ganze Bild und sicherst am Ende konkrete Vereinbarungen.\n\nBeide Enden des Trichters werden gern vergessen. Wer oben zu eng einsteigt, erfährt nur, wonach er gefragt hat. Wer unten nicht schließt, geht mit vier Seiten Notizen und ohne eine einzige Vereinbarung aus dem Workshop.',
+        },
+        {
+          kind: 'flow',
+          title: 'Der Fragetrichter',
+          steps: [
+            { label: 'Öffnen', text: 'Offene Fragen: Was? Wie? Erzählen Sie mal …' },
+            { label: 'Konkretisieren', text: 'Nachhaken: Was genau? Wie oft? Zum Beispiel?' },
+            { label: 'Festhalten', text: 'Geschlossene Fragen: Können wir das so festhalten?' },
+          ],
+          caption: 'Erst das ganze Bild, dann die Einzelheiten, am Ende die Vereinbarung.',
+        },
+        {
+          kind: 'example',
+          title: 'Bedarfsklärung mit einer internen Kundin',
+          bad: '„Du willst doch sicher auch, dass wir das schlanke Standard-Dashboard nehmen, oder? Das reicht doch völlig, da sind wir uns ja wohl einig."',
+          good: '„Was soll das neue Dashboard für euch leisten? … Welche drei Kennzahlen sind dabei am wichtigsten? … Verstehe. Können wir dann festhalten: Wir starten mit Umsatz, Marge und Forecast, der Rest kommt in Phase 2?"',
+          note: 'Die gute Variante ist ein Trichter in drei Fragen: offen nach dem Zweck, konkretisierend nach den Kennzahlen, geschlossen zur Vereinbarung. Die schlechte ist eine Suggestivfrage. Die Kundin kann nur zustimmen oder einen Streit anfangen.',
+        },
+        {
+          kind: 'text',
+          heading: 'Systemische Fragen: wenn das Gespräch festhängt',
+          body: 'Systemische Fragen kommen aus der systemischen Therapie und Beratung und gehören heute zum Handwerkszeug im Coaching. Sie lohnen sich, wenn ein Gespräch festgefahren ist. Zirkuläre Fragen wechseln die Perspektive: „Was würde der Kunde sagen, wenn er unsere Diskussion hören könnte?" Hypothetische Fragen öffnen Denkräume: „Angenommen, das Budget wäre kein Thema – was würdest du dann vorschlagen?" Skalierungsfragen machen Diffuses greifbar: „Auf einer Skala von 1 bis 10 – wie zufrieden bist du mit dem Projektstand? Was müsste passieren, damit es ein Punkt mehr wird?"\n\nBei der Skalierungsfrage zählt die Nachfrage mehr als die Zahl: Aus einem vagen „geht so" wird eine 6, und aus der Frage nach der 7 wird ein konkreter nächster Schritt.',
         },
         {
           kind: 'table',
@@ -260,6 +468,109 @@ export const listeningQuestioning: Module = {
           ],
         },
         {
+          kind: 'example',
+          title:
+            'Im Workshop: Vertrieb und Controlling streiten seit zwanzig Minuten über Pflichtfelder',
+          bad: '„Wir drehen uns im Kreis. Können wir uns jetzt bitte auf eine Variante einigen?"',
+          good: '„Ich würde gern kurz die Blickrichtung wechseln. Angenommen, die App läuft seit einem halben Jahr: Woran merkt ein Außendienstler beim Kunden, dass sie ihm hilft? Und was braucht das Controlling dann mindestens, um den Zahlen zu trauen?"',
+          note: 'Die geschlossene Frage verlangt eine Einigung, die es noch nicht gibt. Die hypothetische Frage holt beide Seiten aus ihrer Position und lässt sie vom Ergebnis her denken. Aus „viele Felder gegen wenige Felder" wird die Frage, welche Felder wirklich gebraucht werden.',
+        },
+        {
+          kind: 'text',
+          heading: 'Typische Fragefehler',
+          body: 'Die meisten Fragefehler passieren aus Eile oder weil du die Antwort schon zu kennen glaubst. Am teuersten ist die Suggestivfrage: Sie legt dem Gegenüber die Antwort in den Mund („Da sind wir uns doch einig, oder?"). Du bekommst Zustimmung, aber nicht die echte Meinung. Einwände bleiben unausgesprochen, bis sie teuer werden, und wer sich manipuliert fühlt, vertraut dir beim nächsten Mal weniger. In der Runde ist der Druck am größten: Vor anderen zu widersprechen kostet Überwindung, also nicken viele und tragen die Entscheidung innerlich nicht mit.',
+        },
+        {
+          kind: 'table',
+          headers: ['Gewohnheit', 'Daran erkennst du sie', 'Gegenmittel'],
+          rows: [
+            [
+              'Suggestivfrage',
+              'Deine Frage endet auf „oder?" oder enthält „doch sicher".',
+              'Neutral fragen: „Wie sehen Sie das?" Und ein Nein aushalten.',
+            ],
+            [
+              'Geschlossener Einstieg',
+              'Du bekommst kurze Antworten und redest selbst am meisten.',
+              'Mit Was oder Wie beginnen.',
+            ],
+            [
+              'Warum-Frage an Personen',
+              'Dein Gegenüber rechtfertigt sich, statt zu erklären.',
+              '„Was war der Grund für …?"',
+            ],
+            [
+              'Kettenfragen',
+              'Du stellst drei Fragen in einem Atemzug. Beantwortet wird nur die bequemste.',
+              'Eine Frage stellen, dann schweigen.',
+            ],
+            [
+              'Die Pause nicht aushalten',
+              'Nach zwei Sekunden Stille formulierst du um oder gibst die Antwort selbst vor.',
+              'Still bis fünf zählen.',
+            ],
+            [
+              'Nach Funktionen statt nach dem Problem fragen',
+              'Du fragst „Brauchen Sie einen Export?", bevor du den Ablauf kennst.',
+              'Erst Ablauf und Engpass klären, dann Funktionen.',
+            ],
+          ],
+        },
+        {
+          kind: 'example',
+          title: 'Ein Kollege hat die Schnittstelle anders gebaut als abgesprochen',
+          bad: '„Warum hast du das nicht über den REST-Service gemacht?"',
+          good: '„Du liest die Daten direkt aus der Datenbank. Was war der Grund für diese Entscheidung? Ich will verstehen, was gegen den REST-Service sprach."',
+          note: 'Inhaltlich fragen beide dasselbe. Die Warum-Frage klingt nach Vorwurf, und wer sich angeklagt fühlt, rechtfertigt sich und lässt Unangenehmes weg. Die neutrale Frage bekommt die ehrlichere Antwort.',
+        },
+        {
+          kind: 'example',
+          title: 'Per E-Mail: Rückmeldung zum Fachkonzept einholen',
+          bad: '„Anbei das Fachkonzept. Gibt es von Ihrer Seite noch Anmerkungen?"',
+          good: '„Anbei das Fachkonzept. Zwei Fragen dazu, Antwort bis Donnerstag reicht: 1. Bei welchem Fall aus Ihrem Alltag würde die Freigabe aus Kapitel 3 nicht funktionieren? 2. Von 1 bis 10: Wie gut trifft das Konzept Ihre heutige Arbeit – und was fehlt zur 10?"',
+          note: 'Auf die geschlossene Sammelfrage kommt schriftlich oft gar keine Antwort, und Schweigen ist keine Zustimmung. Zwei gezielte offene Fragen machen das Antworten leicht. Die Skalierungsfrage holt auch die Vorbehalte, die niemand von sich aus aufschreibt.',
+        },
+        {
+          kind: 'text',
+          heading: 'Vor und im Gespräch: fünf Schritte',
+          body: 'Für einen Workshop oder ein Erstgespräch genügen fünf Minuten Vorbereitung:\n\n1. Ziel aufschreiben: Was willst du am Ende wissen, was soll vereinbart sein?\n2. Zwei bis drei offene Einstiegsfragen notieren, die mit Was oder Wie beginnen.\n3. Im Gespräch eine Frage stellen, dann schweigen. Die Antwort mit „Was genau?", „Wie oft?" oder „Haben Sie ein Beispiel?" vertiefen.\n4. Vor dem Ende zusammenfassen und mit geschlossenen Fragen festhalten, was gilt und wer was bis wann tut.\n5. Wenn es festhängt: die Perspektive wechseln (zirkulär), eine Annahme setzen (hypothetisch) oder nach einer Zahl fragen (Skalierung).',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Einstieg in ein Erstgespräch oder einen Workshop',
+              phrase: 'Nehmen Sie mich mal mit: Wie läuft das heute ab, von Anfang bis Ende?',
+            },
+            {
+              situation: 'Du suchst den eigentlichen Engpass',
+              phrase: 'An welcher Stelle kostet Sie das am meisten Zeit oder Nerven?',
+            },
+            {
+              situation: 'Eine Antwort bleibt allgemein',
+              phrase: 'Haben Sie ein Beispiel aus der letzten Woche?',
+            },
+            {
+              situation: 'Die Diskussion dreht sich im Kreis',
+              phrase: 'Was würden Ihre Anwender sagen, wenn sie uns gerade zuhören könnten?',
+            },
+            {
+              situation: 'Ein Zeit- oder Budgetargument blockiert jede Idee',
+              phrase: 'Angenommen, der Termin wäre kein Thema: Was würden Sie dann vorschlagen?',
+            },
+            {
+              situation: 'Jemand sagt „passt schon" oder „geht so"',
+              phrase:
+                'Von 1 bis 10: Wie zufrieden sind Sie mit dem Stand? Und was fehlt zur nächsten Zahl?',
+            },
+            {
+              situation: 'Am Ende eines Termins',
+              phrase: 'Können wir das so festhalten? Und wer kümmert sich bis wann darum?',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -268,13 +579,8 @@ export const listeningQuestioning: Module = {
             'Systemische Fragen (zirkulär, hypothetisch, Skalierung) lösen festgefahrene Gespräche.',
             '„Warum"-Fragen an Personen vermeiden – „Was war der Grund …?" fragt dasselbe ohne Anklage.',
             'Suggestivfragen untergraben Vertrauen: Wer ehrliche Antworten will, fragt neutral.',
+            'Eine Frage stellen, dann schweigen. Erst nach Ablauf und Engpass fragen, dann nach Funktionen.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Bedarfsklärung mit einer internen Kundin',
-          good: '„Was soll das neue Dashboard für euch leisten? … Welche drei Kennzahlen sind dabei am wichtigsten? … Verstehe. Können wir dann festhalten: Wir starten mit Umsatz, Marge und Forecast, der Rest kommt in Phase 2?"',
-          bad: '„Du willst doch sicher auch, dass wir das schlanke Standard-Dashboard nehmen, oder? Das reicht doch völlig, da sind wir uns ja wohl einig."',
         },
       ],
       exercises: [
@@ -419,6 +725,48 @@ export const listeningQuestioning: Module = {
             'Ich habe eine hypothetische Frage formuliert („Angenommen …"), die eine Denkblockade löst.',
             'Ich habe eine Skalierungsfrage mit konkreter Skala und einer Nachfrage formuliert.',
             'Alle Fragen sind offen und neutral formuliert, ohne Suggestion oder versteckten Vorwurf.',
+          ],
+        },
+        {
+          kind: 'scenario',
+          id: 'listening-questions-s2',
+          situation:
+            'Anforderungs-Workshop für ein Angebotsportal, noch zehn Minuten. Der Vertriebsleiter und die Controllerin haben eine Stunde lang offen erzählt, du hast vier Seiten Notizen. Bei der Freigabegrenze für Rabatte waren sich die beiden erkennbar nicht einig, dann ist das Thema versandet. Wie nutzt du die restliche Zeit?',
+          choices: [
+            {
+              text: 'Du sagst: „Bei der Rabattgrenze sind wir uns ja im Grunde einig. Ich schreibe 10 Prozent ins Protokoll, das passt doch für alle, oder?"',
+              quality: 'bad',
+              feedback:
+                'Eine Suggestivfrage, die einen Konflikt zudeckt. Vor der Runde widerspricht jetzt vermutlich niemand, aber die Uneinigkeit ist nicht weg. Sie taucht bei der Abnahme wieder auf, und dann steht deine Zahl im Protokoll.',
+            },
+            {
+              text: 'Du fragst offen in die Runde: „Was ist Ihnen zum Schluss noch wichtig, das wir heute bisher nicht ausreichend besprochen haben?"',
+              quality: 'ok',
+              feedback:
+                'Eine gute Frage zum falschen Zeitpunkt. Zehn Minuten vor Schluss öffnet sie den Trichter noch einmal, statt ihn zu schließen: Du bekommst neue Themen und weiterhin keine Entscheidung zur Rabattgrenze. In der Mitte des Workshops wäre sie richtig gewesen.',
+            },
+            {
+              text: 'Du fasst drei Punkte zusammen und fragst: „Können wir das so festhalten? Und wer entscheidet die Rabattgrenze bis Freitag?"',
+              quality: 'best',
+              feedback:
+                'Das ist das untere Ende des Trichters: zusammenfassen und mit geschlossenen Fragen festhalten, was gilt. Den offenen Punkt redest du nicht weg, sondern gibst ihm einen Verantwortlichen und einen Termin. So verlässt du den Workshop mit Vereinbarungen statt nur mit Notizen.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'listening-questions-f2',
+          task: 'Transfer auf deinen Alltag: Nimm ein Gespräch der kommenden Tage, in dem du etwas herausfinden willst – einen Workshop, ein Erstgespräch, einen Jour fixe oder eine Abstimmung im Team. Bereite deinen Fragetrichter schriftlich vor: dein Ziel, zwei offene Einstiegsfragen, zwei konkretisierende Fragen, eine geschlossene Abschlussfrage und eine systemische Frage für den Fall, dass das Gespräch festhängt.',
+          placeholder:
+            'Gespräch und Ziel: …\nOffen 1: „…"\nOffen 2: „…"\nKonkretisierend 1: „…"\nKonkretisierend 2: „…"\nGeschlossen zum Abschluss: „…"\nFalls es festhängt: „…"',
+          sampleSolution:
+            'Für dein eigenes Gespräch gibt es keine einzig richtige Lösung. So kann ein vollständiger Trichter aussehen:\n\nGespräch und Ziel: Jour fixe mit der Key-Userin aus dem Einkauf am Donnerstag. Ich will verstehen, weshalb die Testfälle seit zwei Wochen liegen, und einen neuen Termin vereinbaren.\nOffen 1: „Wie läuft das Testen bei Ihnen im Moment?"\nOffen 2: „Was macht es schwer, die Testfälle im Alltag unterzubringen?"\nKonkretisierend 1: „Bei welchen der zwölf Testfälle hakt es genau?"\nKonkretisierend 2: „Wie viel Zeit brauchen Sie für einen Testfall?"\nGeschlossen zum Abschluss: „Halten wir fest: die sechs Fälle zur Bestellanlage bis Dienstag, der Rest in der Woche danach – passt das?"\nFalls es festhängt: „Angenommen, Sie hätten nur eine Stunde: Welche Fälle wären Ihnen am wichtigsten?"',
+          checklist: [
+            'Ich habe aufgeschrieben, was ich am Ende des Gesprächs wissen oder vereinbart haben will.',
+            'Meine Einstiegsfragen beginnen mit Was oder Wie und lassen sich nicht mit Ja oder Nein beantworten.',
+            'Meine konkretisierenden Fragen zielen auf Beispiele, Mengen oder Einzelfälle.',
+            'Meine Abschlussfrage hält eine konkrete Vereinbarung fest.',
+            'Keine meiner Fragen ist suggestiv oder beginnt mit einem anklagenden Warum.',
           ],
         },
       ],

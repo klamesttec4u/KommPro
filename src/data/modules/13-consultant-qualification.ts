@@ -13,6 +13,11 @@ export const consultantQualification: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Die Absage nach einem guten Gespräch',
+          body: 'Donnerstag, 10 Uhr, Videocall mit einem Versicherer, der einen Mendix-Entwickler für sein Maklerportal sucht. Den Termin hat der Vermittler am Vorabend bestätigt, also gehst du mit dem rein, was du ohnehin kannst. Fachlich läuft es ordentlich. Dann fragt der Architekt nach dem Berechtigungskonzept aus einem Projekt, das in deinem Profil steht und drei Jahre zurückliegt, und du musst erst überlegen, was du damals gebaut hast. Auf „Was wissen Sie über unser Vorhaben?" fällt dir nur der Text der Ausschreibung ein. Zwei Tage später kommt die Absage: Ein anderes Profil habe besser gepasst.\n\nDas andere Profil war vermutlich nicht besser. Der andere Kandidat hatte zu jeder Zeile der Ausschreibung ein Beispiel parat und wusste, warum der Kunde auf Low-Code setzt. In dieser Lektion lernst du, was ein Qualifizierungsgespräch prüft, wer dir gegenübersitzt und wie du dich so vorbereitest, dass dir im Gespräch kein Beleg fehlt.',
+        },
+        {
+          kind: 'text',
           body: 'Ein Qualifizierungsgespräch ist kein klassisches Bewerbungsgespräch: Der Kunde prüft dich als externen Consultant für ein konkretes Projekt oder einen längerfristigen Vertrag. Es geht nicht um deine komplette Biografie, sondern um eine einzige Frage: „Kann diese Person ab Tag eins in unserem Projekt liefern – fachlich, methodisch und menschlich?"\n\nDie Rahmenbedingungen sind anders als bei einer Festanstellung: Die Entscheidung fällt oft schnell (manchmal noch am selben Tag), es gibt meist nur ein bis zwei Gespräche, und du konkurrierst mit anderen Profilen, die der Kunde parallel sieht. Dafür ist das Gespräch kürzer und fokussierter – typischerweise 45 bis 60 Minuten. Jede Minute zählt.',
         },
         {
@@ -57,6 +62,70 @@ export const consultantQualification: Module = {
           body: 'Recherchiere den Kunden: Branche, Produkte, aktuelle Themen – und vor allem: Warum setzt er auf Mendix bzw. Low-Code? Gibt es eine bestehende Mendix-Landschaft oder startet er neu? Schon zwei, drei fundierte Bezüge („Ich habe gesehen, dass Sie …") heben dich von Kandidaten ab, die nur ihr Profil runterbeten.\n\nZerlege dann das Anforderungsprofil der Ausschreibung Zeile für Zeile und ordne jeder Anforderung einen konkreten Beleg aus deiner Erfahrung zu. Bereite drei bis vier Projektgeschichten nach der STAR-Methode vor (Situation, Task, Action, Result), die zusammen alle Kernanforderungen abdecken. Und: Kenne dein eigenes Profil auswendig – alles, was in deinem CV steht, darf abgefragt werden. Bei Remote-Gesprächen gilt zusätzlich: Technik vorher testen, Kamera auf Augenhöhe, ruhiger Hintergrund, Headset.',
         },
         {
+          kind: 'flow',
+          title: 'Vorbereitung in fünf Schritten',
+          steps: [
+            {
+              label: 'Kunden recherchieren',
+              text: 'Branche, aktuelle Themen, Grund für Mendix oder Low-Code.',
+            },
+            {
+              label: 'Ausschreibung zerlegen',
+              text: 'Jede Anforderung in eine eigene Zeile schreiben.',
+            },
+            {
+              label: 'Belege zuordnen',
+              text: 'Pro Zeile ein Projekt mit Ergebnis aus deiner Erfahrung.',
+            },
+            {
+              label: 'Geschichten vorbereiten',
+              text: 'Drei bis vier Projekte nach STAR, die alle Kernanforderungen abdecken.',
+            },
+            {
+              label: 'Profil und Technik prüfen',
+              text: 'Den eigenen CV durchgehen, bei Remote-Terminen Kamera, Ton und Raum testen.',
+            },
+          ],
+          caption:
+            'Schritt zwei und drei bilden das Mapping: Zu jeder Anforderung liegt ein Beleg bereit, bevor das Gespräch beginnt.',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Der Vermittler meldet sich mit einem Gesprächstermin',
+              phrase:
+                'Wer sitzt im Gespräch, und welche Rolle hat jeder? Dann kann ich mich gezielt vorbereiten.',
+            },
+            {
+              situation: 'Du willst zeigen, dass du dich mit dem Kunden beschäftigt hast',
+              phrase:
+                'Ich habe gesehen, dass Sie Ihr Kundenportal gerade auf Mendix umstellen. Geht es bei der Rolle um diesen Ausbau?',
+            },
+            {
+              situation: 'Du kennst die Mendix-Landschaft des Kunden noch nicht',
+              phrase:
+                'Starten Sie mit Mendix neu, oder gibt es schon Anwendungen, auf denen ich aufbauen würde?',
+            },
+            {
+              situation: 'Du beantwortest eine Frage nach deiner Erfahrung',
+              phrase:
+                'Ein Beispiel dazu: Im letzten Projekt habe ich genau das gemacht, und zwar …',
+            },
+            {
+              situation: 'Eine Anforderung aus der Ausschreibung deckst du nur zum Teil ab',
+              phrase:
+                'Da ordne ich ehrlich ein: Das habe ich einmal gemacht. Mein Schwerpunkt liegt bei …, und das ist eng verwandt.',
+            },
+            {
+              situation: 'Einkauf oder HR fragt nach deiner Verfügbarkeit',
+              phrase:
+                'Ich bin ab dem 1. verfügbar, vier Tage pro Woche. Zwei Wochen Urlaub im August sind schon geplant.',
+            },
+          ],
+        },
+        {
           kind: 'keypoints',
           title: 'Das Wichtigste in Kürze',
           points: [
@@ -72,6 +141,7 @@ export const consultantQualification: Module = {
           title: 'Einstieg: „Erzählen Sie doch kurz etwas über sich"',
           good: '„Gern – in zwei Minuten: Ich bin seit sechs Jahren IT-Consultant mit Schwerpunkt Low-Code. Die letzten drei Jahre habe ich hauptsächlich Mendix-Anwendungen gebaut, zuletzt ein Self-Service-Portal mit SAP-Anbindung für einen Maschinenbauer. Neben der Entwicklung übernehme ich regelmäßig Anforderungs-Workshops und unterstütze im Pre-Sales mit Demos und PoCs – das ist genau die Kombination, die Sie suchen. In der Entwicklung arbeite ich KI-gestützt, etwa mit Claude für Code-Reviews und Dokumentation. Deshalb hat mich Ihre Ausschreibung sofort angesprochen."',
           bad: '„Also, angefangen habe ich 2012 nach dem Abi mit einer Ausbildung, dann habe ich erstmal bei einer kleinen Firma Support gemacht, danach bin ich zu einem Systemhaus gewechselt, da war ich dreieinhalb Jahre, dann kam Corona, da habe ich mich umorientiert … [acht Minuten chronologischer Lebenslauf, die Rolle kommt nicht vor]"',
+          note: 'Die gute Antwort kündigt ihre Länge an, nennt Rolle und letztes Projekt und stellt selbst die Verbindung zur Ausschreibung her. Die schlechte erzählt den Lebenslauf der Reihe nach, und die Rolle, um die es geht, kommt nicht vor.',
         },
       ],
       exercises: [
@@ -218,6 +288,48 @@ export const consultantQualification: Module = {
             'Beim KI-Punkt habe ich auch den verantwortungsvollen Umgang (Prüfung, Datenschutz) erwähnt.',
           ],
         },
+        {
+          kind: 'scenario',
+          id: 'quali-basics-s2',
+          situation:
+            'Qualifizierungsgespräch für ein Zwölf-Monats-Projekt. Die Ausschreibung verlangt Vollzeit ab dem 1. des nächsten Monats. Du betreust aber noch bis Quartalsende einen Bestandskunden an einem Tag pro Woche. Kurz vor Schluss fragt der Einkäufer: „Sie stehen uns ab dem 1. in Vollzeit zur Verfügung, richtig?"',
+          choices: [
+            {
+              text: '„Grundsätzlich ja. Es gibt in den ersten Wochen noch eine Kleinigkeit aus einem alten Projekt, aber die Details kläre ich am besten mit dem Vermittler, das kriegen wir sicher hin."',
+              quality: 'ok',
+              feedback:
+                'Du lügst nicht, aber du lässt den Einkäufer raten, wie groß die „Kleinigkeit" ist. Er notiert Vollzeit und erfährt den Rest später vom Vermittler. Das wirkt, als hättest du es im Gespräch umgangen. Nenne Umfang und Enddatum selbst.',
+            },
+            {
+              text: '„Nicht ganz: Bis Quartalsende bin ich vier Tage pro Woche bei Ihnen, danach in Vollzeit. Den fünften Tag brauche ich für die Übergabe bei einem Bestandskunden. Passt das für Ihren Start?"',
+              quality: 'best',
+              feedback:
+                'Der Kunde prüft an dieser Stelle Verlässlichkeit, nicht nur den Kalender. Du nennst die Einschränkung mit Umfang, Enddatum und Grund und gibst die Entscheidung zurück. Vier Tage für wenige Wochen sind selten ein Problem. Eine Zusage, die sich später als falsch herausstellt, ist immer eines.',
+            },
+            {
+              text: '„Ja, ab dem 1. bin ich voll für Sie da." Den einen Tag für den Bestandskunden willst du abends und am Wochenende nachholen, das muss in diesem Gespräch ja niemand erfahren.',
+              quality: 'bad',
+              feedback:
+                'Die Zusage hält nur, solange nichts dazwischenkommt. Sobald beim alten Kunden ein Termin tagsüber nötig wird, fliegt sie auf, und dann steht nicht ein fehlender Tag im Raum, sondern eine falsche Auskunft aus dem Gespräch. Ehrliche Verfügbarkeit gehört zu den Belegen, an denen der Kunde Fit und Verlässlichkeit festmacht.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'quali-basics-f2',
+          task: 'Transfer auf dein nächstes Gespräch: Nimm eine echte Ausschreibung – die für dein anstehendes Qualifizierungsgespräch oder die letzte, die dir ein Vermittler geschickt hat. Schreibe die vier wichtigsten Anforderungen heraus und ordne jeder einen echten Beleg aus deiner Erfahrung zu (Projekt, dein Beitrag, Ergebnis). Markiere die Anforderung, bei der dein Beleg am dünnsten ist, und schreibe auf, wie du diese Lücke im Gespräch überbrückst. Ergänze zwei Dinge, die du über den Kunden herausgefunden hast.',
+          placeholder:
+            'Ausschreibung: …\nAnforderung 1: … → Beleg: …\nAnforderung 2: … → Beleg: …\nAnforderung 3: … → Beleg: …\nAnforderung 4: … → Beleg: …\nDünnste Stelle und meine Überbrückung: …\nZwei Bezüge zum Kunden: …',
+          sampleSolution:
+            'Für deine Ausschreibung gibt es keine einzig richtige Lösung. So kann ein vollständiges Mapping aussehen:\n\nAusschreibung: Mendix-Entwickler für ein Händlerportal bei einem Großhändler, zwölf Monate.\nAnforderung 1 „Mehrjährige Mendix-Entwicklung" → Beleg: drei Jahre Mendix in vier Projekten, zuletzt ein Lieferantenportal als Lead Developer, live nach vier Monaten.\nAnforderung 2 „Anbindung an SAP" → Beleg: im Lieferantenportal Bestellungen und Stammdaten per REST an SAP angebunden, seit dem Go-live stabil im Betrieb.\nAnforderung 3 „Workshops mit dem Fachbereich" → Beleg: zweitägiger Anforderungs-Workshop mit acht Key-Usern, Ergebnis war ein priorisiertes Backlog.\nAnforderung 4 „Erfahrung mit OData" → Beleg: bisher einmal konsumiert. Das ist meine dünnste Stelle.\nÜberbrückung: „OData habe ich einmal genutzt. Mein Schwerpunkt ist REST mit mehreren produktiven Schnittstellen, die Konzepte sind verwandt, und in die Workflow-Engine habe ich mich zuletzt in zwei Wochen eingearbeitet."\nZwei Bezüge zum Kunden: Das Unternehmen hat im Frühjahr ein Kundenportal auf Mendix gestartet. Jetzt sollen die Händler folgen, es gibt also schon eine Landschaft, auf der ich aufbaue.',
+          checklist: [
+            'Ich habe eine echte Ausschreibung verwendet, keine erfundene.',
+            'Jede der vier Anforderungen hat einen eigenen Beleg mit Projekt und Ergebnis.',
+            'Ich habe meine dünnste Stelle benannt und einen Satz, mit dem ich sie überbrücke.',
+            'Ich habe zwei konkrete Bezüge zum Kunden notiert, die ich im Gespräch nennen kann.',
+            'Zu jedem Beleg könnte ich auf Nachfrage zwei Minuten frei erzählen.',
+          ],
+        },
       ],
     },
     {
@@ -226,13 +338,45 @@ export const consultantQualification: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Vierzig Microflows und ein Blick auf die Uhr',
+          body: 'Erstgespräch für ein Projekt bei einem Logistikunternehmen. Die Bereichsleiterin sagt: „Erzählen Sie doch kurz, was Sie zuletzt gemacht haben." Du legst los: Domain Model mit vierzig Entitäten, rund vierzig Microflows, drei Java Actions, REST-Schnittstellen, Deployment in der Mendix Cloud. Nach vier Minuten schaut sie auf die Uhr und fragt: „Und was hatte der Kunde am Ende davon?" Darauf hast du keine fertige Antwort.\n\nAlles, was du gesagt hast, war richtig. Es war nur die Antwort für einen Architekten, und gefragt hatte die Bereichsleiterin. Sie wollte wissen, ob du zur Rolle passt und was deine Arbeit bewirkt. In dieser Lektion baust du einen Zwei-Minuten-Pitch, erzählst Projekte als Geschichte mit Ergebnis und lernst, wann der Nutzen und wann die Technik an der Reihe ist.',
+        },
+        {
+          kind: 'text',
           heading: 'Der 2-Minuten-Pitch: Rolle – Relevanz – Beweis',
           body: 'Fast jedes Quali-Gespräch beginnt mit „Erzählen Sie etwas über sich". Diese zwei bis drei Minuten entscheiden über den ersten Eindruck – und sie sind komplett planbar. Baue den Pitch von der Rolle her: Nicht dein Lebenslauf ist der rote Faden, sondern das Anforderungsprofil.\n\nBewährte Struktur: (1) Wer du bist, in einem Satz („IT-Consultant mit Schwerpunkt Mendix und Low-Code"). (2) Was dich für genau diese Rolle qualifiziert – die zwei, drei wichtigsten Übereinstimmungen mit dem Profil. (3) Ein konkreter Beweis, etwa dein letztes relevantes Projekt mit Ergebnis. (4) Warum dich diese Aufgabe reizt. Danach: aufhören und den Ball zurückgeben. Wer nach drei Minuten noch redet, verliert.',
+        },
+        {
+          kind: 'flow',
+          title: 'Der 2-Minuten-Pitch in vier Schritten',
+          steps: [
+            { label: 'Wer du bist', text: 'Ein Satz zu Rolle und Schwerpunkt.' },
+            {
+              label: 'Was zur Rolle passt',
+              text: 'Zwei, drei Übereinstimmungen mit dem Profil.',
+            },
+            { label: 'Ein Beweis', text: 'Dein letztes relevantes Projekt mit Ergebnis.' },
+            { label: 'Warum diese Aufgabe', text: 'Ein Satz dazu, was dich daran reizt.' },
+          ],
+          caption:
+            'Danach aufhören und den Ball zurückgeben. Der rote Faden ist das Anforderungsprofil, nicht der Lebenslauf.',
         },
         {
           kind: 'text',
           heading: 'Projektgeschichten mit STAR erzählen',
           body: 'Auf „Erzählen Sie von einem Projekt" antworten viele mit einer Technologie-Aufzählung. Besser ist eine Geschichte nach STAR: Situation (Kontext in ein, zwei Sätzen), Task (deine konkrete Aufgabe und Verantwortung), Action (was DU getan hast – hier gehören die Mendix-Details hin), Result (das Ergebnis, möglichst messbar: Nutzerzahlen, eingesparte Zeit, eingehaltener Go-live).\n\nZwei Feinheiten: Sage „ich", wo du es warst, und „wir", wo es das Team war – Dauer-„wir" macht deinen Beitrag unsichtbar, Dauer-„ich" wirkt unkollegial. Und wähle die Geschichte passend zur Frage: Für die Technikrunde eine mit Architektur-Tiefe, für die Projektleitung eine mit Stakeholder-Management.',
+        },
+        {
+          kind: 'flow',
+          title: 'STAR: eine Projektgeschichte in vier Teilen',
+          steps: [
+            { marker: 'S', label: 'Situation', text: 'Der Kontext in ein, zwei Sätzen.' },
+            { marker: 'T', label: 'Task', text: 'Deine Aufgabe und Verantwortung.' },
+            { marker: 'A', label: 'Action', text: 'Was du getan hast, mit den Mendix-Details.' },
+            { marker: 'R', label: 'Result', text: 'Das Ergebnis, möglichst mit Zahl.' },
+          ],
+          caption:
+            'Situation und Task bleiben kurz. Die Action zeigt deinen Beitrag, das Result den Nutzen.',
         },
         {
           kind: 'text',
@@ -243,6 +387,50 @@ export const consultantQualification: Module = {
           kind: 'text',
           heading: 'Claude & KI: als Stärke positionieren, nicht als Risiko',
           body: 'KI-gestützte Entwicklung ist ein Differenzierungsmerkmal – wenn du sie richtig erzählst. Konkrete, glaubwürdige Einsatzfelder rund um Mendix: Code-Review und Generierung von Java Actions, komplexe XPath- und OQL-Ausdrücke, Testfall-Entwürfe, technische Dokumentation, Aufbereitung von User Stories und Workshop-Agenden. Benenne den Effekt („schneller, weniger Fehler, bessere Doku") statt nur das Tool.\n\nEntscheidend: Adressiere die unausgesprochene Sorge des Kunden, bevor er sie ausspricht. Also immer im selben Atemzug die Leitplanken nennen: Jedes KI-Ergebnis wird von dir geprüft und verantwortet, sensible Kundendaten landen nicht in beliebigen Tools, und du richtest dich nach den KI-Richtlinien des Kunden. So wird aus „Der lässt die KI arbeiten" ein „Der arbeitet moderner als andere – und hat es im Griff".',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Du beginnst deine Vorstellung',
+              phrase:
+                'Gern, in zwei Minuten: Ich bin IT-Consultant mit Schwerpunkt Mendix und Low-Code.',
+            },
+            {
+              situation: 'Du stellst die Verbindung zur Rolle her',
+              phrase:
+                'Sie suchen jemanden, der entwickelt und vor Kunden steht. Genau diese Kombination mache ich heute schon.',
+            },
+            {
+              situation: 'Du beendest den Pitch und gibst das Wort zurück',
+              phrase: 'So viel im Überblick. Wo möchten Sie tiefer einsteigen?',
+            },
+            {
+              situation: 'Die Projektleitung fragt nach einem Projekt',
+              phrase:
+                'Der Antragsprozess dauerte zwei Wochen, heute sind es zwei Tage. Wie wir das gebaut haben, erzähle ich gern.',
+            },
+            {
+              situation: 'Du hast das Ergebnis genannt und willst Technik anbieten',
+              phrase:
+                'Wenn Sie mögen, gehe ich bei der SAP-Anbindung ins Detail. Das war der kniffligste Teil.',
+            },
+            {
+              situation: 'Du trennst deinen Beitrag von dem des Teams',
+              phrase:
+                'Das Domain Model habe ich entworfen. Die Oberflächen haben wir im Team gebaut.',
+            },
+            {
+              situation: 'Du erwähnst deinen KI-Einsatz',
+              phrase:
+                'Ich nutze Claude für Reviews, Testfälle und Doku. Jedes Ergebnis prüfe ich selbst, und Kundendaten bleiben draußen.',
+            },
+            {
+              situation: 'Der Kunde fragt skeptisch nach, was die KI bei dir macht',
+              phrase: 'Die KI beschleunigt mich. Verantwortlich für das Ergebnis bleibe ich.',
+            },
+          ],
         },
         {
           kind: 'keypoints',
@@ -260,6 +448,7 @@ export const consultantQualification: Module = {
           title: 'Projektfrage: „Was war Ihr letztes Mendix-Projekt?"',
           good: '„Ein Lieferantenportal für einen Maschinenbauer – Ausgangslage: Bestellanfragen liefen per E-Mail und Excel, Durchlaufzeit zwei Wochen. Meine Aufgabe: die Anwendung als Lead Developer konzipieren und bauen. Ich habe das Domain Model entworfen, die Prozesslogik in Microflows umgesetzt, SAP per REST angebunden und das Rechtekonzept über Modulrollen und XPath-Constraints abgebildet. Ergebnis: Go-live nach vier Monaten, Durchlaufzeit heute unter zwei Tagen, rund 800 aktive Nutzer. Gern erzähle ich mehr zur SAP-Anbindung – das war der kniffligste Teil."',
           bad: '„Wir haben da ein Portal gemacht. Also mit Mendix halt, Standard-Sachen: Microflows, Domain Model, bisschen REST. Lief eigentlich ganz gut, war ein größeres Team, ich hab so verschiedene Sachen gemacht."',
+          note: 'Die gute Antwort folgt STAR: Ausgangslage, eigene Aufgabe, eigener Beitrag in der Ich-Form, Ergebnis mit Zahlen. Der letzte Satz bietet Tiefe an, statt sie aufzudrängen. In der schlechten Antwort bleibt offen, was du selbst gemacht hast und was dabei herauskam.',
         },
       ],
       exercises: [
@@ -407,6 +596,32 @@ export const consultantQualification: Module = {
             'Laut gesprochen bleibe ich unter drei Minuten.',
           ],
         },
+        {
+          kind: 'scenario',
+          id: 'quali-pitch-s2',
+          situation:
+            'Kick-off bei einem neuen Kunden, einem Stadtwerk. Am Tisch sitzen zwölf Leute aus Fachbereich, IT und Einkauf, die meisten kennen dich nicht. Die Projektleiterin sagt: „Stellen Sie sich doch bitte kurz vor, damit alle wissen, wer Sie sind." Du hast etwa eine halbe Minute.',
+          choices: [
+            {
+              text: '„Zu mir gibt es nicht viel zu sagen, ich bin der Entwickler. Die Details stehen im Projektsteckbrief, den Sie alle bekommen haben. Von mir aus können wir direkt in die Agenda einsteigen."',
+              quality: 'bad',
+              feedback:
+                'Bescheiden gemeint, aber du verschenkst den ersten Eindruck vor zwölf Leuten, mit denen du monatelang arbeiten wirst. Wer sich nicht vorstellt, wird als „der Externe" einsortiert. Dreißig Sekunden mit Rolle, Beweis und Ausblick reichen.',
+            },
+            {
+              text: '„Ich mache seit sechs Jahren IT-Beratung, davon drei Jahre Mendix, bin Advanced-zertifiziert und habe Erfahrung mit REST, OData, Java Actions und CI/CD. Ich freue mich auf das Projekt."',
+              quality: 'ok',
+              feedback:
+                'Alles richtig, aber es ist eine Skill-Liste für einen Architekten. Der Fachbereich kann mit OData und CI/CD wenig anfangen und erfährt nicht, was du für ihn tust. Ein Projekt mit Ergebnis bleibt besser hängen als sechs Fachbegriffe.',
+            },
+            {
+              text: '„Ich baue Ihr Portal in Mendix. Zuletzt habe ich ein ähnliches für einen Maschinenbauer gebaut, das läuft heute mit 800 Nutzern. Mit Ihnen kläre ich ab nächster Woche die Abläufe im Workshop."',
+              quality: 'best',
+              feedback:
+                'Die Bausteine des Pitchs funktionieren auch in dreißig Sekunden und außerhalb des Interviews: wer du in diesem Projekt bist, ein Beweis mit Zahl und was die Runde von dir zu erwarten hat. Der Fachbereich weiß danach, wofür er dich ansprechen kann.',
+            },
+          ],
+        },
       ],
     },
     {
@@ -415,12 +630,45 @@ export const consultantQualification: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Ein paar Sätze für den Bereichsleiter',
+          body: 'Zweites Gespräch bei einem Energieversorger, die Runde läuft seit zwanzig Minuten gut. Dann kommt der Bereichsleiter dazu, setzt sich und sagt: „Entschuldigung, ich komme aus einem anderen Termin und habe Ihr Profil nicht gelesen. Wer sind Sie, in ein paar Sätzen?" Du fängst bei deinem Studium an, springst zum aktuellen Projekt, erwähnst zwei Technologien, kommst auf dein erstes Systemhaus zurück und endest mit: „Ja, so ungefähr."\n\nDu kennst deinen Werdegang besser als jeder andere im Raum. Gefehlt hat ein Gerüst, das auch dann trägt, wenn die Frage unerwartet kommt. Diese Lektion gibt dir zwei davon: SEAT für die Vorstellung deiner Person und STAR für jede Projektgeschichte, dazu die Regeln, an denen die meisten Vorstellungen scheitern.',
+        },
+        {
+          kind: 'text',
           body: 'Unter Druck fällt jeder auf seine Struktur zurück – oder auf das Fehlen einer. In der vorigen Lektion hast du gelernt, WAS in deinen Pitch gehört. Diese Lektion gibt dir zwei Gerüste an die Hand, mit denen du Inhalte jederzeit abrufbar machst: SEAT für deine Selbstpräsentation als Ganzes und STAR für jede einzelne Projektgeschichte.\n\nDer Unterschied: SEAT ist dein Gerüst für die Antwort auf „Erzählen Sie etwas über sich" – und in der Vorbereitung zugleich ein Vollständigkeits-Check. STAR ist ein Erzählmuster – es gibt jeder Projektantwort live im Gespräch einen Anfang, eine Mitte und ein Ende.',
         },
         {
           kind: 'text',
           heading: 'Die SEAT-Methode nach Richard McMunn',
           body: 'SEAT stammt vom britischen Interview-Coach Richard McMunn (How2Become), der die Methode auf seinem YouTube-Kanal für die häufigste Einstiegsfrage überhaupt lehrt: „Tell me about yourself". SEAT steht für Skills, Experience, Achievements und Type of Person:\n\nS – Skills: Steig mit den zwei, drei Fähigkeiten und Qualitäten ein, die DIESE Rolle laut Ausschreibung braucht.\nE – Experience: Wo hast du das angewendet? Hierher gehören auch Ausbildung, Zertifizierungen und aktuelle Weiterbildungen.\nA – Achievements: Ein konkreter Erfolg, möglichst mit Zahl – Zahlen bleiben hängen und zeigen das Ausmaß deines Einflusses.\nT – Type of Person: Was für ein Mensch bist du bei der Arbeit – passend zu dem, was der Kunde sucht – und was bekommt er konkret, wenn er dich einsetzt? Das ist dein Schlusssatz.\n\nDie Reihenfolge S-E-A-T ist ein guter roter Faden, weil sie mit dem Nutzen für den Kunden endet. Lerne aber keinen Text auswendig, sondern die vier Bausteine – dann klingt es frei statt abgelesen. In der Vorbereitung dient SEAT zugleich als Check: Fehlt ein Baustein, wirkt die Vorstellung unvollständig. Am häufigsten fehlen das Achievement (ein messbares Ergebnis) und der T-Abschluss – viele hören einfach auf zu reden, statt zu sagen, was der Kunde von ihnen hat.\n\nWichtig beim T: „Type of Person" heißt nicht, Adjektive aufzuzählen. „Teamfähig und belastbar" behauptet jeder. Stark wird der T-Satz erst, wenn er sich auf das stützt, was du bei S, E und A gerade belegt hast.',
+        },
+        {
+          kind: 'flow',
+          title: 'SEAT: deine Vorstellung in vier Bausteinen',
+          steps: [
+            {
+              marker: 'S',
+              label: 'Skills',
+              text: 'Zwei, drei Fähigkeiten, die diese Rolle braucht.',
+            },
+            {
+              marker: 'E',
+              label: 'Experience',
+              text: 'Wo du sie angewendet hast, dazu Ausbildung und Zertifikate.',
+            },
+            {
+              marker: 'A',
+              label: 'Achievements',
+              text: 'Ein konkreter Erfolg, möglichst mit Zahl.',
+            },
+            {
+              marker: 'T',
+              label: 'Type of Person',
+              text: 'Wie du arbeitest und was der Kunde davon hat.',
+            },
+          ],
+          caption:
+            'SEAT nach Richard McMunn. Die Reihenfolge endet mit dem Nutzen für den Kunden: Das T ist dein Schlusssatz.',
         },
         {
           kind: 'table',
@@ -458,6 +706,7 @@ export const consultantQualification: Module = {
           title: 'Frage: „Erzählen Sie doch etwas über sich" – SEAT statt Lebenslauf',
           good: '„Gern. [S] Ich bin IT-Consultant mit Schwerpunkt Mendix – meine Stärken sind die Entwicklung selbst und die Arbeit direkt mit dem Fachbereich, also Workshops und Demos. [E] Das mache ich seit sechs Jahren, die letzten drei fast ausschließlich mit Mendix in Fertigung und Handel, zuletzt als Lead Developer; die Advanced-Zertifizierung habe ich letztes Jahr abgelegt. [A] Mein letztes Projekt war ein Lieferantenportal mit SAP-Anbindung: live nach vier Monaten, heute rund 800 Nutzer, und die Durchlaufzeit für Bestellanfragen ist von zwei Wochen auf zwei Tage gesunken. [T] Ich bin jemand, der Technik und Fachbereich zusammenbringt – für Ihr Projekt heißt das: früh sichtbare Ergebnisse und Anwender, die mitziehen. Genau deshalb reizt mich die Rolle."',
           bad: '„Also, das meiste steht ja schon in meinem Lebenslauf. Ich habe nach dem Abi Informatik studiert, war dann drei Jahre bei einem Systemhaus, danach bei einer Beratung, und seit 2023 mache ich eben Mendix. Ich bin fleißig, teamfähig und belastbar. In meiner Freizeit fahre ich gern Rennrad und koche viel. Ja, das wär\'s eigentlich."',
+          note: 'In der guten Antwort ist jeder der vier Bausteine zu hören, und der T-Satz stützt sich auf das, was davor belegt wurde. Die schlechte Antwort macht mehrere von Richards Fehlern auf einmal: Verweis auf den Lebenslauf, Chronologie, unbelegte Adjektive und Hobbys ohne Bezug zur Rolle.',
         },
         {
           kind: 'text',
@@ -468,6 +717,46 @@ export const consultantQualification: Module = {
           kind: 'text',
           heading: 'Der Deep-Dive: wenn der Architekt tiefer bohrt',
           body: 'Im Deep-Dive überzeugst du nicht mit Vollständigkeit, sondern mit Entscheidungen: „Wir standen vor der Wahl, die SAP-Anbindung über REST oder über eine Middleware zu lösen. Ich habe REST direkt gewählt, weil …, der Preis dafür war …" Wer Trade-offs benennen kann, hat das Projekt wirklich verantwortet – das lässt sich nicht vortäuschen.\n\nZwei Grenzen gehören dazu: Erstens ehrlich sagen, was du heute anders machen würdest – ein reflektiertes Learning wirkt stärker als behauptete Fehlerlosigkeit. Zweitens Vertraulichkeit wahren: Kundennamen nur nennen, wenn sie öffentlich bekannt oder freigegeben sind, Zahlen notfalls als Größenordnung („ein dreistelliger Nutzerkreis"). Diskretion ist kein Hindernis, sondern ein Qualitätssignal – der Kunde sieht daran, wie du später über IHN sprechen wirst.',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Jemand fragt unerwartet: „Wer sind Sie?"',
+              phrase:
+                'Ich bin IT-Consultant mit Schwerpunkt Mendix. Meine Stärken sind die Entwicklung und die Arbeit direkt mit dem Fachbereich.',
+            },
+            {
+              situation: 'Du nennst deinen Erfolg, das A in SEAT',
+              phrase:
+                'Das Portal war nach vier Monaten live, heute arbeiten rund 800 Nutzer damit.',
+            },
+            {
+              situation: 'Du schließt die Vorstellung mit dem T-Satz',
+              phrase:
+                'Ich bin jemand, der Technik und Fachbereich zusammenbringt. Für Ihr Projekt heißt das: früh sichtbare Ergebnisse.',
+            },
+            {
+              situation: 'Du hast ein Projekt in 60 Sekunden erzählt',
+              phrase: 'Das war die Kurzfassung. An welcher Stelle soll ich ins Detail gehen?',
+            },
+            {
+              situation: 'Der Architekt fragt, warum du etwas so gelöst hast',
+              phrase:
+                'Wir standen vor der Wahl: REST direkt oder über eine Middleware. Ich habe REST gewählt, weil … Der Preis dafür war …',
+            },
+            {
+              situation: 'Frage, was du heute anders machen würdest',
+              phrase:
+                'Ich würde die Schnittstelle früher gegen echte Daten testen. Im Folgeprojekt habe ich das ab dem ersten Sprint so gemacht.',
+            },
+            {
+              situation: 'Du darfst den Namen eines früheren Kunden nicht nennen',
+              phrase:
+                'Den Namen kann ich nicht nennen. Es war ein Maschinenbauer mit einem dreistelligen Nutzerkreis.',
+            },
+          ],
         },
         {
           kind: 'keypoints',
@@ -487,6 +776,7 @@ export const consultantQualification: Module = {
           title: 'Frage: „Was bringen Sie konkret für diese Rolle mit?"',
           good: '„Drei Dinge: Erstens die Mendix-Entwicklung selbst – Domain Model, Microflows, Integrationen, zuletzt als Lead Developer. Zweitens Erfahrung vor dem Kunden: Ich moderiere regelmäßig Anforderungs-Workshops und halte Pre-Sales-Demos, aus den letzten beiden sind Folgeaufträge entstanden. Drittens eine moderne Arbeitsweise: KI-gestützt mit Claude, mit klaren Leitplanken. Fachlich halte ich mich über die Mendix-Zertifizierungspfade aktuell – die Advanced-Prüfung habe ich letztes Jahr gemacht."',
           bad: '„Ich bin sehr teamfähig, belastbar und lernbereit. Ich arbeite strukturiert und eigenverantwortlich, und ich würde sagen, ich bin ein kommunikativer Mensch. Technisch kenne ich mich gut aus, da müssen Sie sich keine Sorgen machen."',
+          note: 'Drei angekündigte Punkte, jeder mit einem Beleg, den der Kunde nachprüfen könnte. Die schlechte Antwort besteht aus Eigenschaften, die jeder Kandidat von sich behauptet, und „da müssen Sie sich keine Sorgen machen" ersetzt keinen Beleg.',
         },
       ],
       exercises: [
@@ -675,12 +965,43 @@ export const consultantQualification: Module = {
             'Laut gesprochen bleibe ich bei rund zwei Minuten oder darunter.',
           ],
         },
+        {
+          kind: 'scenario',
+          id: 'quali-projects-s2',
+          situation:
+            'Pre-Sales-Termin bei einem Hersteller von Medizintechnik. Du hast gerade den Prototyp gezeigt, da fragt der IT-Leiter: „Haben Sie so ein Serviceportal schon einmal für jemanden gebaut? Für wen?" Dein passendstes Projekt hat der damalige Kunde nicht als Referenz freigegeben.',
+          choices: [
+            {
+              text: '„Ja, für einen Maschinenbauer, den Namen darf ich nicht nennen. Dort liefen Anfragen per E-Mail, ich habe das Portal als Lead Developer gebaut, heute nutzen es rund 800 Anwender. Soll ich zeigen, was davon auf Ihren Fall passt?"',
+              quality: 'best',
+              feedback:
+                'Eine STAR-Geschichte in der Kurzfassung: Ausgangslage, deine Rolle, Ergebnis mit Zahl. Branche und Größenordnung reichen als Beleg, der Name fehlt niemandem. Der IT-Leiter sieht nebenbei, wie du später über sein Projekt sprechen wirst.',
+            },
+            {
+              text: '„Ja, das war für einen Maschinenbauer bei Stuttgart, den Namen kennen Sie bestimmt. Die hatten anfangs große Probleme mit ihren Stammdaten, das hat uns Wochen gekostet. Ich kann Ihnen gern ein paar Screenshots von dort schicken."',
+              quality: 'bad',
+              feedback:
+                'Du machst den Kunden erkennbar, erzählst von seinen Problemen und bietest Screenshots aus seinem System an. Der IT-Leiter hört daraus, was du in einem Jahr über ihn erzählen wirst. Die Erfahrung ist damit belegt, das Vertrauen ist weg.',
+            },
+            {
+              text: '„Ja, so etwas haben wir schon mehrfach gemacht, in verschiedenen Branchen. Details zu den Kunden kann ich leider nicht nennen, da bitte ich um Verständnis. Aber Sie können sicher sein, dass wir die nötige Erfahrung dafür mitbringen."',
+              quality: 'ok',
+              feedback:
+                'Diskret, aber leer. „Mehrfach gemacht" und „Sie können sicher sein" sind Behauptungen ohne Beleg. Vertraulichkeit verbietet den Namen, nicht die Geschichte: Branche, deine Aufgabe und ein Ergebnis darfst du erzählen.',
+            },
+          ],
+        },
       ],
     },
     {
       id: 'quali-questions',
       title: 'Typische Fragen, starke Rückfragen & Pre-Sales-Kompetenz zeigen',
       theory: [
+        {
+          kind: 'text',
+          heading: 'Sechs Fragen geplant, drei geschafft',
+          body: 'Telefoninterview mit dem Lead-Architekten eines Handelsunternehmens. Er hat eine halbe Stunde und eine Liste mit sechs Fragen. Die erste lautet: „Wie sichern Sie Qualität in Ihren Apps?" Du willst zeigen, was du weißt, und erzählst acht Minuten lang von Modellrichtlinien, Reviews, Testdaten und einem Bug aus dem vorletzten Projekt. Nach der dritten Frage ist die Zeit fast um. Es bleibt gerade noch Platz für „Haben Sie Fragen an uns?", und du sagst: „Nein, alles klar."\n\nDer Architekt hat danach drei Antworten statt sechs und kann dich schlechter einschätzen als die Kandidatin vor dir, die knapp geantwortet hat. Dass du keine Rückfrage hattest, notiert er als fehlendes Interesse. In dieser Lektion lernst du, die vier Fragetypen zu erkennen, kurz zu antworten und Tiefe anzubieten, Pre-Sales-Kompetenz zu belegen und das Gespräch mit eigenen Fragen zu beenden.',
+        },
         {
           kind: 'text',
           body: 'Die Fragen im Quali-Gespräch lassen sich vier Typen zuordnen: fachliche Fragen (Mendix-Konzepte, Architektur, Best Practices), methodische Fragen (Vorgehen, Scrum, Anforderungserhebung, Workshops), situative Fragen („Was tun Sie, wenn …?") und kritische Fragen (Lücken im Profil, Verfügbarkeit, Wechselhistorie). Wer die Typen erkennt, kann gezielt antworten: Bei fachlichen Fragen zählt Präzision, bei situativen dein Vorgehen, bei kritischen deine Souveränität.\n\nEine Grundregel für alle Typen: erst kurz und klar antworten, dann vertiefen, wenn Interesse besteht. Prüfer schätzen Kandidaten, die eine Frage in zwei Sätzen beantworten können – und misstrauen denen, die zu jeder Frage einen Monolog starten.',
@@ -712,6 +1033,24 @@ export const consultantQualification: Module = {
           ],
         },
         {
+          kind: 'flow',
+          title: 'Wenn du die Antwort nicht sicher weißt',
+          steps: [
+            { label: 'Einordnen', text: 'Kurz sagen, was du weißt und was nicht.' },
+            { label: 'Herleiten', text: 'Laut überlegen, wie du es herausfinden würdest.' },
+            {
+              label: 'Verwandtes anbieten',
+              text: 'Eine sichere Erfahrung nennen, die nah am Thema liegt.',
+            },
+            {
+              label: 'Einarbeitung belegen',
+              text: 'Ein Beispiel, bei dem du dich schnell eingearbeitet hast.',
+            },
+          ],
+          caption:
+            'Prüfer testen oft bewusst die Grenze deines Wissens. Sie wollen sehen, wie du mit ihr umgehst.',
+        },
+        {
           kind: 'text',
           heading: 'Pre-Sales- und Workshop-Kompetenz belegen',
           body: 'Wenn die Rolle Pre-Sales und Workshops umfasst, brauchst du dafür eigene Belege – „kann ich bestimmt auch" reicht nicht. Gute Belege: eine Demo oder ein PoC, den du vor Entscheidern gehalten hast; ein Anforderungs-Workshop, den du moderiert hast (mit Teilnehmerzahl und Ergebnis); eine Situation, in der du Fachbereich und IT zusammengebracht hast.\n\nZeige dabei, dass du die Pre-Sales-Denkweise verstanden hast: Es geht nicht darum, Features zu zeigen, sondern das Problem des Kunden zu verstehen und den Nutzen der Lösung erlebbar zu machen – etwa mit einem klickbaren Mendix-Prototyp statt Folien. Wer im Gespräch so argumentiert, beweist Pre-Sales-Kompetenz, ohne sie behaupten zu müssen.',
@@ -720,6 +1059,47 @@ export const consultantQualification: Module = {
           kind: 'text',
           heading: 'Deine Rückfragen: das unterschätzte Signal',
           body: 'Am Ende kommt fast immer: „Haben Sie noch Fragen?" Das ist keine Höflichkeitsfloskel, sondern deine Chance, Seniorität zu zeigen. Starke Rückfragen richten sich auf das Projekt und die Zusammenarbeit: Was ist das wichtigste Ziel der nächsten sechs Monate? Woran messen Sie den Erfolg der Rolle? Wie sieht die bestehende Mendix-Landschaft aus – Version, Anzahl Apps, Governance, DevOps? Wie groß ist der erwartete Pre-Sales-Anteil wirklich? Wie arbeitet das Team – Scrum, Review-Prozesse, Remote-Anteil?\n\nUngünstig als Erstes: Fragen zu Urlaub, Spesen oder Ratenerhöhung – das gehört in den Vertragsprozess, nicht ins Fachgespräch. Und ganz zum Schluss: aktiv den nächsten Schritt erfragen („Wie geht es weiter, bis wann entscheiden Sie?") – das zeigt Verbindlichkeit und gibt dir Planungssicherheit.',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Du hast kurz geantwortet und willst Tiefe anbieten',
+              phrase: 'Das ist die Kurzfassung. Soll ich an einer Stelle tiefer gehen?',
+            },
+            {
+              situation: 'Du merkst, dass du zu lange redest',
+              phrase: 'Ich mache hier einen Punkt. Beantwortet das Ihre Frage?',
+            },
+            {
+              situation: 'Du weißt die Antwort auf eine Detailfrage nicht sicher',
+              phrase: 'Das weiß ich nicht sicher. Ich würde es so herleiten: …',
+            },
+            {
+              situation: 'Eine Frage beginnt mit „Was tun Sie, wenn …?"',
+              phrase: 'Zuerst würde ich klären, … Danach …',
+            },
+            {
+              situation: 'Du sollst deine Pre-Sales-Erfahrung belegen',
+              phrase:
+                'Ein Beispiel: Vor einem halben Jahr habe ich einem Einkaufsleiter einen klickbaren Prototyp zu seinem Bestellprozess gezeigt.',
+            },
+            {
+              situation: 'Frage: „Warum sollten wir uns für Sie entscheiden?"',
+              phrase:
+                'Sie suchen Entwicklung plus Workshops. Beides mache ich seit Jahren, und zu beidem habe ich Ihnen heute ein Beispiel genannt.',
+            },
+            {
+              situation: 'Schlussfrage: „Haben Sie noch Fragen an uns?"',
+              phrase:
+                'Ja, drei. Die erste: Woran machen Sie nach sechs Monaten fest, dass die Besetzung ein Erfolg war?',
+            },
+            {
+              situation: 'Du willst wissen, wie es weitergeht',
+              phrase: 'Wie geht es nach heute weiter, und bis wann wollen Sie entscheiden?',
+            },
+          ],
         },
         {
           kind: 'keypoints',
@@ -737,6 +1117,7 @@ export const consultantQualification: Module = {
           title: 'Schlussfrage: „Haben Sie noch Fragen an uns?"',
           good: '„Ja, drei: Woran würden Sie nach sechs Monaten festmachen, dass die Besetzung ein Erfolg war? Wie sieht Ihre Mendix-Landschaft heute aus – wie viele Apps, welche Version, gibt es schon Entwicklungsrichtlinien? Und wie hoch ist der Pre-Sales-Anteil realistisch – reden wir über gelegentliche Termine oder einen festen Teil der Woche?"',
           bad: '„Nein, eigentlich ist alles klar. Ach doch: Wie viele Urlaubstage kann ich nehmen, und wird das Hotel bei Vor-Ort-Terminen gestellt?"',
+          note: 'Die drei Fragen drehen sich um Erfolgskriterien, die Mendix-Landschaft und den Zuschnitt der Rolle. So fragt jemand, der sich schon im Projekt sieht. Urlaub und Hotel sind berechtigte Themen, gehören aber in den Vertragsprozess und nicht an die erste Stelle.',
         },
       ],
       exercises: [
@@ -883,6 +1264,48 @@ export const consultantQualification: Module = {
             'Ich habe daran gedacht, den nächsten Schritt im Prozess zu erfragen.',
           ],
         },
+        {
+          kind: 'scenario',
+          id: 'quali-questions-s2',
+          situation:
+            'Lenkungsausschuss bei einem Kunden aus dem Großhandel, du vertrittst heute die Projektleitung. Der Geschäftsführer hat zehn Minuten für euren Punkt und fragt: „Schaffen wir den Go-live am 1. Oktober?" Der Termin ist haltbar, wenn der Fachbereich die Testdaten bis Ende nächster Woche liefert.',
+          choices: [
+            {
+              text: '„Ich gehe einmal durch, wo wir stehen: Sprint 6 ist abgeschlossen, die Schnittstelle läuft, offen sind die Tests und die Schulung, und bei den Testdaten gibt es noch eine Abhängigkeit zum Fachbereich."',
+              quality: 'ok',
+              feedback:
+                'Der Inhalt stimmt, aber gefragt war Ja oder Nein. Der Geschäftsführer muss sich die Antwort aus einem Statusbericht selbst zusammensetzen, und die entscheidende Abhängigkeit steht am Ende als Nebensatz. Erst die Antwort, dann der Stand.',
+            },
+            {
+              text: '„Stand heute sieht es grundsätzlich gut aus, wir sind zuversichtlich. Es gibt wie in jedem Projekt noch ein paar offene Punkte, aber das Team arbeitet mit Hochdruck daran, und wir halten Sie auf dem Laufenden."',
+              quality: 'bad',
+              feedback:
+                'Klingt beruhigend und sagt nichts. „Grundsätzlich" und „zuversichtlich" beantworten die Frage nicht, und die Bedingung, an der der Termin hängt, fehlt ganz. Kommen die Testdaten nicht, hast du im Lenkungsausschuss einen Termin bestätigt, den du nicht halten kannst.',
+            },
+            {
+              text: '„Ja, wenn der Fachbereich bis Ende nächster Woche die Testdaten liefert. Daran hängt der Termin, alles andere liegt im Plan. Soll ich kurz zeigen, was wir dafür von wem brauchen?"',
+              quality: 'best',
+              feedback:
+                'Die Grundregel aus dem Interview gilt hier genauso: erst kurz und klar antworten, dann Vertiefung anbieten. Die Antwort kommt im ersten Wort, die Bedingung im selben Satz. Der Geschäftsführer weiß nach zehn Sekunden, woran der Termin hängt, und entscheidet selbst, ob er mehr hören will.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'quali-questions-f2',
+          task: 'Transfer auf deinen Alltag: Nimm eine Frage aus den letzten Wochen, bei der du zu lang, zu ungenau oder ausweichend geantwortet hast – im Kundentermin, im Jour fixe, im Gespräch mit einem Vermittler. Schreibe die Frage wörtlich auf, bestimme ihren Typ (fachlich, methodisch, situativ, kritisch) und formuliere die Antwort neu: Kernaussage in höchstens zwei Sätzen, ein Beleg, ein Angebot zur Vertiefung.',
+          placeholder:
+            'Die Frage: „…" (wer, wo)\nFragetyp: …\nSo habe ich geantwortet: …\nNeue Antwort, Kernaussage: „…"\nBeleg: „…"\nVertiefungsangebot: „…"',
+          sampleSolution:
+            'Für deine eigene Frage gibt es keine einzig richtige Lösung. So kann eine vollständige Bearbeitung aussehen:\n\nDie Frage: „Wie stellen Sie sicher, dass wir nach dem Projekt nicht von Ihnen abhängig sind?" (IT-Leiter im Angebotsgespräch)\nFragetyp: kritisch. Gefragt ist Souveränität, kein Fachvortrag.\nSo habe ich geantwortet: fünf Minuten über Dokumentation, Schulungen und unsere Übergabeprozesse, ohne dass er einmal nachfragen konnte.\nNeue Antwort, Kernaussage: „Indem Ihr Team von Anfang an mitbaut. Am Ende können zwei Ihrer Leute die Anwendung selbst weiterentwickeln."\nBeleg: „Beim letzten Kunden haben wir das so gemacht. Seit der Übergabe pflegt das interne Team die Anwendung allein."\nVertiefungsangebot: „Wenn Sie mögen, zeige ich Ihnen, wie wir die Einarbeitung über die Sprints verteilen."',
+          checklist: [
+            'Ich habe die Frage wörtlich aufgeschrieben und ihren Typ bestimmt.',
+            'Meine Kernaussage beantwortet die Frage in höchstens zwei Sätzen.',
+            'Die Antwort enthält einen Beleg aus meiner eigenen Erfahrung.',
+            'Am Ende steht ein Angebot zur Vertiefung statt weiterer Details.',
+            'Laut gesprochen dauert die neue Antwort unter einer Minute.',
+          ],
+        },
       ],
     },
     {
@@ -891,7 +1314,35 @@ export const consultantQualification: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Eine ehrliche Antwort auf die falsche Frage',
+          body: 'Qualifizierungsgespräch bei einem Automobilzulieferer, ausgeschrieben sind achtzehn Monate. Nach einer guten halben Stunde fragt der Abteilungsleiter freundlich: „Wo sehen Sie sich denn in fünf Jahren?" Du antwortest offen: „Ich will mir ein eigenes kleines Beratungsteam aufbauen, die ersten zwei Leute möchte ich nächstes Jahr einstellen." Er nickt und schreibt etwas auf. Die Absage kommt mit dem Satz, man suche jemanden, der über die ganze Laufzeit bleibt.\n\nDeine Antwort war ehrlich und passte zur gestellten Frage. Geprüft wurde aber etwas anderes: Springt uns dieser Consultant nach einem halben Jahr ab? In dieser Lektion lernst du, bei zehn klassischen Standardfragen die Frage dahinter zu hören, und siehst für jede eine Antwort, die trägt, und eine, die scheitert.',
+        },
+        {
+          kind: 'text',
           body: 'Neben den fachlichen und situativen Fragen aus der vorigen Lektion gibt es einen festen Kanon von Klassikern, die in fast jedem Interview auftauchen – von „Was sind Ihre Stärken?" bis zur Tagessatz-Frage. Der Schlüssel zu jeder dieser Fragen: Hinter der gestellten Frage steckt eine verdeckte Frage. Wer die erkennt, antwortet automatisch richtig.\n\nUnten findest du die Klassiker im bewährten Format: erst die verdeckte Frage verstehen, dann jede Frage mit einer Ideal-Antwort (grün) und einer typischen Fehler-Antwort (rot) – angepasst an deine Situation als externer Consultant. Zum lauten Üben gibt es die Fragen zusätzlich als eigenes Frageset im Trainingscenter (Interview-Trainer).',
+        },
+        {
+          kind: 'iceberg',
+          title: 'Gestellte Frage und verdeckte Frage',
+          above: {
+            label: 'Was gefragt wird',
+            items: [
+              '„Was sind Ihre Schwächen?"',
+              '„Wo sehen Sie sich in fünf Jahren?"',
+              '„Geht beim Tagessatz noch was?"',
+            ],
+          },
+          below: {
+            label: 'Was geprüft wird',
+            items: [
+              'Geht er ehrlich mit Lücken um?',
+              'Bleibt er über die ganze Laufzeit?',
+              'Kennt er seinen Wert?',
+              'Wie verhandelt er später für uns?',
+            ],
+          },
+          caption:
+            'Wer nur die gestellte Frage beantwortet, antwortet an der eigentlichen Prüfung vorbei.',
         },
         {
           kind: 'table',
@@ -944,12 +1395,14 @@ export const consultantQualification: Module = {
           title: '„Was sind Ihre größten Stärken?"',
           good: '„Ich nenne Ihnen die zwei, die für diese Rolle am meisten zählen: Erstens die Verbindung aus Entwicklung und Kundenkontakt – ich kann eine Anwendung bauen UND sie dem Fachbereich erklären, das zeigt sich in meinen Workshops und Demos. Zweitens Struktur unter Zeitdruck: Auch im Lieferantenportal-Projekt mit hartem Go-live-Termin habe ich priorisiert statt hektisch zu werden – wir sind pünktlich live gegangen."',
           bad: '„Ich bin teamfähig, zuverlässig, belastbar und sehr kommunikativ. Außerdem bin ich ein absoluter Perfektionist – ich gebe immer 120 Prozent."',
+          note: 'Zwei Stärken statt einer Liste, beide aus dem Anforderungsprofil und beide mit einem Projekt belegt. Die Adjektive der schlechten Antwort könnte jeder Kandidat aufsagen, und den „Perfektionisten" hat jeder Interviewer schon oft gehört.',
         },
         {
           kind: 'example',
           title: '„Und Ihre Schwächen?"',
           good: '„Natives Mobile mit Mendix habe ich erst in einem Projekt gemacht – da bin ich noch nicht auf dem Niveau wie bei Web-Apps. Ich gleiche das gezielt aus: Beim letzten Mal habe ich mich über die Mendix-Academy-Module eingearbeitet und einen erfahrenen Kollegen reviewen lassen – nach drei Wochen lief das Modul produktiv. Wenn Mobile bei Ihnen zentral ist, sage ich das lieber jetzt als im Sprint 3."',
           bad: '„Puh … eigentlich fällt mir da nichts ein. Vielleicht, dass ich manchmal zu gründlich bin? Meine Kollegen sagen immer, ich arbeite zu viel."',
+          note: 'Die Schwäche ist echt, trifft keine Kernanforderung und kommt mit einer belegten Gegenmaßnahme. Der letzte Satz macht daraus ein Angebot: Der Kunde kann jetzt entscheiden, ob Mobile für ihn wichtig ist.',
         },
         {
           kind: 'example',
@@ -957,24 +1410,28 @@ export const consultantQualification: Module = {
             '„Warum sollten wir uns für Sie entscheiden – und nicht für einen der anderen Kandidaten?"',
           good: '„Die anderen Kandidaten kenne ich nicht – aber ich kann Ihnen sagen, was Sie bei mir sicher bekommen: die Kombination aus Mendix-Entwicklung auf Lead-Niveau und echter Pre-Sales-Erfahrung, beides belegbar. Dazu eine moderne, KI-gestützte Arbeitsweise mit klaren Leitplanken. Wenn genau diese Kombination Ihr Engpass ist, bin ich eine sichere Wahl."',
           bad: '„Ich bin einfach der Beste für den Job, das spüre ich. Die anderen können bestimmt auch was, aber so eine Erfahrung wie meine findet man selten am Markt."',
+          note: 'Die gute Antwort lehnt den Vergleich mit Unbekannten ab und nennt stattdessen, was der Kunde sicher bekommt. „Der Beste" lässt sich nicht belegen, die Kombination aus Entwicklung und Pre-Sales schon.',
         },
         {
           kind: 'example',
           title: '„Warum arbeiten Sie als externer Consultant und nicht in Festanstellung?"',
           good: '„Eine bewusste Entscheidung: Ich arbeite am liebsten dort, wo ein konkretes Vorhaben Tempo braucht – dafür ist das externe Modell ideal. Für Sie hat es einen Vorteil: Sie bekommen jemanden, der vom ersten Tag an liefern muss und will, ohne lange Einarbeitungsgarantien. Und innerhalb eines Vertrags bin ich voll committed – gerade bei einem längerfristigen Engagement wie diesem."',
           bad: '„Ehrlich gesagt verdient man als Freiberufler einfach deutlich mehr. Und ich bin ungern von einem einzigen Arbeitgeber abhängig – wer weiß, wie lange es die Firma gibt."',
+          note: 'Die verdeckte Frage ist, ob du aus Überzeugung extern arbeitest. Die gute Antwort bejaht das und übersetzt es in einen Vorteil für den Kunden. Geld und Unabhängigkeit sind verständliche Gründe, aber sie handeln nur von dir.',
         },
         {
           kind: 'example',
           title: '„Wo sehen Sie sich in fünf Jahren?" / „Wie lange bleiben Sie uns erhalten?"',
           good: '„Fachlich will ich in fünf Jahren der sein, den man holt, wenn eine Mendix-Landschaft strategisch aufgebaut werden soll – Architektur, Governance, Team-Enablement. Genau deshalb reizt mich ein längerfristiges Engagement wie Ihres: Hier kann ich das aufbauen statt nur zuzuliefern. Für die Vertragslaufzeit können Sie fest mit mir planen – Zusagen halte ich, das können Ihnen auch meine bisherigen Kunden bestätigen."',
           bad: '„Och, so weit plane ich nicht. Im Projektgeschäft weiß man ja nie – wenn nächstes Jahr was Spannenderes kommt, schaue ich mir das natürlich an. Man muss ja flexibel bleiben."',
+          note: 'Die Antwort nennt ein fachliches Ziel, das zu diesem Engagement passt, und gibt dann die Zusage, um die es eigentlich geht: Für die Laufzeit kann der Kunde planen. „Man muss flexibel bleiben" bestätigt genau die Sorge hinter der Frage.',
         },
         {
           kind: 'example',
           title: '„In Ihrem Profil ist eine Lücke von acht Monaten – was war da?"',
           good: '„Das war eine bewusste Pause nach einem intensiven Großprojekt: drei Monate Auszeit mit Reisen, danach habe ich die Zeit für die Mendix-Advanced-Zertifizierung und den Aufbau meines KI-Workflows genutzt. Seit ich wieder im Projekt bin, profitiere ich jeden Tag davon."',
           bad: '„Äh, da war … Moment, welche Lücke meinen Sie? Ach so, da. Ja, da war der Markt halt schwierig, es kam einfach nichts Passendes rein. Lag nicht an mir."',
+          note: 'Kurz, ohne Zögern und mit einem Nutzen, der bis heute wirkt. Eine Lücke im Profil schadet selten. Was schadet, sind das Stocken, die Ausrede mit dem Markt und der Satz „Lag nicht an mir".',
         },
         {
           kind: 'example',
@@ -982,24 +1439,71 @@ export const consultantQualification: Module = {
             '„Erzählen Sie von einem Konflikt in einem Projekt – und wie Sie ihn gelöst haben."',
           good: '„Im Portalprojekt wollte der Fachbereich kurz vor Go-live noch eine Workflow-Änderung, der Projektleiter wollte den Termin halten – ich saß dazwischen. Ich habe beide an einen Tisch geholt und den Konflikt auf die Sachfrage zurückgeführt: Was kostet die Änderung jetzt, was kostet sie nach Go-live? Ergebnis: Go-live wie geplant, die Änderung kam zwei Wochen später als erstes Update. Beide Seiten konnten damit leben – und ich habe gelernt, solche Wünsche früher aktiv abzufragen."',
           bad: '„Konflikte habe ich eigentlich nie – ich komme mit allen klar. Also außer einmal, da war ein Projektleiter komplett beratungsresistent, aber den habe ich dann einfach machen lassen, war ja sein Projekt."',
+          note: 'Ein echter Konflikt, erzählt als Ablauf: Ausgangslage, Rückführung auf die Sachfrage, Lösung, Learning. Niemand wird schlechtgemacht. Die schlechte Antwort behauptet erst Konfliktfreiheit und lästert dann über einen früheren Projektleiter.',
         },
         {
           kind: 'example',
           title: '„Wie gehen Sie mit Druck und engen Deadlines um?"',
           good: '„Mit Priorisierung und Transparenz: Wenn es eng wird, kläre ich mit dem Product Owner, was wirklich zum Termin muss und was danach kommen kann – und sage früh Bescheid, wenn etwas kippt, nicht erst am Tag der Deadline. Beim Portal-Go-live haben wir so zwei Nice-to-have-Features bewusst geschoben und den Termin gehalten. Dauerstress durch schlechte Planung spreche ich dagegen an, bevor er zum Normalzustand wird."',
           bad: '„Druck macht mir gar nichts aus, ich arbeite dann einfach mehr. Nachtschichten, Wochenende – was eben nötig ist. Irgendwie ging es am Ende immer gut."',
+          note: 'Die Antwort beschreibt ein Vorgehen statt einer Eigenschaft: priorisieren, früh informieren, bewusst schieben. „Ich arbeite dann einfach mehr" klingt nach Einsatz, zeigt dem Kunden aber, dass du Engpässe mit Überstunden zudeckst, statt sie zu melden.',
         },
         {
           kind: 'example',
           title: '„Ihr Tagessatz liegt über unserem Budget – geht da noch was?"',
           good: '„Ich verstehe, dass Sie aufs Budget schauen. Der Satz spiegelt, dass Sie zwei Profile in einem bekommen – Entwicklung auf Lead-Niveau plus Pre-Sales- und Workshop-Unterstützung – und dass ich ab Tag eins produktiv bin. Beim Preis selbst habe ich wenig Spielraum, aber reden wir über das Paket: Bei einer längeren Laufzeit mit planbarer Auslastung kann ich Ihnen entgegenkommen. Was wäre denn für Sie ein tragfähiger Rahmen?"',
           bad: '„Okay, was hatten Sie sich denn vorgestellt? Also wenn es daran scheitert, gehe ich auch 20 Prozent runter – Hauptsache, wir kommen zusammen."',
+          note: 'Erst Verständnis, dann der Wert, dann ein Angebot über das Paket und zum Schluss eine Frage, die den Ball zurückspielt. Wer sofort zwanzig Prozent nachgibt, erklärt seinen eigenen Preis für überhöht.',
         },
         {
           kind: 'example',
           title: '„Was wissen Sie über uns – und warum gerade dieses Projekt?"',
           good: '„Ich habe gesehen, dass Sie seit zwei Jahren eine Mendix-Landschaft aufbauen und zuletzt das Kundenportal gelauncht haben – und Ihrer Ausschreibung entnehme ich, dass jetzt mehr Apps und mehr interne Enablement-Arbeit anstehen. Genau diese Phase finde ich spannend: nicht die erste App bauen, sondern die Plattform skalieren. Dazu kommt die Pre-Sales-Komponente – die Mischung bietet kaum eine Ausschreibung."',
           bad: '„Ehrlich gesagt bin ich noch nicht dazu gekommen, mich einzulesen – der Vermittler hat mir den Termin erst gestern bestätigt. Aber erzählen Sie doch mal: Was machen Sie eigentlich genau?"',
+          note: 'Zwei konkrete Bezüge zum Kunden und ein Grund, warum gerade diese Projektphase reizt. Das zeigt Vorbereitung und eine bewusste Wahl. Die schlechte Antwort schiebt die fehlende Vorbereitung auf den Vermittler und lässt den Kunden die Arbeit machen.',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Frage nach deinen Stärken',
+              phrase: 'Ich nenne Ihnen die zwei, die für diese Rolle am meisten zählen.',
+            },
+            {
+              situation: 'Frage nach deinen Schwächen',
+              phrase: 'Da bin ich noch nicht so weit wie bei … Ich gleiche das so aus: …',
+            },
+            {
+              situation: 'Du sollst dich mit anderen Kandidaten vergleichen',
+              phrase:
+                'Die anderen kenne ich nicht. Ich kann Ihnen sagen, was Sie bei mir sicher bekommen.',
+            },
+            {
+              situation: 'Der Kunde zweifelt, ob du über die Laufzeit bleibst',
+              phrase:
+                'Für die Vertragslaufzeit können Sie fest mit mir planen. Über eine Verlängerung sprechen wir rechtzeitig vorher.',
+            },
+            {
+              situation: 'Frage nach einer Lücke im Profil',
+              phrase: 'Das war eine bewusste Pause. Ich habe die Zeit für … genutzt.',
+            },
+            {
+              situation: 'Du sollst von einem Konflikt erzählen',
+              phrase:
+                'Ein Beispiel aus dem letzten Projekt: Der Fachbereich wollte …, die Projektleitung wollte … Ich habe beide an einen Tisch geholt.',
+            },
+            {
+              situation: 'Der Tagessatz ist dem Kunden zu hoch',
+              phrase:
+                'Beim Satz habe ich wenig Spielraum. Reden wir über das Paket: Laufzeit und Auslastung.',
+            },
+            {
+              situation: 'Du brauchst einen Moment zum Nachdenken',
+              phrase:
+                'Gute Frage. Ich überlege kurz, damit ich Ihnen ein passendes Beispiel nenne.',
+            },
+          ],
         },
         {
           kind: 'keypoints',
@@ -1162,6 +1666,32 @@ export const consultantQualification: Module = {
             'Die Schwäche trifft keine Kernanforderung der Rolle – und hat eine Gegenmaßnahme.',
           ],
         },
+        {
+          kind: 'scenario',
+          id: 'quali-classic-s2',
+          situation:
+            'Erster Anforderungs-Workshop bei einer Krankenkasse. In der Pause fragt dich die Leiterin des Fachbereichs: „Sagen Sie, haben Sie eigentlich schon einmal für eine Krankenkasse gearbeitet?" Hast du nicht. Deine Projekte kamen bisher aus Fertigung und Handel.',
+          choices: [
+            {
+              text: '„Direkt für eine Kasse nicht, aber das Gesundheitswesen kenne ich gut, und am Ende sind die Prozesse überall dieselben. Ob Antrag oder Bestellung, technisch macht das für uns keinen Unterschied."',
+              quality: 'bad',
+              feedback:
+                '„Überall dieselben Prozesse" hört der Fachbereich als: Unsere Regeln interessieren ihn nicht. Dazu kommt eine behauptete Branchenkenntnis, die bei der ersten Fachfrage auffliegt. Die Sorge hinter der Frage ist danach größer als vorher.',
+            },
+            {
+              text: '„Nein, Sie sind die erste. Aus Fertigung und Handel kenne ich Antragsprozesse mit vielen Prüfschritten, das ist verwandt. Ihre Fachregeln lerne ich von Ihnen, deshalb frage ich im Workshop so genau nach."',
+              quality: 'best',
+              feedback:
+                'Auch im Projektalltag steckt hinter einer Frage oft eine zweite. Hier lautet sie: Müssen wir ihm alles erklären, und nimmt er unsere Besonderheiten ernst? Du antwortest ehrlich, nennst eine verwandte Erfahrung und zeigst, wie du die Lücke schließt. Das ist dasselbe Muster wie bei der Schwächen-Frage im Interview.',
+            },
+            {
+              text: '„Nein, für eine Krankenkasse noch nicht. Bisher war ich in der Fertigung und im Handel unterwegs, unter anderem bei einem Maschinenbauer und zwei Großhändlern, jeweils mit Portalen und SAP-Anbindung."',
+              quality: 'ok',
+              feedback:
+                'Ehrlich und sachlich richtig, aber du beantwortest nur die gestellte Frage. Die Leiterin weiß jetzt, wo du warst, und nicht, ob du ihr Geschäft verstehen wirst. Es fehlt die Brücke von deiner Erfahrung zu ihrem Fachbereich.',
+            },
+          ],
+        },
       ],
     },
     {
@@ -1171,6 +1701,48 @@ export const consultantQualification: Module = {
         {
           kind: 'text',
           body: 'So könnte dein Qualifizierungsgespräch tatsächlich ablaufen: ein 45-minütiges Telefon-Interview für die Rolle „Consultant & Mendix-Entwickler mit Pre-Sales-Anteil", geführt von der Projektleiterin (Frau Berg) und einem Lead-Architekten (Herr Costa). Jede Frage siehst du zweimal beantwortet: links die ideale Muster-Antwort, rechts eine typische Fehler-Antwort.\n\nLies das Gespräch am besten zweimal: einmal die grüne Spur am Stück (so klingt ein starkes Gespräch) und einmal die rote (so klingen die Fehler aus den vorigen Lektionen in Aktion – Weichmacher, Monologe, Bluffen, Ich-Brille). Die Zeitangaben zeigen dir nebenbei, wie wenig Zeit pro Antwort wirklich bleibt.',
+        },
+        {
+          kind: 'flow',
+          title: 'Die 45 Minuten im Überblick',
+          steps: [
+            {
+              marker: '0',
+              label: 'Begrüßung und Rahmen',
+              text: 'Vorstellungsrunde, Agenda, Ton und Technik.',
+            },
+            {
+              marker: '5',
+              label: 'Kennenlernen',
+              text: 'Selbstvorstellung und die Frage nach deiner Kapazität.',
+            },
+            {
+              marker: '10',
+              label: 'Fachlicher Teil',
+              text: 'Der Architekt prüft Projekt, Konzepte und Details.',
+            },
+            {
+              marker: '20',
+              label: 'Arbeitsweise und KI',
+              text: 'Vorgehen bei unklaren Anforderungen, KI-Einsatz.',
+            },
+            {
+              marker: '27',
+              label: 'Pre-Sales und Workshops',
+              text: 'Deine Belege und eine Szenariofrage.',
+            },
+            {
+              marker: '35',
+              label: 'Kritische Fragen',
+              text: 'Grenzen und die Wettbewerber-Frage.',
+            },
+            {
+              marker: '40',
+              label: 'Rückfragen und Abschluss',
+              text: 'Deine Fragen und der nächste Schritt.',
+            },
+          ],
+          caption: 'Die Zahl im Kreis ist die Minute, in der der Abschnitt beginnt.',
         },
         {
           kind: 'text',
@@ -1183,12 +1755,14 @@ export const consultantQualification: Module = {
             'Min. 05 · Frau Berg: „Erzählen Sie doch zum Einstieg etwas über sich und Ihren Werdegang."',
           good: '„Gern, in zwei Minuten: Ich bin IT-Consultant mit Schwerpunkt Low-Code und entwickle seit drei Jahren hauptsächlich mit Mendix – davor klassisch Java. Zuletzt habe ich ein Lieferantenportal mit SAP-Anbindung als Lead Developer verantwortet: Go-live nach vier Monaten, heute rund 800 Nutzer. Daneben übernehme ich regelmäßig Anforderungs-Workshops und unterstütze im Pre-Sales mit Demos – diese Kombination aus Bauen und Beraten ist genau das, was Sie ausgeschrieben haben. In der Entwicklung arbeite ich KI-gestützt, unter anderem mit Claude für Reviews und Doku. Deshalb bin ich heute hier: Die Rolle passt ziemlich genau auf mein Profil."',
           bad: '„Oh, wo fange ich da an … Also, ursprünglich komme ich ja aus dem Support, das war 2012, dann habe ich mich weitergebildet, war dann bei drei verschiedenen Systemhäusern, da habe ich alles Mögliche gemacht, Java, bisschen PHP, dann kam irgendwann Low-Code dazu … [nach sechs Minuten] … ach so, und Mendix mache ich natürlich auch, das hatte ich noch gar nicht erwähnt."',
+          note: 'Rolle, Beweis, Passung zur Ausschreibung und ein klarer Schluss, alles in der angekündigten Zeit. In der roten Antwort fällt das Wort Mendix erst nach sechs Minuten.',
         },
         {
           kind: 'example',
           title: 'Min. 09 · Frau Berg: „Warum haben Sie aktuell Kapazität frei?"',
           good: '„Mein letztes Projekt ist Ende des Monats planmäßig ausgelaufen – das Portal ist live und übergeben. Ich suche jetzt gezielt ein längerfristiges Engagement, in dem ich nicht nur entwickle, sondern eine Mendix-Landschaft mitgestalten kann. Genau deshalb hat mich Ihre Ausschreibung angesprochen."',
           bad: '„Ehrlich gesagt war das ein ziemliches Chaos beim letzten Kunden – die haben von heute auf morgen alle Externen rausgeworfen, Budgetpanik, Sie kennen das ja. Der Projektleiter dort war auch, na ja, sagen wir: schwierig. Da war ich am Ende froh, dass es vorbei war."',
+          note: 'Hinter der Frage steht: Gab es beim letzten Kunden Ärger? Die grüne Antwort nennt ein planmäßiges Ende und ein Ziel. Die rote lästert über den früheren Kunden und zeigt damit, wie du später über diesen sprechen würdest.',
         },
         {
           kind: 'text',
@@ -1201,24 +1775,28 @@ export const consultantQualification: Module = {
             'Min. 10 · Herr Costa: „Beschreiben Sie Ihr letztes Mendix-Projekt – was war Ihr Anteil?"',
           good: '„Das Lieferantenportal beim Maschinenbauer: Ausgangslage waren Bestellanfragen per E-Mail und Excel mit zwei Wochen Durchlaufzeit. Ich war Lead Developer in einem Dreier-Team: Ich habe das Domain Model entworfen, die Prozesslogik in Microflows gebaut und die SAP-Anbindung über REST umgesetzt. Das Rechtekonzept lief über Modulrollen und XPath-Constraints. Ergebnis: Durchlaufzeit unter zwei Tagen, 800 Nutzer. Der kniffligste Teil war die SAP-Schnittstelle – da gehe ich gern tiefer rein, wenn Sie mögen."',
           bad: '„Wir haben da ein Portal gebaut. War ein gutes Team, wir haben uns die Sachen aufgeteilt, jeder hat so seins gemacht. Technisch halt das Übliche: Microflows, Domain Model, REST und so weiter. Lief gut, würde ich sagen."',
+          note: 'STAR in unter einer Minute: Ausgangslage, Rolle, eigener Beitrag in der Ich-Form, Ergebnis mit Zahlen, dann das Angebot zur Vertiefung. Im roten Dauer-„wir" ist dein Anteil nicht zu erkennen.',
         },
         {
           kind: 'example',
           title: 'Min. 14 · Herr Costa: „Wann nehmen Sie einen Nanoflow statt eines Microflows?"',
           good: '„Nanoflows laufen clientseitig – ich nehme sie für schnelle UI-Logik ohne Server-Roundtrip und zwingend für Offline-Szenarien. Microflows laufen serverseitig in einer Transaktion, also alles mit Datenbankzugriffen über mehrere Objekte, Integrationen oder sicherheitsrelevanter Logik. Faustregel bei mir: Validierung nah am Nutzer in den Nanoflow, Geschäftslogik in den Microflow."',
           bad: '„Puh, das ist ja eher so eine Detailfrage … Also grundsätzlich nehme ich eigentlich meistens Microflows, damit bin ich am vertrautesten. Nanoflows habe ich, glaube ich, auch schon mal verwendet, das war aber eher Zufall, das hat das Template so vorgegeben."',
+          note: 'Eine fachliche Frage verlangt Präzision: Unterschied, Einsatzfall, eigene Faustregel. „Das hat das Template so vorgegeben" sagt dem Architekten, dass die Entscheidung nicht von dir kam.',
         },
         {
           kind: 'example',
           title: 'Min. 17 · Herr Costa: „Wie stellen Sie Qualität in Ihren Apps sicher?"',
           good: '„Auf mehreren Ebenen: Wir hatten Modellierungsrichtlinien und Peer-Reviews für jedes Feature – Reviews mache ich zusätzlich KI-gestützt mit Claude, gerade für Java-Actions. Pro Story gab es Testfälle, für kritische Microflows Unit-Tests, und vor jedem Release einen Blick in die Mendix-Qualitätsmetriken. Und ehrlicherweise die wichtigste Maßnahme: früh klickbare Prototypen zum Fachbereich, damit Fehler im Verständnis auffliegen, bevor sie Code werden."',
           bad: '„Also Mendix macht da ja schon sehr viel von selbst, das ist ja das Schöne an Low-Code – da kann man gar nicht so viel falsch machen. Bei uns gab es eigentlich nie größere Bugs, von daher hat sich die Frage so richtig nie gestellt."',
+          note: 'Mehrere Ebenen, jede mit einer konkreten Maßnahme, und am Ende ein eigener Standpunkt. „Mendix macht das von selbst" und „nie größere Bugs" klingen für einen Architekten nach wenig Erfahrung im Produktivbetrieb.',
         },
         {
           kind: 'example',
           title: 'Min. 19 · Herr Costa: „In Ihrem Profil steht OData – wie tief sind Sie da drin?"',
           good: '„Da ordne ich ehrlich ein: Mein Schwerpunkt sind REST-Integrationen, damit habe ich mehrere produktive Schnittstellen gebaut. OData habe ich bisher einmal konsumierend genutzt, published OData noch nicht. Die Konzepte sind verwandt – wenn OData bei Ihnen zentral ist, arbeite ich mich gezielt ein; das ging bei mir zuletzt mit der Workflow-Engine auch innerhalb von zwei Wochen."',
           bad: '„OData? Ja klar, mache ich ständig, kein Problem." – Costa: „Okay, wie setzen Sie denn serverseitiges Paging bei published OData um?" – „Äh … also das müsste ich jetzt nachschauen, das macht Mendix ja bestimmt automatisch irgendwie …"',
+          note: 'Ehrlich einordnen, verwandte Stärke nennen, Einarbeitung belegen. In der roten Antwort ist nicht die Lücke das Problem, sondern der Bluff, der bei der ersten Nachfrage auffliegt.',
         },
         {
           kind: 'text',
@@ -1230,12 +1808,14 @@ export const consultantQualification: Module = {
           title: 'Min. 20 · Frau Berg: „Wie gehen Sie vor, wenn Anforderungen unklar sind?"',
           good: '„Dann gehe ich nicht in die Entwicklung, sondern erst in einen kurzen Workshop: Key-User an einen Tisch, die drei wichtigsten Abläufe durchsprechen, daraus User Stories mit Akzeptanzkriterien. Und dann nutze ich die Stärke von Mendix: Nach ein, zwei Wochen steht ein klickbarer Prototyp, an dem der Fachbereich viel konkreter Feedback gibt als an jedem Konzeptpapier. Unklarheit löst man durch Anschauen, nicht durch längere Dokumente."',
           bad: '„Dann frage ich halt beim Product Owner nach. Und wenn der es auch nicht weiß, baue ich erstmal so, wie ich es für richtig halte – irgendwann beschwert sich schon jemand, dann weiß man ja, was gemeint war."',
+          note: 'Eine methodische Frage, also zählt das Vorgehen: Workshop, User Stories, Prototyp. Die rote Antwort baut auf Verdacht und überlässt es dem Kunden, den Fehler zu finden.',
         },
         {
           kind: 'example',
           title: 'Min. 23 · Frau Berg: „Sie erwähnten KI – heißt das, Claude schreibt Ihren Code?"',
           good: '„Nein – Claude beschleunigt mich, verantwortlich bleibe ich. Konkret nutze ich es für Entwürfe von Java-Actions, komplexe XPath-Ausdrücke, Testfälle und Dokumentation. Architektur, Domain Model und jede fachliche Entscheidung bleiben bei mir, und jedes generierte Artefakt prüfe ich, bevor es ins Modell geht. Effekt: etwa zwanzig Prozent mehr Tempo bei besserer Doku. Und wichtig: Kundendaten gebe ich nicht in KI-Tools – ich richte mich da vollständig nach Ihren Richtlinien."',
           bad: '„Ach, das meiste macht die KI heute tatsächlich von allein, da muss man kaum noch selbst ran – deswegen schaffe ich auch so viel. Datenschutz? Hm, darüber habe ich ehrlich gesagt noch nie nachgedacht, ich kopiere da einfach alles rein, was ich gerade brauche."',
+          note: 'Nutzen, Kontrolle und Datenschutz in einer Antwort, ohne Rechtfertigungston. Die rote Antwort bestätigt beide Sorgen des Kunden auf einmal: Kontrollverlust und Datenabfluss.',
         },
         {
           kind: 'text',
@@ -1248,6 +1828,7 @@ export const consultantQualification: Module = {
             'Min. 27 · Frau Berg: „Welche Erfahrung haben Sie mit Workshops und Pre-Sales-Terminen?"',
           good: '„Konkret: In den letzten zwei Jahren habe ich sechs Pre-Sales-Termine technisch begleitet – mein Part waren Demo und Architektur-Fragen, aus drei Terminen wurden Aufträge. Dazu moderiere ich Anforderungs-Workshops, zuletzt zweitägig mit acht Key-Usern; Ergebnis war ein priorisiertes Backlog, das wir direkt umgesetzt haben. Was ich dabei gelernt habe: Ein klickbarer Prototyp überzeugt Entscheider mehr als jede Folie."',
           bad: '„So richtig viel habe ich da noch nicht gemacht, aber das würde ich mir schon zutrauen, ich rede eigentlich ganz gern mit Leuten. Verkaufen ist ja am Ende auch nicht so schwer, wenn das Produkt gut ist."',
+          note: 'Zahlen statt Selbsteinschätzung: sechs Termine, drei Aufträge, acht Key-User, ein Backlog. „Würde ich mir zutrauen" ist kein Beleg, und „Verkaufen ist nicht so schwer" zeigt, dass die Pre-Sales-Denkweise fehlt.',
         },
         {
           kind: 'example',
@@ -1255,6 +1836,7 @@ export const consultantQualification: Module = {
             'Min. 31 · Frau Berg: „Angenommen, ein Interessent hält Low-Code für Spielzeug, das nicht skaliert. Ihr Auftritt?"',
           good: '„Zuerst würde ich verstehen, woher die Skepsis kommt und welches Problem er lösen will – daran richtet sich alles aus. Dann ehrlich einordnen: wo Low-Code stark ist, wo die Grenzen liegen und wie man Skalierung und Lock-in architektonisch absichert. Und statt zwanzig Folien lieber ein kleiner Prototyp zu seinem konkreten Fall – erleben überzeugt mehr als behaupten. Die Grenzen offen zu benennen nimmt der Skepsis übrigens am meisten Wind aus den Segeln."',
           bad: '„Da würde ich ihm erstmal die ganze Plattform zeigen – Studio Pro, Marketplace, Cloud, alle Features einmal durch. Und wenn er dann immer noch skeptisch ist, kann man eh nichts machen, manche Leute wollen es einfach nicht verstehen."',
+          note: 'Erst verstehen, dann ehrlich einordnen, dann zeigen. Die Antwort ist selbst die Arbeitsprobe für einen Pre-Sales-Termin. Die Feature-Tour der roten Antwort geht am Problem des Interessenten vorbei und gibt ihn am Ende auf.',
         },
         {
           kind: 'text',
@@ -1266,6 +1848,7 @@ export const consultantQualification: Module = {
           title: 'Min. 35 · Frau Berg: „Wo liegen Ihre Grenzen – was können Sie nicht?"',
           good: '„Zwei Dinge, die Sie wissen sollten: Natives Mobile habe ich erst in einem kleinen Projekt gemacht – da bin ich kein Experte, arbeite mich aber nachweislich schnell ein. Und ich bin Entwickler und Berater, kein Grafikdesigner: Für Pixel-perfektes UI-Design hole ich mir gern Unterstützung, solide Atlas-UI-Umsetzung ist aber kein Problem."',
           bad: '„Schwächen … hm, da fällt mir ehrlich gesagt nichts ein. Vielleicht, dass ich manchmal zu perfektionistisch bin? Das sagen zumindest alle immer." ',
+          note: 'Zwei echte Grenzen, keine trifft den Kern der Rolle, und zu jeder steht, wie du damit umgehst. Der „Perfektionist" der roten Antwort ist eine getarnte Stärke und wirkt wie Ausweichen.',
         },
         {
           kind: 'example',
@@ -1273,6 +1856,7 @@ export const consultantQualification: Module = {
             'Min. 37 · Herr Costa: „Sie waren bei unserem Wettbewerber – wie lösen die das Portalthema?"',
           good: '„Da bitte ich um Verständnis: Zu Interna früherer Kunden sage ich nichts – genauso vertraulich behandle ich später auch Ihre Informationen. Was ich gern teile: meine allgemeine Erfahrung, welche Portal-Architekturen sich in der Branche bewähren – das geht ohne Projektgeheimnisse."',
           bad: '„Na ja, unter uns: Die haben da ziemliche Probleme mit der Performance, das Projekt hängt seit Monaten. Ich kann Ihnen auch sagen, welche Module die einsetzen, das ist ganz interessant …"',
+          note: 'Das Nein ist freundlich und wird zum Versprechen an diesen Kunden. Das Angebot allgemeiner Branchenerfahrung hält das Gespräch offen. Wer hier plaudert, zeigt dem Kunden, wie es seinen eigenen Interna später ergeht.',
         },
         {
           kind: 'text',
@@ -1284,6 +1868,50 @@ export const consultantQualification: Module = {
           title: 'Min. 40 · Frau Berg: „Haben Sie noch Fragen an uns?"',
           good: '„Ja, drei: Woran machen Sie nach sechs Monaten fest, dass die Besetzung ein Erfolg war? Wie sieht Ihre Mendix-Landschaft heute aus – Apps, Version, Richtlinien, CI/CD? Und wie hoch ist der Pre-Sales-Anteil realistisch – gelegentliche Termine oder fester Teil der Woche? … Danke, das hilft mir sehr. Wie geht es denn nach heute weiter – bis wann wollen Sie entscheiden, und brauchen Sie noch etwas von mir?"',
           bad: '„Hm, eigentlich ist alles klar. Ach doch: Wie ist das mit Homeoffice, muss ich da oft vor Ort sein? Und werden Spesen und Anfahrt extra vergütet? Und nur fürs Gefühl: Wie schnell käme man aus dem Vertrag wieder raus, falls es nicht passt?"',
+          note: 'Drei Fragen mit Projektbrille und zum Schluss die Frage nach dem nächsten Schritt. Die roten Fragen drehen sich um Komfort, und die letzte nach dem Ausstieg aus dem Vertrag weckt genau den Zweifel, den du 40 Minuten lang ausgeräumt hast.',
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Telefoninterview, die ersten Sekunden',
+              phrase:
+                'Können Sie mich gut hören? Ich sitze in einem ruhigen Raum und habe mir die 45 Minuten freigehalten.',
+            },
+            {
+              situation: 'Frage, warum du gerade Kapazität frei hast',
+              phrase:
+                'Mein letztes Projekt ist planmäßig ausgelaufen, die Anwendung ist live und übergeben.',
+            },
+            {
+              situation: 'Du hast ein Projekt kurz erzählt',
+              phrase:
+                'Der kniffligste Teil war die Schnittstelle. Da gehe ich gern tiefer rein, wenn Sie mögen.',
+            },
+            {
+              situation: 'In deinem Profil steht ein Thema großzügiger, als es ist',
+              phrase:
+                'Da ordne ich ehrlich ein: Mein Schwerpunkt ist REST. OData habe ich bisher einmal genutzt.',
+            },
+            {
+              situation: 'Skeptische Frage, ob die KI deinen Code schreibt',
+              phrase: 'Nein. Claude beschleunigt mich, verantwortlich bleibe ich.',
+            },
+            {
+              situation: 'Frage nach deinen Grenzen',
+              phrase: 'Zwei Dinge, die Sie wissen sollten: …',
+            },
+            {
+              situation: 'Jemand fragt nach Interna eines früheren Kunden',
+              phrase:
+                'Dazu sage ich nichts. Genauso vertraulich behandle ich später auch Ihre Informationen.',
+            },
+            {
+              situation: 'Das Gespräch geht zu Ende',
+              phrase: 'Danke, das hilft mir. Brauchen Sie bis zur Entscheidung noch etwas von mir?',
+            },
+          ],
         },
         {
           kind: 'keypoints',
@@ -1416,6 +2044,32 @@ export const consultantQualification: Module = {
             'Meine Grenzen-Antwort enthält echte Lücken mit Umgangsstrategie – keine Pseudo-Schwäche.',
             'Alle drei Antworten enthalten mindestens einen echten Beleg (Projekt, Zahl, Ergebnis).',
             'Ich habe die Antworten laut gesprochen und die Zeit gestoppt.',
+          ],
+        },
+        {
+          kind: 'scenario',
+          id: 'quali-reference-call-s2',
+          situation:
+            'Minute 38 im Telefoninterview. Bisher lief alles gut, der Ton ist locker geworden. Die Projektleiterin lacht und sagt: „Jetzt mal unter uns: Ihr letztes Projekt hat ja länger gedauert als geplant. Woran lag es denn wirklich?" Tatsächlich hat der damalige Fachbereich drei Monate lang keine Entscheidung zum Berechtigungskonzept getroffen.',
+          choices: [
+            {
+              text: '„Das lag an mehreren Faktoren, wie das bei größeren Projekten eben so ist. Am Ende waren alle zufrieden, und die Anwendung läuft stabil. Ins Detail möchte ich da ungern gehen, das werden Sie sicher verstehen."',
+              quality: 'ok',
+              feedback:
+                'Du lästerst nicht, das ist richtig. Aber „mehrere Faktoren" ist ausweichend, und die Projektleiterin fragt sich, was du nicht sagen willst. Die Ursache lässt sich sachlich nennen, ohne vertrauliche Details und ohne Schuldige.',
+            },
+            {
+              text: '„Eine Entscheidung zum Berechtigungskonzept kam später als geplant, das hat drei Monate gekostet. Mein Anteil: Ich hätte früher eskalieren müssen. Heute lege ich solche Entscheidungen mit Termin in den Lenkungsausschuss."',
+              quality: 'best',
+              feedback:
+                'Du nennst die Ursache als Sachverhalt, ohne jemanden schlechtzumachen, übernimmst deinen Anteil und zeigst, was du seitdem anders machst. Der lockere Ton ändert nichts daran, dass auch diese Antwort bewertet wird. Kritische Fragen kommen oft gerade dann, wenn die Anspannung nachlässt.',
+            },
+            {
+              text: '„Unter uns: Der Fachbereich dort konnte sich drei Monate lang nicht entscheiden, und die Projektleitung hat nur zugeschaut. Wir Entwickler saßen herum und haben am Ende die ganze Verspätung ausbaden müssen, wie immer."',
+              quality: 'bad',
+              feedback:
+                'Das „unter uns" war eine Einladung, und du hast sie angenommen. Die Projektleiterin hört, wie du über einen Fachbereich und eine Projektleitung sprichst, also über Leute in ihrer eigenen Lage. Nach 38 guten Minuten ist das der Satz, der hängen bleibt.',
+            },
           ],
         },
       ],
