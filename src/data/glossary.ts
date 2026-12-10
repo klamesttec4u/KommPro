@@ -433,6 +433,36 @@ export const glossaryEntries: GlossaryEntry[] = [
       'Die seriöse Abschlussfrage am Gesprächsende: „Wie geht es weiter – was ist der nächste Schritt, bis wann entscheiden Sie?" Zeigt Verbindlichkeit und gibt Planbarkeit.',
     lessonId: 'sales-interview',
   },
+  {
+    term: 'Vier Marker einer Workshop-Aussage',
+    definition:
+      'Ziel, Entscheidung mit Begründung, Umgang mit Störung, Wirkung. Wer so über einen Workshop spricht, zeigt, was er verantwortet hat. Wer nur den Ablauf erzählt, zeigt, dass er dabei war.',
+    lessonId: 'workshop-senior-signals',
+  },
+  {
+    term: 'Auftragsklärung',
+    definition:
+      'Klärung mit dem Auftraggeber vor einem Workshop: Was soll danach vorliegen, wer entscheidet, was gehört nicht dazu? Im Gespräch der stärkste Beleg dafür, dass du einen Workshop geplant und nicht nur durchgeführt hast.',
+    lessonId: 'workshop-senior-signals',
+  },
+  {
+    term: 'User Story Mapping',
+    definition:
+      'Methode für Anforderungs-Workshops: Die Tätigkeiten der Anwender werden entlang ihres Ablaufs angeordnet, die User Storys darunter gelegt und in Releases geschnitten.',
+    lessonId: 'workshop-senior-signals',
+  },
+  {
+    term: 'MoSCoW-Priorisierung',
+    definition:
+      'Anforderungen werden in Must, Should, Could und Won’t (diesmal nicht) sortiert. Nenne die Methode im Gespräch nur, wenn du sagen kannst, wer über die Musts entschieden hat.',
+    lessonId: 'workshop-senior-signals',
+  },
+  {
+    term: 'Antwortmuster für Nachfragen',
+    definition:
+      'Vier Schritte für hypothetische Fragen im Gespräch: einordnen (das Prinzip in einem Satz), echtes Beispiel, Vorgehen in Schritten, Grenze (wovon es abhängt). Fehlt das passende Beispiel, nennst du das nächstliegende und sagst das dazu.',
+    lessonId: 'workshop-deep-dive',
+  },
 
   // --- Mindset ---
   {

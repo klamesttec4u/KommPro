@@ -18,6 +18,7 @@ import { speechDelivery } from './15-speech-delivery'
 import { salesPsychology } from './16-sales-psychology'
 import { interviewMindset } from './17-interview-mindset'
 import { salaryNegotiation } from './18-salary-negotiation'
+import { workshopExperience } from './19-workshop-experience'
 
 /** All learning modules in display order. */
 export const modules: Module[] = [
@@ -36,6 +37,7 @@ export const modules: Module[] = [
   bodyLanguage,
   slideDesign,
   consultantQualification,
+  workshopExperience,
   salesPsychology,
   communicationPitfalls,
   interviewMindset,

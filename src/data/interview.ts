@@ -715,6 +715,134 @@ export const technicalInterviewQuestions: InterviewQuestion[] = [
   },
 ]
 
+/**
+ * Questions about the candidate's own workshop experience (module 19).
+ * The model answers show decisions, reasons and results instead of a
+ * run-through of the agenda; the examples are placeholders for the learner's own.
+ */
+export const workshopInterviewQuestions: InterviewQuestion[] = [
+  {
+    id: 'wiq-own-workshop',
+    interviewer: 'Projektleitung',
+    question: 'Erzählen Sie von einem Workshop, den Sie selbst geleitet haben.',
+    followUp: 'Und was genau war dabei Ihr persönlicher Anteil?',
+    idealAnswer:
+      '„Mein Beispiel ist der Anforderungs-Workshop für das Lieferantenportal: zwei Tage, acht Key-User aus Einkauf und Buchhaltung, von mir vorbereitet und moderiert. Das Ziel hatte ich vorher mit dem Einkaufsleiter geklärt: ein priorisiertes Backlog für das erste Release, keine vollständige Wunschliste. Deshalb haben wir am ersten Tag den Bestellprozess als Story Map aufgenommen und am zweiten nach MoSCoW priorisiert. Schwierig wurde es, als die Buchhaltung die Freigabestufen grundsätzlich neu diskutieren wollte. Das habe ich in den Themenspeicher gelegt und noch im Workshop einen Termin mit dem Einkaufsleiter dafür vereinbart. Am Ende standen 23 User Storys, 14 davon für das erste Release, und wir sind in der Woche darauf in den ersten Sprint gestartet."',
+    checklist: [
+      'Ich habe gesagt, welches Ergebnis der Workshop liefern sollte.',
+      'Mindestens eine Entscheidung von mir war mit Begründung zu hören.',
+      'Ich habe einen schwierigen Moment und meine Reaktion darauf genannt.',
+      'Am Ende stand ein Ergebnis, das der Kunde danach nutzen konnte.',
+      'Meine Rolle war eindeutig: moderiert, co-moderiert oder vorbereitet.',
+    ],
+  },
+  {
+    id: 'wiq-preparation',
+    interviewer: 'Projektleitung',
+    question: 'Wie bereiten Sie einen Anforderungs-Workshop vor?',
+    followUp: 'Wie viel Zeit planen Sie für die Vorbereitung ein?',
+    idealAnswer:
+      '„Ich fange beim Ende an. In der Auftragsklärung frage ich den Auftraggeber, was nach dem Workshop vorliegen soll und welche Entscheidung damit möglich wird. Daraus ergibt sich der Teilnehmerkreis: wer den Prozess wirklich kennt und wer entscheiden darf. Fehlt der Entscheider, kläre ich vorher, wer sein Mandat hat. Dann baue ich die Agenda rückwärts vom Ergebnis, mit festen Zeitfenstern und einer Methode je Abschnitt. Vorab lasse ich mir den heutigen Ablauf zeigen, damit wir im Workshop nicht bei null beginnen. Und ich lege fest, wer protokolliert und wann die Teilnehmer das Ergebnis bekommen. Beim Lieferantenportal war das ein halber Tag Vorbereitung für zwei Tage Workshop."',
+    checklist: [
+      'Ich habe mit dem gewünschten Ergebnis begonnen, nicht mit der Agenda.',
+      'Ich habe begründet, wer im Raum sein muss.',
+      'Die Frage nach dem Entscheider kam vor.',
+      'Die Nachbereitung war Teil meiner Vorbereitung.',
+      'Ich habe ein eigenes Beispiel genannt.',
+    ],
+  },
+  {
+    id: 'wiq-dominant-participant',
+    interviewer: 'Projektleitung',
+    question: 'Was tun Sie, wenn ein Teilnehmer den Workshop dominiert?',
+    followUp: 'Und wenn es der Abteilungsleiter selbst ist?',
+    idealAnswer:
+      '„Ich steuere zuerst den Ablauf, nicht die Person. Wenn einer viel redet, wechsle ich die Methode: Alle schreiben ihre Punkte erst still auf Karten, dann stellt jeder reihum eine vor. So kommen die Leisen zu Wort, ohne dass ich jemanden bremsen muss. Reicht das nicht, spreche ich ihn direkt an und nehme seinen Beitrag ernst: Sein Punkt steht an der Wand, und jetzt möchte ich dazu die Sicht der Buchhaltung hören. Hilft auch das nicht, rede ich in der Pause unter vier Augen mit ihm und bitte ihn um Unterstützung. Im Portal-Workshop hat die Kartenabfrage genügt: Der Teamleiter Einkauf hat danach selbst gesagt, dass er zwei der Punkte aus der Buchhaltung noch nie gehört hatte."',
+    checklist: [
+      'Ich habe eine Reihenfolge genannt: erst Methode, dann Ansprache, dann Pausengespräch.',
+      'Ich habe den dominanten Teilnehmer nicht abgewertet.',
+      'Ich konnte sagen, wie ich ihn direkt anspreche.',
+      'Ich habe ein eigenes Beispiel mit Wirkung genannt.',
+    ],
+  },
+  {
+    id: 'wiq-conflicting-departments',
+    interviewer: 'Architekt',
+    question:
+      'Zwei Fachbereiche wollen im Workshop das Gegenteil voneinander. Wie gehen Sie damit um?',
+    followUp: 'Wer entscheidet am Ende – Sie?',
+    idealAnswer:
+      '„Ich entscheide das nicht, ich mache es entscheidbar. Zuerst schreibe ich beide Anforderungen nebeneinander und frage jede Seite, wofür sie das braucht. Oft liegt der Widerspruch in der Lösung und nicht im Bedarf. Beim Lieferantenportal wollte der Einkauf weniger Freigabestufen, die Buchhaltung das Vier-Augen-Prinzip für jede Bestellung. Dahinter standen Durchlaufzeit und Revisionssicherheit, und beides ging mit einer Wertgrenze zusammen. Wenn sich die Interessen nicht verbinden lassen, formuliere ich die Optionen mit ihren Folgen für Aufwand und Prozess und gebe sie an den Entscheider, den wir in der Auftragsklärung benannt haben. Die Entscheidung steht danach im Protokoll, mit Namen und Datum."',
+    checklist: [
+      'Ich habe klargestellt, dass nicht ich die fachliche Entscheidung treffe.',
+      'Ich habe nach dem Bedarf hinter den Forderungen gefragt.',
+      'Ich habe gesagt, wer entscheidet und woher ich das weiß.',
+      'Die Entscheidung wurde in meiner Antwort festgehalten.',
+      'Ich habe ein eigenes Beispiel genannt.',
+    ],
+  },
+  {
+    id: 'wiq-failed-workshop',
+    interviewer: 'Projektleitung',
+    question: 'Erzählen Sie von einem Workshop, der nicht funktioniert hat.',
+    followUp: 'Was machen Sie seitdem konkret anders?',
+    idealAnswer:
+      '„Ein Workshop zur Lagerverwaltung, ein Tag, sechs Teilnehmer. Nach einer Stunde drehte sich die Diskussion im Kreis, weil niemand im Raum über die Reihenfolge der Standorte entscheiden durfte. Der Logistikleiter hatte kurzfristig abgesagt, und ich hatte trotzdem angefangen. Das war mein Fehler. Ich habe dann abgebrochen, was nicht entscheidbar war, und die restliche Zeit für das genutzt, was ging: den Ablauf im Wareneingang aufnehmen. Die offene Frage habe ich als Entscheidungsvorlage mit zwei Optionen aufgeschrieben und dem Logistikleiter am nächsten Tag vorgelegt. Seitdem kläre ich vor jedem Workshop, wer entscheidet, und wenn diese Person fehlt, wer ihr Mandat hat. Ohne das verschiebe ich den Teil oder den Termin."',
+    checklist: [
+      'Ich habe einen echten Fehlschlag erzählt, keine verkleidete Stärke.',
+      'Ich habe meinen eigenen Anteil benannt, ohne andere zu beschuldigen.',
+      'Ich habe gesagt, was ich im Moment getan habe, um den Tag zu retten.',
+      'Mein Learning ist eine konkrete Regel, die ich heute anwende.',
+    ],
+  },
+  {
+    id: 'wiq-workshop-to-backlog',
+    interviewer: 'Architekt',
+    question: 'Wie wird aus einem Workshop-Ergebnis etwas, das Ihr Team umsetzen kann?',
+    followUp: 'Woran merken Sie, dass eine Anforderung noch nicht reif für die Umsetzung ist?',
+    idealAnswer:
+      '„In drei Schritten. Am selben Tag bekommen alle das Ergebnisprotokoll: die Fotos der Wände, die Entscheidungen und die offenen Punkte mit Namen und Datum. In den Tagen danach schreibe ich aus der Story Map User Storys mit Akzeptanzkriterien, also mit dem, woran der Fachbereich später prüft, ob es stimmt. Die lese ich den Key-Usern in einem kurzen Termin vor, bevor entwickelt wird. Wo sie zögern, baue ich in Mendix einen einfachen Prototyp, weil sich an einem Bildschirm leichter widersprechen lässt als an einem Text. Die Reihenfolge bestätigt am Ende der Product Owner. Beim Portal lagen zwischen Workshop und erstem Sprint fünf Arbeitstage."',
+    checklist: [
+      'Ich habe den Weg vom Protokoll zur User Story beschrieben.',
+      'Akzeptanzkriterien kamen vor, und ich konnte sagen, wozu sie dienen.',
+      'Der Fachbereich hat in meiner Antwort gegengelesen, bevor entwickelt wird.',
+      'Ich habe gesagt, wer die Priorität bestätigt.',
+      'Ich habe eine Dauer oder ein Beispiel genannt.',
+    ],
+  },
+  {
+    id: 'wiq-good-facilitator',
+    interviewer: 'Projektleitung',
+    question:
+      'Was unterscheidet aus Ihrer Sicht einen guten Workshop-Moderator von einem durchschnittlichen?',
+    followUp: 'Und woran würde ich das bei Ihnen merken?',
+    idealAnswer:
+      '„Der durchschnittliche arbeitet die Agenda ab. Der gute weiß, welche Entscheidung am Ende stehen muss, und misst jede Diskussion daran. Das zeigt sich an drei Stellen. Vorher: Er sagt auch Nein zu einem Workshop, wenn Ziel oder Entscheider fehlen. Im Raum: Er beendet eine interessante Diskussion, die nicht zum Ziel führt, und hält sie im Themenspeicher fest. Danach: Er sorgt dafür, dass aus dem Ergebnis etwas wird, also dass Protokoll, Storys und nächster Termin stehen. Bei mir würden Sie es daran merken, dass ich Sie vor dem ersten Workshop frage, was danach anders sein soll, und dass Sie das Protokoll am selben Tag haben."',
+    checklist: [
+      'Ich habe den Unterschied an Verhalten festgemacht, nicht an Eigenschaften.',
+      'Die Antwort hatte eine erkennbare Gliederung.',
+      'Ich habe gezeigt, dass ein guter Moderator auch Nein sagt oder abbricht.',
+      'Ich habe die Brücke zu meiner eigenen Arbeitsweise geschlagen.',
+    ],
+  },
+  {
+    id: 'wiq-management-workshop',
+    interviewer: 'Projektleitung',
+    question:
+      'Für die Rolle brauchen wir jemanden, der auch Workshops mit dem Management leitet. Haben Sie das schon gemacht?',
+    followUp: 'Trauen Sie sich das bei uns zu?',
+    idealAnswer:
+      '„Mit Management-Runden habe ich weniger Erfahrung als mit Fachbereichen, das sage ich offen. Selbst moderiert habe ich Workshops mit Key-Usern und Abteilungsleitern, zuletzt die zwei Tage zum Lieferantenportal. Auf Ebene der Geschäftsführung habe ich zweimal Ergebnisse vorgestellt und einen Entscheidungstermin co-moderiert. Was sich überträgt, ist das Handwerk: das Ziel vorher klären, eine Entscheidungsvorlage statt einer offenen Diskussion mitbringen und die Zeit streng halten. Was anders ist: weniger Zeit, weniger Detail, mehr Vorabstimmung. Deshalb würde ich bei Ihnen vor dem ersten Termin mit dem Auftraggeber klären, welche Entscheidung am Ende stehen soll, und die Vorlage vorher mit ihm durchgehen."',
+    checklist: [
+      'Ich habe die Lücke von mir aus benannt, ohne mich kleinzumachen.',
+      'Ich habe genau gesagt, was ich moderiert und was ich nur begleitet habe.',
+      'Ich habe erklärt, was sich überträgt und was anders ist.',
+      'Ich habe gesagt, wie ich in der neuen Rolle vorgehen würde.',
+      'Nichts in der Antwort war aufgeblasen oder erfunden.',
+    ],
+  },
+]
+
 /** Every realistic interview opens with the self-introduction … */
 export const OPENING_QUESTION_ID = 'iq-self-introduction'
 /** … and closes with the candidate's own questions. */
@@ -739,6 +867,12 @@ export const interviewQuestionSets: InterviewQuestionSet[] = [
     title: 'Mendix-Technik (Architekt)',
     description: `${technicalInterviewQuestions.length} Fachfragen von Domain Model und Security bis Deployment. Die Musterantworten zeigen Struktur und Tiefe – die Beispiele ersetzt du durch deine eigenen.`,
     questions: technicalInterviewQuestions,
+  },
+  {
+    id: 'workshop-questions',
+    title: 'Workshop-Erfahrung',
+    description: `${workshopInterviewQuestions.length} Fragen zu deinen Workshops, vom eigenen Beispiel bis zur Nachfrage bei dünner Erfahrung. Du trainierst Entscheidungen, Begründungen und Ergebnisse statt Abläufe – die Beispiele ersetzt du durch deine eigenen.`,
+    questions: workshopInterviewQuestions,
   },
   {
     id: 'pressure-questions',
