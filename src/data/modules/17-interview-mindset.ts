@@ -13,6 +13,12 @@ export const interviewMindset: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Jonas hofft, dass es reicht',
+          body: 'Donnerstag, 10 Uhr, Video-Call. Jonas, Mendix-Entwickler mit sechs Jahren Erfahrung, stellt sich für eine Rolle im Portalprojekt eines Versicherers vor. Die Projektleiterin Frau Weber fragt: „Haben Sie schon einmal eine SAP-Anbindung gebaut?" Jonas hat genau das zweimal gemacht und antwortet: „Ich habe da, ähm, ein bisschen was gemacht – ich hoffe, das reicht." Als Frau Weber später sagt, der Tagessatz liege etwas über dem Budget, nickt er sofort: „Das ist kein Problem, da finden wir sicher etwas."\n\nNach dem Gespräch schreibt Frau Weber dem Vermittler: fachlich passend, aber wenig Profil, sie schaue sich noch zwei weitere Kandidaten an. Inhaltlich hat Jonas nichts Falsches gesagt. Was ihn kleiner gemacht hat als sein Profil, war nicht sein Wissen, sondern seine Haltung: Er ist als Bittsteller ins Gespräch gegangen, und das hat man in jedem Satz gehört. Diese Lektion zeigt, woran du diese Haltung erkennst und wie du sie durch eine ersetzt, die zu deinem Können passt.',
+        },
+        {
+          kind: 'text',
+          heading: 'Die Haltung sickert durch',
           body: 'Zwei Consultants mit identischem Profil gehen in dasselbe Gespräch. Der eine denkt: „Hoffentlich nehmen die mich." Der andere denkt: „Mal sehen, ob wir zusammenpassen." Auf dem Papier geben beide dieselben Antworten – und trotzdem wirkt der zweite deutlich kompetenter.\n\nDer Grund: Deine innere Haltung bleibt nicht innen. Sie sickert in alles, was dein Gegenüber wahrnimmt – in die Stimme (leise und steigend oder ruhig und fest), in die Wortwahl (Weichmacher und Konjunktive oder klare Aussagen), in die Körpersprache und sogar in die Verhandlung über den Tagessatz. Du kannst jede Technik aus den vorigen Modulen beherrschen: Wenn die Haltung dahinter „Ich bin hier der Bittsteller" lautet, hört man es trotzdem. Mindset ist deshalb kein Wohlfühl-Thema, sondern das Fundament, auf dem SEAT, STAR und alle Formulierungen erst wirken.',
         },
         {
@@ -92,6 +98,48 @@ export const interviewMindset: Module = {
           body: 'Augenhöhe heißt Respekt in beide Richtungen: Du nimmst dein Gegenüber ernst – und dich selbst auch. Arroganz kippt diese Waage: andere belehren, Fragen als „trivial" abtun, ins Wort fallen, den Kunden spüren lassen, dass er froh sein kann, dich zu bekommen. Das ist keine Stärke, sondern meist dieselbe Unsicherheit in anderer Verkleidung.\n\nEin einfacher Test für jede Formulierung: Würdest du so mit einer geschätzten Kollegin sprechen? Wenn ja, bist du auf Augenhöhe. Wenn du dich kleiner machen würdest, ist es Bittsteller-Ton. Wenn du sie belehren würdest, ist es Arroganz.',
         },
         {
+          kind: 'flow',
+          title: 'In den Bittsteller-Ton gerutscht: vier Schritte zurück',
+          steps: [
+            {
+              label: 'Bemerken',
+              text: 'Du hörst dich „ich hoffe", „vielleicht" oder ein schnelles Ja sagen.',
+            },
+            { label: 'Anhalten', text: 'Satz beenden, ausatmen, eine Sekunde Pause.' },
+            {
+              label: 'Kollegen-Test',
+              text: 'Wie würdest du es einer geschätzten Kollegin sagen?',
+            },
+            {
+              label: 'Neu ansetzen',
+              text: 'Eine klare Aussage mit Beleg, dann eine Rückfrage zum Projekt.',
+            },
+          ],
+          caption:
+            'Du musst die Haltung nicht das ganze Gespräch über halten. Es reicht, wenn du merkst, dass du sie verlierst, und zurückfindest.',
+        },
+        {
+          kind: 'example',
+          title: 'Die Projektleitung fragt: „Trauen Sie sich die Rolle wirklich zu?"',
+          good: '„Ja. Entwicklung plus Workshop-Moderation mache ich seit drei Jahren in genau dieser Kombination, zuletzt im Portalprojekt. Neu wäre für mich Ihre Branche – da würde ich in den ersten zwei Wochen gezielt viele Fragen stellen. Was ist aus Ihrer Sicht der schwierigste Teil der Rolle?"',
+          bad: '„Also ich hoffe schon … ich würde mir auf jeden Fall ganz viel Mühe geben, und wenn Sie mir die Chance geben, werde ich Sie bestimmt nicht enttäuschen."',
+          note: 'Die schwache Antwort bittet um eine Chance und belegt nichts: „hoffen", „Mühe geben" und „nicht enttäuschen" sind Bittsteller-Wörter. Die bessere beginnt mit einem klaren Ja, liefert einen Beleg und benennt die eigene Lücke von sich aus. Mit der Rückfrage am Ende prüfst du mit, statt nur geprüft zu werden.',
+        },
+        {
+          kind: 'example',
+          title: 'Der Projektleiter sagt: „Unser Budget liegt unter Ihrem Tagessatz."',
+          good: '„Mein Tagessatz richtet sich nach Umfang und Verantwortung der Rolle. Wie groß ist der Anteil an Workshops und Architekturentscheidungen, und wie viel ist reine Entwicklung? Dann sehen wir, ob wir über den Zuschnitt der Rolle zusammenkommen."',
+          bad: '„Oh, das ist kein Problem, da bin ich flexibel. Hauptsache, ich kann bei Ihnen arbeiten."',
+          note: 'Die schwache Antwort zeigt Bedürftigkeit und gibt nach, bevor irgendjemand etwas begründet hat. Die bessere nimmt das Budget ernst, setzt den Preis in Beziehung zur Rolle und fragt nach dem Zuschnitt, statt einfach den Satz zu senken. So bleibt es ein Abgleich auf Augenhöhe.',
+        },
+        {
+          kind: 'example',
+          title: 'Zum Schluss: „Haben Sie noch Fragen an uns?"',
+          good: '„Ja, zwei. Wer nimmt bei Ihnen die Ergebnisse eines Sprints ab, und wie schnell fällt diese Entscheidung? Und woran würden Sie nach drei Monaten merken, dass die Besetzung ein Erfolg war?"',
+          bad: '„Nein, ich glaube, es ist alles gesagt. Vielen Dank, dass ich heute dabei sein durfte."',
+          note: '„Dabei sein durfte" ist Bittsteller-Sprache: Das Gespräch wird zum Geschenk, das man dir gemacht hat. Mit eigenen Fragen prüfst du das Projekt, und der Kunde sieht, dass du dir die Zusammenarbeit konkret vorstellst.',
+        },
+        {
           kind: 'phrases',
           title: 'Sätze zum Mitnehmen',
           items: [
@@ -137,13 +185,6 @@ export const interviewMindset: Module = {
             'Wachstumsdenken: Lücken sind ein Stand von heute. „Noch nicht – und so arbeite ich mich ein."',
             'Augenhöhe heißt Respekt in beide Richtungen: weder kleinmachen noch belehren.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Die Projektleitung fragt: „Trauen Sie sich die Rolle wirklich zu?"',
-          good: '„Ja. Entwicklung plus Workshop-Moderation mache ich seit drei Jahren in genau dieser Kombination, zuletzt im Portalprojekt. Neu wäre für mich Ihre Branche – da würde ich in den ersten zwei Wochen gezielt viele Fragen stellen. Was ist aus Ihrer Sicht der schwierigste Teil der Rolle?"',
-          bad: '„Also ich hoffe schon … ich würde mir auf jeden Fall ganz viel Mühe geben, und wenn Sie mir die Chance geben, werde ich Sie bestimmt nicht enttäuschen."',
-          note: 'Die schwache Antwort bittet um eine Chance und belegt nichts: „hoffen", „Mühe geben" und „nicht enttäuschen" sind Bittsteller-Wörter. Die bessere beginnt mit einem klaren Ja, liefert einen Beleg und benennt die eigene Lücke von sich aus. Mit der Rückfrage am Ende prüfst du mit, statt nur geprüft zu werden.',
         },
       ],
       exercises: [
@@ -342,6 +383,12 @@ export const interviewMindset: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Mara hetzt durch ihre Antwort',
+          body: 'Dienstag, 14 Uhr, Video-Call mit dem Kunden eines Versicherers. Mara, Mendix-Entwicklerin, bereitet sich seit einer Woche auf das Qualifizierungsgespräch vor und kennt ihre Projekt-Story fast auswendig. Der Architekt, Herr Lindner, beginnt aber mit einer Frage, die auf keinem ihrer Zettel steht: „Wie haben Sie die Rollenverwaltung im Portal eigentlich aufgebaut?" Ihr Puls springt hoch. Sie fängt an zu erzählen, wird mit jedem Satz schneller und springt von der Rollenverwaltung zur SAP-Anbindung und von dort zum Testkonzept.\n\nHerr Lindner schaut auf seinen Block. Mara deutet das als Langeweile und redet noch schneller, um die Lücke zu füllen. Dabei hat er vermutlich nur etwas notiert. Nach dem Gespräch steht in seinen Notizen: „Fachlich da, aber schwer zu folgen." Maras Nervosität war nicht das Problem, die hat er kaum gesehen. Das Problem war, was sie damit gemacht hat: Ihre Aufmerksamkeit lag bei ihrer eigenen Wirkung statt bei seiner Frage. Diese Lektion zeigt, wie du die Aufregung deutest, dosierst und den Fokus nach außen lenkst.',
+        },
+        {
+          kind: 'text',
+          heading: 'Das Gespräch lässt sich nicht proben',
           body: 'Die Grundlagen kennst du aus der Lektion „Lampenfieber souverän nutzen": Nervosität ist Startenergie, und die 4-6-Atmung regelt sie herunter. Im Interview kommt eine Besonderheit dazu. Eine Präsentation kannst du Satz für Satz proben – ein Gespräch nicht. Du weißt nicht, welche Frage als nächste kommt, und genau diese Ungewissheit füttert die Anspannung.\n\nSicherheit entsteht im Gespräch deshalb nicht aus einem auswendig gelernten Text, sondern aus drei Dingen: einer klaren Deutung der eigenen Aufregung, dem Wissen, wie wenig man sie dir ansieht – und einem Fokus, der beim Gegenüber liegt statt bei dir selbst.',
         },
         {
@@ -420,6 +467,28 @@ export const interviewMindset: Module = {
             'Die ersten drei Handgriffe gehören in die Minuten davor, der vierte ins Gespräch selbst.',
         },
         {
+          kind: 'example',
+          title: 'Die ersten Sekunden: Du merkst, dass deine Stimme leicht zittert',
+          good: '(Ein Atemzug, ein Schluck Wasser.) „Schön, dass es heute klappt – auf das Gespräch habe ich mich gefreut. Ich starte gern mit einem kurzen Überblick über mich, in etwa zwei Minuten."',
+          bad: '„Entschuldigung, ich bin gerade total nervös, das ist bei mir in solchen Situationen leider immer so, ich hoffe, das ist nicht schlimm … also, ähm, wo fange ich jetzt am besten an …"',
+          note: 'Die Entschuldigung macht ein Zittern, das vermutlich niemand bemerkt hat, zum Thema der ersten Minute. Die bessere Version regelt den Körper still über Atemzug und Wasser, benennt die Energie als Freude und gibt dem Gespräch sofort eine Richtung. Der angekündigte Zwei-Minuten-Überblick ist außerdem ein Start, den du geübt hast.',
+        },
+        {
+          kind: 'example',
+          title:
+            'Eine Frage, die auf keinem Zettel steht: „Wie sind Sie eigentlich zu Low-Code gekommen?"',
+          good: '(Ein Atemzug.) „Über ein Projekt, in dem der Fachbereich nicht ein Jahr auf eine Lösung warten konnte. Wir hatten in sechs Wochen einen Prototyp, und das hat mich überzeugt. Seitdem arbeite ich mit Mendix. Soll ich dazu ein Beispiel erzählen?"',
+          bad: '„Ähm, also, das ist eine längere Geschichte, ich habe damals erst … nein, erst kam das Studium, und dann … wo war ich … ja, genau, und dann kam zufällig Mendix, und dann …"',
+          note: 'Bei der schwachen Antwort steuert die Anspannung die Sätze: Sie füllt jede Lücke, und niemand weiß am Ende, was die Antwort war. Die bessere beginnt mit einem Atemzug, hat einen Anfang, eine Aussage und einen hörbaren Punkt. Das Angebot am Ende gibt den Ball an den Fragenden zurück.',
+        },
+        {
+          kind: 'example',
+          title: 'Mitten im Gespräch: Der Architekt sagt „Hm" und schreibt etwas auf',
+          good: '„Ich fasse den Kern zusammen: Wir haben die Schnittstelle früh getestet, deshalb gab es vor dem Go-live keinen Rückbau. Ist das der Punkt, der Sie interessiert, oder soll ich bei der Datenmigration tiefer gehen?"',
+          bad: '„War das jetzt zu ausführlich? Ich merke, ich rede zu viel, entschuldigen Sie, ich fasse mich kürzer …"',
+          note: 'Die schwache Antwort kommentiert die eigene Wirkung und lenkt damit die Aufmerksamkeit auf etwas, das der Architekt womöglich gar nicht bemerkt hatte. Die bessere schwenkt nach außen: Sie liefert den Kern und lässt ihn wählen, was er braucht. So erfährst du, was hinter dem „Hm" steckt, statt es zu deuten.',
+        },
+        {
           kind: 'phrases',
           title: 'Sätze zum Mitnehmen',
           items: [
@@ -464,13 +533,6 @@ export const interviewMindset: Module = {
             'Katastrophengedanken zu Ende denken: Der schlimmste Fall ist eine Absage, und die überlebst du.',
             'Aufmerksamkeit nach außen lenken: Wer wirklich zuhört, hat keine Kapazität für den inneren Kommentator.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Die ersten Sekunden: Du merkst, dass deine Stimme leicht zittert',
-          good: '(Ein Atemzug, ein Schluck Wasser.) „Schön, dass es heute klappt – auf das Gespräch habe ich mich gefreut. Ich starte gern mit einem kurzen Überblick über mich, in etwa zwei Minuten."',
-          bad: '„Entschuldigung, ich bin gerade total nervös, das ist bei mir in solchen Situationen leider immer so, ich hoffe, das ist nicht schlimm … also, ähm, wo fange ich jetzt am besten an …"',
-          note: 'Die Entschuldigung macht ein Zittern, das vermutlich niemand bemerkt hat, zum Thema der ersten Minute. Die bessere Version regelt den Körper still über Atemzug und Wasser, benennt die Energie als Freude und gibt dem Gespräch sofort eine Richtung. Der angekündigte Zwei-Minuten-Überblick ist außerdem ein Start, den du geübt hast.',
         },
       ],
       exercises: [
@@ -669,6 +731,12 @@ export const interviewMindset: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Minute 14: Daniel verliert den Faden',
+          body: 'Qualifizierungsgespräch für ein Mendix-Projekt bei einem Energieversorger. In Minute 14 fragt die Architektin, Frau Reuter: „Wie würden Sie die Datenmigration aus dem Altsystem absichern?" Daniel hat so etwas noch nie verantwortet. Er schweigt eine Sekunde, fängt dann an zu reden – „Also, man könnte … vielleicht … ich würde da natürlich …" – und redet zwei Minuten, ohne etwas zu sagen. Frau Reuter hakt nach: „Und konkret?" Daniel verliert den Faden und entschuldigt sich dreimal.\n\nDen Rest des Gesprächs antwortet er knapp und vorsichtig, auch bei den Workshop-Fragen von Projektleiter Herr Vogt, seiner eigentlichen Stärke. Der Vermittler gibt später weiter: Die Migrationsfrage hätte man verschmerzen können, aber danach sei Daniel „nicht mehr ganz da" gewesen. Nicht die Wissenslücke hat das Gespräch gekostet, sondern der Umgang damit. Diese Lektion zeigt, wie du dir im Dialog Zeit kaufst, nach einem Ausrutscher weitermachst und Stressfragen auf den Kern beantwortest.',
+        },
+        {
+          kind: 'text',
+          heading: 'Bewertet wird, was du nach dem Fehler tust',
           body: 'Kein Gespräch läuft perfekt. In 45 Minuten kommt mindestens eine Frage, auf die du keine gute Antwort hast, eine Antwort, die dir missglückt, oder eine Bemerkung, die dich aus dem Tritt bringen soll. Deine Gesprächspartner wissen das – und bewerten deshalb weniger, ob etwas schiefgeht, als das, was du danach tust.\n\nFür eine Beraterrolle ist das die eigentliche Arbeitsprobe. Im Projekt wirst du vor kritischen Stakeholdern stehen, Fragen ohne fertige Antwort bekommen und erleben, dass eine Demo hängt. Wer im Interview unter Druck ruhig und handlungsfähig bleibt, hat genau das gezeigt, was der Kunde einkaufen will.',
         },
         {
@@ -747,6 +815,29 @@ export const interviewMindset: Module = {
           body: 'Du hast geantwortet, und dein Gegenüber sagt – nichts. Schaut auf den Block, schreibt, schaut dich an. Der Reflex: nachschieben. „Also, das war natürlich nur ein Beispiel … es kommt auch immer auf den Kontext an …" Mit jedem nachgeschobenen Satz wird eine gute Antwort schwächer.\n\nSchweigen bedeutet fast immer etwas Harmloses: Jemand macht sich Notizen oder denkt über die Anschlussfrage nach. Manchmal ist es auch ein bewusster Test, ob du Stille aushältst. In beiden Fällen ist die richtige Reaktion dieselbe: Antwort mit hörbarem Punkt beenden, ruhig atmen, Blickkontakt halten, warten. Dauert es wirklich lange, bietest du Vertiefung an – mehr nicht.',
         },
         {
+          kind: 'example',
+          title:
+            'Der Architekt sagt: „Ehrlich gesagt wirkt Ihre Erfahrung für diese Rolle etwas dünn."',
+          good: '„Ich verstehe, dass Sie da genau hinschauen – die Rolle ist kritisch für Sie. Drei Jahre Mendix sind weniger, als mancher andere Kandidat mitbringt, das stimmt. Was Sie dafür bekommen: Ich habe in dieser Zeit ein Portal als Lead Developer live gebracht, inklusive SAP-Anbindung. An welcher Stelle haben Sie die größten Bedenken? Dann gehe ich dort konkret rein."',
+          bad: '„Dünn? Das sehe ich völlig anders. Ich habe schließlich drei Jahre Erfahrung, und meine bisherigen Kunden waren immer sehr zufrieden mit mir – das können Sie gern nachprüfen!"',
+          note: 'Die schwache Antwort wehrt sich gegen das Wort „dünn" und beteuert, statt zu belegen. Die bessere folgt den drei Schritten: Sie erkennt die Sorge an, gibt den wahren Kern zu und liefert einen konkreten Beleg. Die Rückfrage holt das Gespräch auf die Sachebene – und der Architekt sieht nebenbei, wie du mit einem kritischen Stakeholder umgehst.',
+        },
+        {
+          kind: 'example',
+          title: 'Blackout: Mitten in der Antwort ist der Gedanke weg',
+          good: '(Zwei Sekunden Pause, ein Atemzug.) „Lassen Sie mich den Punkt noch einmal sauber fassen: Entscheidend war für uns, die Schnittstelle früh zu testen. Deshalb haben wir …"',
+          bad: '„Äh … also … jetzt habe ich den Faden verloren, das ist mir wirklich peinlich, sonst passiert mir das nie, Entschuldigung, ich bin heute irgendwie nicht ganz bei mir …"',
+          note: 'Der Faden ist in beiden Versionen gleich lang weg. Die Entschuldigungskette macht den Aussetzer zum Thema, die Pause mit dem Ordnungssatz lässt ihn wie Nachdenken aussehen. „Lassen Sie mich den Punkt noch einmal sauber fassen" kauft dir Zeit und führt dich zur Kernaussage zurück.',
+        },
+        {
+          kind: 'example',
+          title:
+            'Die Architektin fragt: „Haben Sie Performance-Tuning bei großen Datenmengen gemacht?"',
+          good: '„Bei Datenmengen dieser Größe habe ich das noch nicht produktiv gemacht. Verwandt ist: Im Portalprojekt habe ich langsame Abfragen über Indizes und Paginierung beschleunigt. Bei großen Mengen würde ich zuerst messen, wo es hängt, und mir bei Bedarf Unterstützung holen. Wie groß sind die Datenmengen bei Ihnen?"',
+          bad: '„Ja, klar, das habe ich schon öfter gemacht. Da gibt es ja die üblichen Standardmethoden, das kriegt man immer irgendwie hin."',
+          note: 'Die schwache Antwort blufft und bleibt vage, und genau dort fragt eine Architektin sofort nach. Ein aufgeflogener Bluff entwertet rückwirkend auch deine ehrlichen Antworten. Die bessere ordnet die Lücke offen ein, nennt die verwandte Stärke samt Vorgehen und holt mit der Rückfrage das Gespräch auf die Sachebene.',
+        },
+        {
           kind: 'phrases',
           title: 'Sätze zum Mitnehmen',
           items: [
@@ -796,21 +887,6 @@ export const interviewMindset: Module = {
             'Stressfragen: Sorge hinter der Schärfe heraushören, anerkennen, mit Beleg antworten – und dabei langsamer werden.',
             'Schweigen nach deiner Antwort aushalten statt nachschieben.',
           ],
-        },
-        {
-          kind: 'example',
-          title:
-            'Der Architekt sagt: „Ehrlich gesagt wirkt Ihre Erfahrung für diese Rolle etwas dünn."',
-          good: '„Ich verstehe, dass Sie da genau hinschauen – die Rolle ist kritisch für Sie. Drei Jahre Mendix sind weniger, als mancher andere Kandidat mitbringt, das stimmt. Was Sie dafür bekommen: Ich habe in dieser Zeit ein Portal als Lead Developer live gebracht, inklusive SAP-Anbindung. An welcher Stelle haben Sie die größten Bedenken? Dann gehe ich dort konkret rein."',
-          bad: '„Dünn? Das sehe ich völlig anders. Ich habe schließlich drei Jahre Erfahrung, und meine bisherigen Kunden waren immer sehr zufrieden mit mir – das können Sie gern nachprüfen!"',
-          note: 'Die schwache Antwort wehrt sich gegen das Wort „dünn" und beteuert, statt zu belegen. Die bessere folgt den drei Schritten: Sie erkennt die Sorge an, gibt den wahren Kern zu und liefert einen konkreten Beleg. Die Rückfrage holt das Gespräch auf die Sachebene – und der Architekt sieht nebenbei, wie du mit einem kritischen Stakeholder umgehst.',
-        },
-        {
-          kind: 'example',
-          title: 'Blackout: Mitten in der Antwort ist der Gedanke weg',
-          good: '(Zwei Sekunden Pause, ein Atemzug.) „Lassen Sie mich den Punkt noch einmal sauber fassen: Entscheidend war für uns, die Schnittstelle früh zu testen. Deshalb haben wir …"',
-          bad: '„Äh … also … jetzt habe ich den Faden verloren, das ist mir wirklich peinlich, sonst passiert mir das nie, Entschuldigung, ich bin heute irgendwie nicht ganz bei mir …"',
-          note: 'Der Faden ist in beiden Versionen gleich lang weg. Die Entschuldigungskette macht den Aussetzer zum Thema, die Pause mit dem Ordnungssatz lässt ihn wie Nachdenken aussehen. „Lassen Sie mich den Punkt noch einmal sauber fassen" kauft dir Zeit und führt dich zur Kernaussage zurück.',
         },
       ],
       exercises: [
@@ -1010,6 +1086,12 @@ export const interviewMindset: Module = {
       theory: [
         {
           kind: 'text',
+          heading: 'Lukas büffelt bis ein Uhr nachts',
+          body: 'Mittwoch, 10 Uhr, Qualifizierungsgespräch für ein Mendix-Projekt bei einem Logistiker. Lukas hat den Vorabend damit verbracht, die Dokumentation durchzugehen, bis ein Uhr nachts, und er hat vier Stunden geschlafen. Eine Stunde vor dem Termin liest er noch die Release-Notes und stößt auf ein Feature, das er nicht kennt. Sein Kopf rast schon, als er in den Call geht. Seine Vorstellung hat er nie laut gesprochen, also hört er sich zum ersten Mal sagen: „Also, ich bin Entwickler, ähm, und habe so verschiedene Sachen gemacht …" Auf die Frage nach seiner schwierigsten Projektsituation fällt ihm keine Story ein, die er sauber erzählen kann.\n\nAm Freitag kommt die Absage. Lukas fragt nicht nach dem Grund, er macht auch keinen Debrief. Er schließt daraus: „Für solche Projekte bin ich nicht gut genug." Seine Qualifikation war dieselbe wie bei dem Termin, den er im Frühjahr bekommen hat. Der Unterschied lag in der Vorbereitung: Er hat sich auf seine Tagesform verlassen, statt sich eine Routine zu bauen. Diese Lektion gibt dir die Bausteine dafür.',
+        },
+        {
+          kind: 'text',
+          heading: 'Mindset entsteht durch Routine',
           body: 'Mindset ist keine Tagesform, die man hat oder nicht hat. Wer sich darauf verlässt, am Gesprächstag „gut drauf" zu sein, überlässt den wichtigsten Faktor dem Zufall. Profis – im Sport wie auf der Bühne – verlassen sich stattdessen auf Routinen: feste Abläufe, die den Kopf in den richtigen Zustand bringen, egal wie die Nacht war.\n\nDiese Lektion gibt dir drei Bausteine: die mentale Probe am Vortag, Wenn-Dann-Pläne für die kritischen Momente und einen klaren Ablauf für die letzten Minuten davor und die ersten Minuten danach.',
         },
         {
@@ -1093,6 +1175,59 @@ export const interviewMindset: Module = {
           body: 'Eine Absage sagt: dieses Profil, für dieses Projekt, zu diesem Zeitpunkt, im Vergleich zu genau diesen anderen Kandidaten. Sie sagt nicht: Du bist nicht gut genug. Der Unterschied klingt klein, entscheidet aber darüber, wie du ins nächste Gespräch gehst.\n\nDie Routine danach ist kurz: Debrief machen, einmal nach dem ausschlaggebenden Punkt fragen (siehe Lektion „Verhaltens-No-Gos"), genau ein Learning mitnehmen – und abhaken. Nicht zehn Baustellen aufmachen, sondern eine.\n\nDer beste Schutz gegen Bedürftigkeit ist übrigens kein Gedanke, sondern eine Tatsache: mehrere Gespräche parallel. Wer Alternativen hat, tritt gelassener auf, verhandelt besser und verkraftet eine Absage leichter – dieselbe Logik wie die BATNA in der Verhandlung. Und auch nach einer Zusage lohnt der Debrief: Was hat funktioniert? Das ist dein Rezept für das nächste Mal.',
         },
         {
+          kind: 'text',
+          heading: 'Woran du merkst, dass dir die Routine fehlt',
+          body: 'Fehlende Routine fühlt sich selten wie ein Fehler an. Meist fühlt sie sich nach Fleiß an: noch ein Kapitel lesen, noch ein Feature nachschlagen, noch einmal alles im Kopf durchgehen. Die folgenden vier Muster erkennst du an dir selbst, und jedes hat ein Gegenmittel aus dieser Lektion.',
+        },
+        {
+          kind: 'table',
+          headers: ['Typischer Fehler', 'Woran du ihn erkennst', 'Gegenmittel'],
+          rows: [
+            [
+              'Lernen bis zur letzten Minute',
+              'Eine Stunde vor dem Termin hast du noch Doku oder Release-Notes offen und wirst dabei unruhiger',
+              'Ab 60 Minuten vorher nur noch den Stichwortzettel. Was du jetzt nicht weißt, ordnest du im Gespräch ehrlich ein.',
+            ],
+            [
+              'Nur im Kopf üben',
+              'Deine Vorstellung klingt in Gedanken flüssig, aber du hast sie noch nie laut gesprochen',
+              'Die erste Minute und drei Storys laut sprechen, am besten mit Aufnahme.',
+            ],
+            [
+              'Nur die Zusage ausmalen',
+              'Du denkst an das Ergebnis, aber nicht an die unangenehmste Frage',
+              'Den Ablauf durchspielen, die schwierigen Momente eingeschlossen, und Wenn-Dann-Pläne aufschreiben.',
+            ],
+            [
+              'Aus einer Absage ein Urteil machen',
+              'Du sagst nach der Absage Sätze mit „immer" oder „nie" über dich und fragst nicht nach dem Grund',
+              'Zehn Minuten Debrief, einmal nachfragen, genau ein Learning mitnehmen.',
+            ],
+          ],
+        },
+        {
+          kind: 'example',
+          title: 'Selbstgespräch nach einer Absage',
+          good: '„Das Gespräch war solide: Vorstellung und Projekt-Story saßen, bei der Integrationsfrage war ich zu vage. Laut Vermittler hat sich der Kunde für jemanden mit Branchenerfahrung entschieden – das lag nicht in meiner Hand. Für das nächste Mal bereite ich die Integrations-Story mit Zahlen vor. Donnerstag ist das nächste Gespräch."',
+          bad: '„Ich wusste es. Die Integrationsfrage hat alles ruiniert, für solche Rollen bin ich einfach nicht gut genug. Beim nächsten Kunden läuft das wahrscheinlich genauso."',
+          note: 'Das schwache Selbstgespräch macht aus der Absage ein Urteil über die Person und sagt gleich das nächste Scheitern voraus. Das bessere trennt, was in deiner Hand lag (die vage Integrationsantwort), von dem, was nicht in deiner Hand lag (die Branchenerfahrung des anderen Kandidaten). Es zieht genau ein Learning und schaut auf den nächsten Termin.',
+        },
+        {
+          kind: 'example',
+          title:
+            'Eine Stunde vor dem Gespräch: In den Release-Notes steht ein Feature, das du nicht kennst',
+          good: '„Das kenne ich noch nicht. Ich notiere es mir als Rückfrage: Setzen Sie das schon ein? Jetzt Stichwortzettel, drei Runden Atmung, ersten Satz laut sprechen."',
+          bad: '„Das hätte ich wissen müssen. Schnell nachlesen, wie das funktioniert, dazu noch die beiden anderen Neuerungen – dann bin ich sicher."',
+          note: 'In der letzten Stunde erzeugt neues Wissen Unruhe, keine Kompetenz, und halb Angelesenes ist riskanter als eine ehrlich benannte Lücke. Die bessere Reaktion verwandelt die Lücke in eine Rückfrage an den Kunden und bleibt bei der Routine: Zustand herstellen, nicht Wissen aufholen.',
+        },
+        {
+          kind: 'example',
+          title: 'Zehn Minuten nach dem Gespräch: deine Notiz im Debrief',
+          good: '„Gut: Vorstellung nach SEAT, Portal-Story mit Zahl im Ergebnis, zwei Rückfragen gestellt. Fürs nächste Mal: Bei der SAP-Frage habe ich über zwei Minuten geredet – neuer Plan: Wenn ich eine Minute rede, setze ich einen Punkt. Offen: Referenz nennen, Danke-Mail an den Vermittler."',
+          bad: '„Lief ganz okay, glaube ich. Mal sehen, was kommt."',
+          note: 'Die schwache Notiz bewertet nur das Gefühl und hält nichts fest, was du nächstes Mal anders machst. Der Debrief trennt, was gut lief, von einer einzigen Sache fürs nächste Mal, macht daraus gleich einen Wenn-Dann-Plan und sammelt die offenen Punkte. Morgen wäre die Hälfte davon vergessen.',
+        },
+        {
           kind: 'phrases',
           title: 'Sätze zum Mitnehmen',
           items: [
@@ -1141,13 +1276,6 @@ export const interviewMindset: Module = {
             'Miss dich an Prozesszielen – das Ergebnis liegt nur zum Teil in deiner Hand.',
             'Eine Absage ist eine Information über die Passung, kein Urteil über dich: Debrief, ein Learning, weiter.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Selbstgespräch nach einer Absage',
-          good: '„Das Gespräch war solide: Vorstellung und Projekt-Story saßen, bei der Integrationsfrage war ich zu vage. Laut Vermittler hat sich der Kunde für jemanden mit Branchenerfahrung entschieden – das lag nicht in meiner Hand. Für das nächste Mal bereite ich die Integrations-Story mit Zahlen vor. Donnerstag ist das nächste Gespräch."',
-          bad: '„Ich wusste es. Die Integrationsfrage hat alles ruiniert, für solche Rollen bin ich einfach nicht gut genug. Beim nächsten Kunden läuft das wahrscheinlich genauso."',
-          note: 'Das schwache Selbstgespräch macht aus der Absage ein Urteil über die Person und sagt gleich das nächste Scheitern voraus. Das bessere trennt, was in deiner Hand lag (die vage Integrationsantwort), von dem, was nicht in deiner Hand lag (die Branchenerfahrung des anderen Kandidaten). Es zieht genau ein Learning und schaut auf den nächsten Termin.',
         },
       ],
       exercises: [

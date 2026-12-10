@@ -62,6 +62,8 @@ Every lesson follows the same build-up; `basics-four-sides` in `01-communication
 6. A `phrases` block ("Sätze zum Mitnehmen")
 7. A `keypoints` block as the last block
 
+Two lessons in module 13 keep more than five examples on purpose: `quali-classic-questions` and `quali-reference-call` are question catalogues, and their question-and-answer pairs are the content.
+
 Exercises end with a scenario from customer work and a transfer task that applies the lesson to a situation of the learner's own. Exercise ids are never changed: progress and saved answers are stored under them.
 
 Block kinds are defined in `src/types/content.ts` (`TheoryBlock`) and rendered in `src/features/modules/components/theory/`.

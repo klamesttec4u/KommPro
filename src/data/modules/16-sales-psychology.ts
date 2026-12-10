@@ -1135,6 +1135,22 @@ export const salesPsychology: Module = {
             },
           ],
         },
+        {
+          kind: 'freetext',
+          id: 'sales-interview-f2',
+          task: 'Transfer auf deinen Alltag: Denk an ein Gespräch, in dem du dich selbst verkaufen musstest – ein Vorstellungs- oder Qualifizierungsgespräch, eine Projektvorstellung beim Kunden oder ein Gespräch über eine neue Rolle im eigenen Haus. Was hat dein Gegenüber betont oder mehrfach angesprochen? Worauf hast du stattdessen geantwortet? Schreibe auf, welchen Beleg du heute an diesen Bedarf koppeln würdest, und formuliere den Abschluss, der damals gefehlt hat.',
+          placeholder:
+            'Das Gespräch: …\nBetont wurde: …\nGeantwortet habe ich: …\nMein Beleg heute: „…"\nMeine Rückfrage dazu: „…"\nMein Abschluss: „…"',
+          sampleSolution:
+            'Für dein eigenes Gespräch gibt es keine einzig richtige Lösung. So kann eine vollständige Auswertung aussehen:\n\nDas Gespräch: Vorstellung bei einem neuen Kunden, der eine alte Access-Anwendung ablösen will.\nBetont wurde: Die Teamleiterin hat zweimal gesagt, dass nur noch ein Kollege die alte Anwendung versteht und dass er in einem Jahr in Rente geht.\nGeantwortet habe ich: mit der Architektur der neuen Lösung und meinen Zertifikaten.\nMein Beleg heute: „Die Lage kenne ich aus einem Projekt in der Disposition. Dort habe ich die Regeln der Altanwendung zusammen mit dem einzigen Kenner dokumentiert, bevor wir eine Zeile gebaut haben. Zwei Kolleginnen pflegen die neue Anwendung seitdem selbst."\nMeine Rückfrage dazu: „Wie viel Zeit hat Ihr Kollege, um sein Wissen weiterzugeben?"\nMein Abschluss: „Das Vorhaben reizt mich, gerade wegen der Wissensübergabe. Wie geht es von Ihrer Seite weiter, und bis wann wollen Sie entscheiden?"',
+          checklist: [
+            'Ich habe aufgeschrieben, was mein Gegenüber betont hat, nicht was ich gern gehört hätte.',
+            'Mein Beleg antwortet auf genau diesen Bedarf und nennt Projekt, Handlung und Ergebnis.',
+            'Meine Rückfrage holt mehr über den Bedarf heraus, statt nur Zustimmung abzufragen.',
+            'Mein Abschluss enthält ein klares Interessensignal und die Frage nach dem nächsten Schritt.',
+            'Jeder Satz ist wahr und hält einer Nachfrage stand.',
+          ],
+        },
       ],
     },
   ],

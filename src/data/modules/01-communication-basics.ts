@@ -539,6 +539,7 @@ export const communicationBasics: Module = {
           title: 'Im Chat: Erinnerung an ein überfälliges Konzept',
           bad: '„Wo bleibt das Konzept?"',
           good: '„Kurze Frage zur Planung: Schaffst du das Konzept bis Mittwoch? Ich brauche es als Grundlage für das Angebot. Wenn es eng wird, sag Bescheid – dann verschiebe ich den Angebotstermin."',
+          note: 'Geschrieben fehlt der Tonfall, und die kurze Frage lässt dem Beziehungsohr nur den Vorwurf. Die zweite Nachricht nennt Anlass und Frist und bietet einen Ausweg an: Der Kollege kann ehrlich antworten, ohne sich rechtfertigen zu müssen.',
         },
         {
           kind: 'phrases',

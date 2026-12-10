@@ -79,6 +79,27 @@ export const salaryNegotiation: Module = {
           body: 'Bitte um einen eigenen Termin – nicht im Jour fixe zwischen zwei Projektpunkten. Am besten schriftlich, per Mail oder als Kalendereinladung mit kurzer Nachricht. Die Mail hat genau eine Aufgabe: Deine Führungskraft soll wissen, worum es geht, damit sie sich vorbereiten kann (zum Beispiel Budgetrahmen klären, mit HR sprechen). Wer den Anlass verschweigt („Hast du mal 30 Minuten?"), erzeugt Rätselraten oder Sorge – und die Führungskraft sitzt unvorbereitet im Gespräch und kann nur vertagen.\n\nVier Bausteine reichen: (1) Anlass klar benennen – „meine Gehaltsentwicklung" oder „meine Vergütung". (2) Einen kurzen positiven Rahmen setzen – du sprichst als jemand, der gern hier arbeitet und mehr Verantwortung übernommen hat. (3) Zeitrahmen und Form vorschlagen – 30 bis 45 Minuten, persönlich oder per Video, nicht zwischen zwei Terminen. (4) Kein konkreter Betrag, keine Argumente, keine Drohung. Die Zahl und die Begründung gehören ins Gespräch, wo du sie erläutern und auf Rückfragen reagieren kannst. In der Mail würde eine Zahl nur einen Anker setzen, gegen den sich die Führungskraft vorab innerlich positioniert.\n\nDer Betreff ist nüchtern und eindeutig: „Termin: Gespräch zu meiner Gehaltsentwicklung". Keine Floskeln wie „Kurze Frage" und kein Drama wie „Dringend – Zukunft im Unternehmen".',
         },
         {
+          kind: 'example',
+          title: 'Die Mail um einen Termin',
+          bad: 'Betreff: Kurze Frage\n\nHi Markus,\n\nhast du die Tage mal ein paar Minuten? Muss was mit dir besprechen, ist mir echt wichtig. Ehrlich gesagt bin ich mit meinem Gehalt schon länger nicht mehr zufrieden, andere Firmen zahlen für meinen Job locker 10.000 € mehr. Ich hätte gern 72.000 €, sonst muss ich mir überlegen, wie es weitergeht.\n\nLG',
+          good: 'Betreff: Termin: Gespräch zu meiner Gehaltsentwicklung\n\nHallo Markus,\n\nim letzten Jahr hat sich meine Rolle deutlich weiterentwickelt – unter anderem durch die technische Leitung im Portalprojekt und die Betreuung der beiden neuen Kolleginnen. Darüber und über meine Gehaltsentwicklung würde ich gern in Ruhe mit dir sprechen.\n\nPasst dir ein Termin von etwa 45 Minuten in den nächsten zwei Wochen, gern persönlich im Büro? Ich schicke dir gern eine Einladung, wenn du mir ein, zwei Slots nennst.\n\nViele Grüße\nJana',
+          note: 'Die erste Mail verschweigt im Betreff den Anlass und liefert dann Zahl, Vergleich und Drohung auf einmal. Markus hat seine Antwort im Kopf, bevor das Gespräch begonnen hat. Die zweite nennt nur Anlass, Rahmen und Terminvorschlag; alles andere bleibt für das Gespräch.',
+        },
+        {
+          kind: 'example',
+          title: 'Das Thema ansprechen, wenn ihr euch ohnehin seht',
+          bad: '(Auf dem Weg aus dem Teammeeting) „Ach, übrigens, wo ich dich gerade sehe – können wir mal über mein Gehalt reden? Ich finde, da müsste echt mal was passieren."',
+          good: '(Am Ende des Jour fixe, wenn die Projektpunkte durch sind) „Ich habe noch ein Anliegen, für das ich gern einen eigenen Termin hätte: Ich möchte mit dir über meine Gehaltsentwicklung sprechen. Ich schicke dir heute eine Einladung für nächste Woche – ist das okay?"',
+          note: 'Auf dem Flur kann Markus nur ausweichen. Die zweite Fassung verhandelt nichts, sie kündigt an: Thema benannt, eigener Termin, Einladung folgt. Markus weiß, was kommt, und kann sich vorbereiten.',
+        },
+        {
+          kind: 'example',
+          title: 'Markus antwortet auf deine Mail: „Gern. Geht es ums Gehalt?"',
+          bad: '„Ach, nichts Besonderes, ich wollte nur mal reden. Wir können das auch kurz im Jour fixe machen."',
+          good: '„Ja, es geht um meine Gehaltsentwicklung. Seit dem Go-live des Portals habe ich die technische Leitung übernommen, und das möchte ich in Ruhe mit dir besprechen. Zahl und Begründung bringe ich mit. Passt dir Dienstag oder Donnerstag?"',
+          note: 'Wer aus Verlegenheit ausweicht, nimmt der Mail ihre Wirkung: Markus rätselt wieder, und das Thema landet im Jour fixe, wo keine Zeit dafür ist. Die zweite Antwort benennt den Anlass offen in einem Satz, hebt die Zahl für das Gespräch auf und macht mit zwei Terminvorschlägen die Zusage leicht.',
+        },
+        {
           kind: 'phrases',
           title: 'Sätze zum Mitnehmen',
           items: [
@@ -128,20 +149,6 @@ export const salaryNegotiation: Module = {
             'Die Mail nennt den Anlass klar, schlägt Dauer und Form vor – und enthält weder Zahl noch Argumente noch Drohung.',
             'Ziel der Mail: Die Führungskraft kommt vorbereitet ins Gespräch und kann wirklich entscheiden.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Die Mail um einen Termin',
-          bad: 'Betreff: Kurze Frage\n\nHi Markus,\n\nhast du die Tage mal ein paar Minuten? Muss was mit dir besprechen, ist mir echt wichtig. Ehrlich gesagt bin ich mit meinem Gehalt schon länger nicht mehr zufrieden, andere Firmen zahlen für meinen Job locker 10.000 € mehr. Ich hätte gern 72.000 €, sonst muss ich mir überlegen, wie es weitergeht.\n\nLG',
-          good: 'Betreff: Termin: Gespräch zu meiner Gehaltsentwicklung\n\nHallo Markus,\n\nim letzten Jahr hat sich meine Rolle deutlich weiterentwickelt – unter anderem durch die technische Leitung im Portalprojekt und die Betreuung der beiden neuen Kolleginnen. Darüber und über meine Gehaltsentwicklung würde ich gern in Ruhe mit dir sprechen.\n\nPasst dir ein Termin von etwa 45 Minuten in den nächsten zwei Wochen, gern persönlich im Büro? Ich schicke dir gern eine Einladung, wenn du mir ein, zwei Slots nennst.\n\nViele Grüße\nJana',
-          note: 'Die erste Mail verschweigt im Betreff den Anlass und liefert dann Zahl, Vergleich und Drohung auf einmal. Markus hat seine Antwort im Kopf, bevor das Gespräch begonnen hat. Die zweite nennt nur Anlass, Rahmen und Terminvorschlag; alles andere bleibt für das Gespräch.',
-        },
-        {
-          kind: 'example',
-          title: 'Das Thema ansprechen, wenn ihr euch ohnehin seht',
-          bad: '(Auf dem Weg aus dem Teammeeting) „Ach, übrigens, wo ich dich gerade sehe – können wir mal über mein Gehalt reden? Ich finde, da müsste echt mal was passieren."',
-          good: '(Am Ende des Jour fixe, wenn die Projektpunkte durch sind) „Ich habe noch ein Anliegen, für das ich gern einen eigenen Termin hätte: Ich möchte mit dir über meine Gehaltsentwicklung sprechen. Ich schicke dir heute eine Einladung für nächste Woche – ist das okay?"',
-          note: 'Auf dem Flur kann Markus nur ausweichen. Die zweite Fassung verhandelt nichts, sie kündigt an: Thema benannt, eigener Termin, Einladung folgt. Markus weiß, was kommt, und kann sich vorbereiten.',
         },
       ],
       exercises: [
@@ -424,6 +431,34 @@ export const salaryNegotiation: Module = {
           body: 'Was tust du, wenn deine Führungskraft kein oder nur ein kleines Plus anbieten kann? Wer darauf keine Antwort hat, nimmt entweder enttäuscht alles an oder reagiert verletzt. Das Konzept dahinter kennst du aus dem Modul Verhandeln: die BATNA, deine beste Alternative. Intern kann das bedeuten: ein Termin in sechs Monaten mit klaren Kriterien. Extern: ein anderes Jobangebot – aber nur, wenn es real ist und du es auch annehmen würdest.\n\nLege dir außerdem ein Alternativpaket zurecht. Wenn das Grundgehalt gedeckelt ist, gibt es oft Spielraum bei anderen Bausteinen: Einmalzahlung oder Bonus, Weiterbildung oder Zertifizierung, betriebliche Altersvorsorge, Jobrad oder Jobticket, zusätzliche Urlaubstage, mobiles Arbeiten, ein neuer Titel oder eine neue Rolle – und ein fester Termin für die nächste Gehaltsüberprüfung. Priorisiere vorher: Was ist dir davon wirklich etwas wert?',
         },
         {
+          kind: 'example',
+          title: 'Ein Leistungsbeleg für das Gespräch',
+          bad: '„Ich habe mich im letzten Jahr wirklich reingehängt, war immer da, wenn es brannte, und habe auch viele Überstunden gemacht. Ich glaube, das hat jeder gemerkt."',
+          good: '„Im Frühjahr drohte das Kundenportal den Go-live zu verfehlen. Ich habe die Testautomatisierung aufgesetzt und die Abstimmung mit der Fachseite übernommen. Ergebnis: Wir sind pünktlich live gegangen, die Fehlermeldungen in den ersten drei Monaten lagen rund 40 Prozent unter dem letzten Release."',
+          note: 'Die erste Fassung beschreibt Einsatz, die zweite ein Ergebnis. „Reingehängt" kann die Führungskraft nicht weitergeben, „pünktlich live, 40 Prozent weniger Fehlermeldungen" schon. Der Aufbau folgt STAR: Lage, eigener Beitrag, Ergebnis.',
+        },
+        {
+          kind: 'example',
+          title: 'Die eigenen Zahlen vorbereiten',
+          bad: '„Ich gehe einfach mal rein und schaue, was er anbietet. Irgendwas um die zehn Prozent wäre schön – oder halt so viel wie möglich."',
+          good: 'Aktuell: 64.000 € brutto/Jahr. Marktspanne für meine Rolle (3 Quellen): 68.000–76.000 €.\nForderung: 73.500 € · Ziel: 70.000 € · Untergrenze: 68.000 €.\nWenn darunter: Einmalzahlung + Zertifizierung + Überprüfung in 6 Monaten mit klaren Kriterien.',
+          note: 'Wer ohne Zahlen hineingeht, nimmt das erste Angebot als Maßstab. Mit Forderung, Ziel und Untergrenze weißt du bei jedem Gegenangebot sofort, wo du stehst, und was du ansprichst, wenn es darunter bleibt.',
+        },
+        {
+          kind: 'example',
+          title: 'Die Führungskraft fragt: „Warum gerade jetzt?"',
+          bad: '„Bei uns ist es zu Hause gerade eng geworden, die Miete ist gestiegen, und es wird ja überall teurer."',
+          good: '„Weil sich seit der letzten Anpassung meine Rolle verändert hat: Seit März leite ich die Workshops mit dem Fachbereich und die technische Führung im Portalprojekt. Das geht über die Stelle hinaus, für die ich eingestellt wurde, und das sollte sich im Gehalt abbilden."',
+          note: 'Die erste Antwort begründet mit deinem Bedarf, und der ist kein Maßstab für deinen Wert. Die Führungskraft kann nur Mitgefühl zeigen, aber nichts nach oben weitergeben. Die zweite nennt einen objektiven Anlass, nämlich den Verantwortungszuwachs seit der letzten Anpassung.',
+        },
+        {
+          kind: 'example',
+          title: 'Du willst auf eine Ungleichbehandlung hinweisen',
+          bad: '„Thomas macht dasselbe wie ich und bekommt deutlich mehr. Das ist doch ungerecht."',
+          good: '„Mir geht es um meine Rolle, nicht um einzelne Kollegen. Ich liege bei 64.000 Euro, vergleichbare Rollen liegen laut meiner Recherche zwischen 68.000 und 76.000 Euro. Dazu kommt die technische Leitung, die es bei meiner letzten Anpassung noch nicht gab."',
+          note: 'Der Einzelvergleich zwingt die Führungskraft, Thomas zu verteidigen, statt über dich zu reden, und berührt vertrauliche Informationen. Marktdaten und der eigene Verantwortungszuwachs tragen weiter, denn sie lassen sich nicht mit „Thomas hat andere Aufgaben" abtun.',
+        },
+        {
           kind: 'phrases',
           title: 'Sätze zum Mitnehmen',
           items: [
@@ -476,20 +511,6 @@ export const salaryNegotiation: Module = {
             'Nach McMunn Durchschnittsgehalt, Wunschgehalt und Minimum kennen – intern ergänzt um die Forderung als Anker, immer als Bruttojahresgehalt.',
             'Plan B und Alternativpaket vorbereiten: Was tust du, wenn das Grundgehalt nicht steigt?',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Ein Leistungsbeleg für das Gespräch',
-          bad: '„Ich habe mich im letzten Jahr wirklich reingehängt, war immer da, wenn es brannte, und habe auch viele Überstunden gemacht. Ich glaube, das hat jeder gemerkt."',
-          good: '„Im Frühjahr drohte das Kundenportal den Go-live zu verfehlen. Ich habe die Testautomatisierung aufgesetzt und die Abstimmung mit der Fachseite übernommen. Ergebnis: Wir sind pünktlich live gegangen, die Fehlermeldungen in den ersten drei Monaten lagen rund 40 Prozent unter dem letzten Release."',
-          note: 'Die erste Fassung beschreibt Einsatz, die zweite ein Ergebnis. „Reingehängt" kann die Führungskraft nicht weitergeben, „pünktlich live, 40 Prozent weniger Fehlermeldungen" schon. Der Aufbau folgt STAR: Lage, eigener Beitrag, Ergebnis.',
-        },
-        {
-          kind: 'example',
-          title: 'Die eigenen Zahlen vorbereiten',
-          bad: '„Ich gehe einfach mal rein und schaue, was er anbietet. Irgendwas um die zehn Prozent wäre schön – oder halt so viel wie möglich."',
-          good: 'Aktuell: 64.000 € brutto/Jahr. Marktspanne für meine Rolle (3 Quellen): 68.000–76.000 €.\nForderung: 73.500 € · Ziel: 70.000 € · Untergrenze: 68.000 €.\nWenn darunter: Einmalzahlung + Zertifizierung + Überprüfung in 6 Monaten mit klaren Kriterien.',
-          note: 'Wer ohne Zahlen hineingeht, nimmt das erste Angebot als Maßstab. Mit Forderung, Ziel und Untergrenze weißt du bei jedem Gegenangebot sofort, wo du stehst, und was du ansprichst, wenn es darunter bleibt.',
         },
       ],
       exercises: [
@@ -647,6 +668,22 @@ export const salaryNegotiation: Module = {
           ],
         },
         {
+          kind: 'freetext',
+          id: 'salary-preparation-f1',
+          task: 'Erstelle deinen persönlichen Vorbereitungszettel: (1) aktuelles Gehalt und Marktspanne mit Quellen, (2) drei Leistungsbelege mit Ergebnis, (3) Forderung, Ziel und Untergrenze als Bruttojahresgehalt, (4) dein Alternativpaket in Prioritätsreihenfolge.',
+          placeholder:
+            'Aktuell / Marktspanne: …\n\nBelege:\n1. …\n2. …\n3. …\n\nForderung: … · Ziel: … · Untergrenze: …\n\nAlternativpaket: …',
+          sampleSolution:
+            'Aktuell / Marktspanne: 58.000 € brutto/Jahr. Marktspanne Mendix-Developer, 4 Jahre Erfahrung, Großraum Köln: 62.000–70.000 € (Gehaltsreport einer Jobbörse, Entgeltatlas, zwei Stellenanzeigen mit Gehaltsangabe).\n\nBelege:\n1. Lieferantenportal als Lead Developer live gebracht – heute rund 800 Nutzer, pünktlich zum Go-live.\n2. Seit März Moderation der Anforderungs-Workshops – Nachbesserungen nach Abnahme um etwa ein Drittel gesunken.\n3. Zwei neue Kolleginnen eingearbeitet, beide nach sechs Wochen eigenständig im Projekt.\nAusblick: Übernahme der technischen Leitung im Folgeprojekt.\n\nForderung: 67.500 € · Ziel: 64.000 € · Untergrenze: 62.000 €\n\nAlternativpaket: 1. Fester Überprüfungstermin in 6 Monaten mit messbaren Kriterien, 2. Mendix-Advanced-Zertifizierung bezahlt, 3. Einmalzahlung für das Portalprojekt, 4. zwei zusätzliche Urlaubstage.',
+          checklist: [
+            'Meine Marktspanne stützt sich auf mindestens zwei vergleichbare Quellen.',
+            'Jeder Beleg enthält ein konkretes Ergebnis, möglichst mit Zahl – keine Adjektive.',
+            'Alle drei Zahlen sind Bruttojahresgehälter, die Forderung ist mit den Marktdaten begründbar.',
+            'Meine Untergrenze ist klar – ich weiß, ab wann ich über Alternativen spreche.',
+            'Mein Alternativpaket ist priorisiert und enthält einen festen Überprüfungstermin.',
+          ],
+        },
+        {
           kind: 'scenario',
           id: 'salary-preparation-s2',
           situation:
@@ -670,22 +707,6 @@ export const salaryNegotiation: Module = {
               feedback:
                 'Ein messbares Ergebnis beim Kunden kann deine Führungskraft eine Ebene höher weitergeben. Entscheidend ist dein Anteil daran: Was hast du getan, damit aus neun Tagen vier wurden? Die Kunden-Mail stützt die Zahl, ersetzt sie aber nicht.',
             },
-          ],
-        },
-        {
-          kind: 'freetext',
-          id: 'salary-preparation-f1',
-          task: 'Erstelle deinen persönlichen Vorbereitungszettel: (1) aktuelles Gehalt und Marktspanne mit Quellen, (2) drei Leistungsbelege mit Ergebnis, (3) Forderung, Ziel und Untergrenze als Bruttojahresgehalt, (4) dein Alternativpaket in Prioritätsreihenfolge.',
-          placeholder:
-            'Aktuell / Marktspanne: …\n\nBelege:\n1. …\n2. …\n3. …\n\nForderung: … · Ziel: … · Untergrenze: …\n\nAlternativpaket: …',
-          sampleSolution:
-            'Aktuell / Marktspanne: 58.000 € brutto/Jahr. Marktspanne Mendix-Developer, 4 Jahre Erfahrung, Großraum Köln: 62.000–70.000 € (Gehaltsreport einer Jobbörse, Entgeltatlas, zwei Stellenanzeigen mit Gehaltsangabe).\n\nBelege:\n1. Lieferantenportal als Lead Developer live gebracht – heute rund 800 Nutzer, pünktlich zum Go-live.\n2. Seit März Moderation der Anforderungs-Workshops – Nachbesserungen nach Abnahme um etwa ein Drittel gesunken.\n3. Zwei neue Kolleginnen eingearbeitet, beide nach sechs Wochen eigenständig im Projekt.\nAusblick: Übernahme der technischen Leitung im Folgeprojekt.\n\nForderung: 67.500 € · Ziel: 64.000 € · Untergrenze: 62.000 €\n\nAlternativpaket: 1. Fester Überprüfungstermin in 6 Monaten mit messbaren Kriterien, 2. Mendix-Advanced-Zertifizierung bezahlt, 3. Einmalzahlung für das Portalprojekt, 4. zwei zusätzliche Urlaubstage.',
-          checklist: [
-            'Meine Marktspanne stützt sich auf mindestens zwei vergleichbare Quellen.',
-            'Jeder Beleg enthält ein konkretes Ergebnis, möglichst mit Zahl – keine Adjektive.',
-            'Alle drei Zahlen sind Bruttojahresgehälter, die Forderung ist mit den Marktdaten begründbar.',
-            'Meine Untergrenze ist klar – ich weiß, ab wann ich über Alternativen spreche.',
-            'Mein Alternativpaket ist priorisiert und enthält einen festen Überprüfungstermin.',
           ],
         },
         {
@@ -790,6 +811,63 @@ export const salaryNegotiation: Module = {
           ],
         },
         {
+          kind: 'text',
+          heading: 'Typische Fehler im Gespräch und woran du sie bemerkst',
+          body: 'Eine gute Vorbereitung schützt nicht vor Fehlern im Ablauf. Die folgenden fünf passieren im Gespräch selbst, und in dem Moment bemerkst du sie oft nicht. Deshalb lohnt es sich, die Anzeichen vorher zu kennen.',
+        },
+        {
+          kind: 'table',
+          headers: ['Typischer Fehler', 'Woran du ihn erkennst', 'Gegenmittel'],
+          rows: [
+            [
+              'Sich für das Anliegen entschuldigen',
+              'Dein erster Satz beginnt mit „Ich weiß, das ist unangenehm" oder „Es tut mir leid, dass"',
+              'Dank, Ziel des Gesprächs, fertig. Den Einstiegssatz vorher laut üben.',
+            ],
+            [
+              'Die Bilanz als Chronik erzählen',
+              'Du bist nach fünf Minuten noch beim ersten Quartal und hast keine Rückfrage gestellt',
+              'Drei Belege nach SEAT in rund zwei Minuten, dann: „Wie hast du das erlebt?"',
+            ],
+            [
+              'Eine Spanne statt einer Zahl nennen',
+              'Du hörst dich „so zwischen … und …" oder „etwas mehr" sagen',
+              'Eine Zahl als Bruttojahresgehalt, mit einem Satz Begründung.',
+            ],
+            [
+              'Nach der Zahl weiterreden',
+              'Die Pause wird dir unangenehm, und du setzt zu einem Satz mit „also" oder „oder" an',
+              'Ausatmen, Blickkontakt halten und warten, bis die Führungskraft etwas sagt.',
+            ],
+            [
+              'Ohne Gegenleistung nachgeben',
+              'Du senkst deine Zahl, bevor ein Gegenangebot auf dem Tisch liegt',
+              'Erst nachfragen: „Was genau steht dem im Weg?" Zugeständnisse nur im Tausch.',
+            ],
+          ],
+        },
+        {
+          kind: 'example',
+          title: 'Der Einstieg ins Gespräch',
+          bad: '„Ähm, also, erstmal sorry, dass ich dich mit dem Thema behellige, ich weiß ja, dass gerade viel los ist und das Budget knapp ist … Ich wollte nur mal fragen, ob man beim Gehalt vielleicht irgendwann was machen könnte?"',
+          good: '„Danke, dass du dir die Zeit nimmst. Ich möchte heute mit dir über meine Entwicklung im letzten Jahr sprechen – und darüber, wie sich das in meinem Gehalt widerspiegeln kann. Ich würde dir kurz zeigen, was sich bei mir verändert hat, und dann meinen Vorschlag machen."',
+          note: 'Die Entschuldigung liefert die Gründe für eine Absage gleich mit: viel los, Budget knapp, „irgendwann". Der zweite Einstieg nennt Thema und Ablauf in drei Sätzen und behandelt das Anliegen als normalen Gesprächspunkt.',
+        },
+        {
+          kind: 'example',
+          title: 'Die Leistungsbilanz im Gespräch – SEAT statt Stellenbeschreibung',
+          bad: '„Also, du weißt ja, was ich hier so mache – Entwicklung, Tickets, Abstimmung mit dem Fachbereich, das Übliche halt. Ich bin jetzt seit sechs Jahren dabei, war immer zuverlässig und habe auch oft länger gemacht. Und ehrlich gesagt sind bei uns zu Hause die Kosten gerade ziemlich gestiegen. Ja … deshalb dachte ich, ich frag mal."',
+          good: '„Seit unserem letzten Gehaltsgespräch hat sich meine Rolle deutlich verändert. [S] Ich moderiere inzwischen die Anforderungs-Workshops mit den Fachbereichen und habe mich in die SAP-Integration eingearbeitet. [E] Seit März habe ich die technische Leitung im Portalprojekt, dazu die Einarbeitung der beiden neuen Kolleginnen, und ich habe die Advanced-Zertifizierung abgelegt. [A] Das Portal ging pünktlich live, und seit ich die Workshops leite, gibt es rund ein Drittel weniger Nachbesserungen nach der Abnahme. [T] Ich übernehme Verantwortung, bevor sie verteilt wird – für das Folgeprojekt heißt das, die technische Leitung ist schon eingearbeitet. Wie hast du das letzte Jahr erlebt?"',
+          note: 'Die erste Fassung bricht vier Regeln auf einmal: Stellenbeschreibung, Firmengeschichte, unbelegtes Adjektiv, Privates. Die zweite bringt nur, was seit dem letzten Gehaltsgespräch dazugekommen ist, endet mit dem Nutzen und gibt mit einer Frage den Ball zurück. Die Buchstaben in Klammern dienen nur der Orientierung, gesprochen werden sie nicht.',
+        },
+        {
+          kind: 'example',
+          title: 'Die Forderung nennen',
+          bad: '„Ich dachte so an irgendwas zwischen fünf und fünfzehn Prozent … also, wenn das überhaupt drin ist. Wenn nicht, ist es auch okay, ich will da jetzt keinen Stress machen. Vielleicht ginge ja auch weniger?"',
+          good: '„Mit der technischen Leitung im Portalprojekt und der Einarbeitung der neuen Kolleginnen hat sich meine Rolle deutlich erweitert. Vergleichbare Positionen liegen am Markt zwischen 68.000 und 76.000 Euro. Auf dieser Basis halte ich ein Jahresgehalt von 73.500 Euro brutto für angemessen."\n(Pause. Blickkontakt. Warten.)',
+          note: 'Spanne, Weichmacher und das vorweggenommene „ist auch okay" nennen der Führungskraft die Untergrenze gleich mit. Die zweite Fassung verbindet Rolle, Markt und eine Zahl. Danach kommt die Pause, in der die Führungskraft als Erste reagiert.',
+        },
+        {
           kind: 'phrases',
           title: 'Sätze zum Mitnehmen',
           items: [
@@ -838,27 +916,6 @@ export const salaryNegotiation: Module = {
             'Eine konkrete, begründete Zahl als Bruttojahresgehalt – keine Spanne. Danach schweigen.',
             'Zugeständnisse nur gegen Gegenleistung; zum Schluss Ergebnis und nächste Schritte zusammenfassen.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Der Einstieg ins Gespräch',
-          bad: '„Ähm, also, erstmal sorry, dass ich dich mit dem Thema behellige, ich weiß ja, dass gerade viel los ist und das Budget knapp ist … Ich wollte nur mal fragen, ob man beim Gehalt vielleicht irgendwann was machen könnte?"',
-          good: '„Danke, dass du dir die Zeit nimmst. Ich möchte heute mit dir über meine Entwicklung im letzten Jahr sprechen – und darüber, wie sich das in meinem Gehalt widerspiegeln kann. Ich würde dir kurz zeigen, was sich bei mir verändert hat, und dann meinen Vorschlag machen."',
-          note: 'Die Entschuldigung liefert die Gründe für eine Absage gleich mit: viel los, Budget knapp, „irgendwann". Der zweite Einstieg nennt Thema und Ablauf in drei Sätzen und behandelt das Anliegen als normalen Gesprächspunkt.',
-        },
-        {
-          kind: 'example',
-          title: 'Die Leistungsbilanz im Gespräch – SEAT statt Stellenbeschreibung',
-          bad: '„Also, du weißt ja, was ich hier so mache – Entwicklung, Tickets, Abstimmung mit dem Fachbereich, das Übliche halt. Ich bin jetzt seit sechs Jahren dabei, war immer zuverlässig und habe auch oft länger gemacht. Und ehrlich gesagt sind bei uns zu Hause die Kosten gerade ziemlich gestiegen. Ja … deshalb dachte ich, ich frag mal."',
-          good: '„Seit unserem letzten Gehaltsgespräch hat sich meine Rolle deutlich verändert. [S] Ich moderiere inzwischen die Anforderungs-Workshops mit den Fachbereichen und habe mich in die SAP-Integration eingearbeitet. [E] Seit März habe ich die technische Leitung im Portalprojekt, dazu die Einarbeitung der beiden neuen Kolleginnen, und ich habe die Advanced-Zertifizierung abgelegt. [A] Das Portal ging pünktlich live, und seit ich die Workshops leite, gibt es rund ein Drittel weniger Nachbesserungen nach der Abnahme. [T] Ich übernehme Verantwortung, bevor sie verteilt wird – für das Folgeprojekt heißt das, die technische Leitung ist schon eingearbeitet. Wie hast du das letzte Jahr erlebt?"',
-          note: 'Die erste Fassung bricht vier Regeln auf einmal: Stellenbeschreibung, Firmengeschichte, unbelegtes Adjektiv, Privates. Die zweite bringt nur, was seit dem letzten Gehaltsgespräch dazugekommen ist, endet mit dem Nutzen und gibt mit einer Frage den Ball zurück. Die Buchstaben in Klammern dienen nur der Orientierung, gesprochen werden sie nicht.',
-        },
-        {
-          kind: 'example',
-          title: 'Die Forderung nennen',
-          bad: '„Ich dachte so an irgendwas zwischen fünf und fünfzehn Prozent … also, wenn das überhaupt drin ist. Wenn nicht, ist es auch okay, ich will da jetzt keinen Stress machen. Vielleicht ginge ja auch weniger?"',
-          good: '„Mit der technischen Leitung im Portalprojekt und der Einarbeitung der neuen Kolleginnen hat sich meine Rolle deutlich erweitert. Vergleichbare Positionen liegen am Markt zwischen 68.000 und 76.000 Euro. Auf dieser Basis halte ich ein Jahresgehalt von 73.500 Euro brutto für angemessen."\n(Pause. Blickkontakt. Warten.)',
-          note: 'Spanne, Weichmacher und das vorweggenommene „ist auch okay" nennen der Führungskraft die Untergrenze gleich mit. Die zweite Fassung verbindet Rolle, Markt und eine Zahl. Danach kommt die Pause, in der die Führungskraft als Erste reagiert.',
         },
       ],
       exercises: [
@@ -1163,8 +1220,61 @@ export const salaryNegotiation: Module = {
         },
         {
           kind: 'text',
+          heading: 'Vier Reflexe, die dich den Einwand kosten',
+          body: 'Ein Einwand trifft dich in dem Moment, in dem du dich gerade am meisten gezeigt hast. Deshalb antwortet zuerst der Reflex. Welcher es bei dir ist, erkennst du an deinem ersten Satz.',
+        },
+        {
+          kind: 'table',
+          headers: ['Reflex', 'Woran du ihn erkennst', 'Gegenmittel'],
+          rows: [
+            [
+              'Einknicken',
+              'Du sagst „Schon klar" oder „Okay, dann halt nicht" und bedankst dich',
+              'Eine Rückfrage stellen, bevor du etwas aufgibst: „Was genau steht dem im Weg?"',
+            ],
+            [
+              'Widersprechen',
+              'Dein Satz beginnt mit „Aber" oder „Das stimmt so nicht"',
+              'Erst anerkennen, was du gehört hast. Dein Argument kommt nach der Rückfrage.',
+            ],
+            [
+              'Rechtfertigen',
+              'Du redest länger als eine halbe Minute und zählst deine Leistungen noch einmal auf',
+              'Einen Punkt setzen und fragen, welches Argument deiner Führungskraft für die nächste Ebene fehlt.',
+            ],
+            [
+              'Drohen',
+              'Du deutest andere Angebote oder „Konsequenzen" an, ohne ein Angebot zu haben',
+              'Nur sagen, was du auch tun würdest. Ein echtes Angebot nennst du sachlich und ohne Ultimatum.',
+            ],
+          ],
+        },
+        {
+          kind: 'text',
           heading: 'Sonderfall: Du hast ein externes Angebot',
           body: 'Ein echtes Angebot eines anderen Arbeitgebers ist eine starke BATNA. Trotzdem gehört es nicht als Drohung an den Anfang. Besser: Verhandle zuerst mit deinen Argumenten. Bringst du das Angebot ins Spiel, dann sachlich und ohne Ultimatum: „Ich will offen sein: Ich habe ein Angebot vorliegen, das bei 76.000 Euro liegt. Ich arbeite gern hier und würde lieber bleiben – deshalb spreche ich zuerst mit dir."\n\nZwei Warnungen. Erstens: Nutze das nur, wenn das Angebot real ist und du es auch annehmen würdest. Sagt die Führungskraft „Dann nimm es an", musst du handeln können. Zweitens: Ein Gegenangebot zu bekommen heißt nicht, dass alles gut ist. Frag dich ehrlich, ob das Geld der eigentliche Grund für deine Wechselgedanken war – oder ob Themen wie Entwicklung, Führung oder Aufgaben ungelöst bleiben.',
+        },
+        {
+          kind: 'example',
+          title: 'Die Führungskraft sagt: „Dafür ist dieses Jahr kein Budget da."',
+          bad: '„Ach so … okay, verstehe ich. Dann versuchen wir es halt nächstes Jahr wieder."',
+          good: '„Danke für die Offenheit. Gilt das für das Grundgehalt oder generell? Ich frage, weil es mir um eine Anerkennung meiner neuen Rolle geht. Wenn das Grundgehalt in diesem Jahr nicht geht – wäre eine Einmalzahlung für das Portalprojekt möglich? Und wann plant ihr das Budget für das nächste Jahr? Dann würde ich gern vorher konkret mit dir festlegen, wie es weitergeht."',
+          note: 'Die erste Antwort nimmt den Einwand als Endergebnis. Die zweite folgt dem Dreischritt: anerkennen („Danke für die Offenheit"), nachfragen (Grundgehalt oder generell?), Lösung anbieten (Einmalzahlung, Platz im nächsten Budget).',
+        },
+        {
+          kind: 'example',
+          title:
+            'Die Führungskraft sagt: „Wenn Sie die Teamleitung erst mal ein Jahr gut machen, reden wir."',
+          bad: '„Ein ganzes Jahr? Ich mache den Job doch schon seit drei Monaten. Das ist doch nur eine Ausrede, um nichts zahlen zu müssen."',
+          good: '„Das ist ein fairer Gedanke – ich will mich gern beweisen. Lass uns das konkret machen: Welche zwei, drei Ziele müsste ich erreichen, damit du sagst ‚Das passt‘? Wenn ich die erreiche – könnten wir dann jetzt schon festhalten, dass mein Gehalt zum 1. Juli auf 70.000 Euro steigt? Und nach sechs Monaten setzen wir uns zu einer Zwischenbilanz zusammen."',
+          note: 'Der Vorwurf „Ausrede" zwingt die Führungskraft, ihre Bedingung zu verteidigen. Die zweite Antwort nimmt die Bedingung an und macht sie verbindlich: Ziele, Datum, Betrag. Aus „dann reden wir" wird eine Vereinbarung, auf die du dich später berufen kannst.',
+        },
+        {
+          kind: 'example',
+          title: 'Die Führungskraft sagt: „Andere im Team bekommen auch nicht mehr."',
+          bad: '„Thomas hat letztes Jahr aber mehr bekommen, und der macht weniger als ich."',
+          good: '„Ich verstehe, dass du das ganze Team im Blick haben musst. Ich möchte gar nicht über andere sprechen, sondern über meine Rolle: Seit März leite ich die Workshops und die technische Führung im Portalprojekt. Was würde dir helfen, das vor dem Team zu vertreten? Dann können wir gemeinsam überlegen, wie das für dich tragbar ist."',
+          note: 'Hinter dem Einwand steckt meist die Sorge vor einem Präzedenzfall und Unruhe im Team. Der Kollegenvergleich bestätigt diese Sorge und macht aus der Verhandlung eine Gerechtigkeitsdebatte. Die bessere Antwort erkennt die Sorge an, bleibt bei deiner Rolle und fragt, was die Führungskraft braucht.',
         },
         {
           kind: 'phrases',
@@ -1212,21 +1322,6 @@ export const salaryNegotiation: Module = {
             'Bei „Wenn Sie erst X erreichen": Kriterien, Termin und Gehalt konkret und schriftlich vereinbaren.',
             'Externe Angebote nur einsetzen, wenn sie echt sind und du bereit bist zu gehen – nie als Bluff.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Die Führungskraft sagt: „Dafür ist dieses Jahr kein Budget da."',
-          bad: '„Ach so … okay, verstehe ich. Dann versuchen wir es halt nächstes Jahr wieder."',
-          good: '„Danke für die Offenheit. Gilt das für das Grundgehalt oder generell? Ich frage, weil es mir um eine Anerkennung meiner neuen Rolle geht. Wenn das Grundgehalt in diesem Jahr nicht geht – wäre eine Einmalzahlung für das Portalprojekt möglich? Und wann plant ihr das Budget für das nächste Jahr? Dann würde ich gern vorher konkret mit dir festlegen, wie es weitergeht."',
-          note: 'Die erste Antwort nimmt den Einwand als Endergebnis. Die zweite folgt dem Dreischritt: anerkennen („Danke für die Offenheit"), nachfragen (Grundgehalt oder generell?), Lösung anbieten (Einmalzahlung, Platz im nächsten Budget).',
-        },
-        {
-          kind: 'example',
-          title:
-            'Die Führungskraft sagt: „Wenn Sie die Teamleitung erst mal ein Jahr gut machen, reden wir."',
-          bad: '„Ein ganzes Jahr? Ich mache den Job doch schon seit drei Monaten. Das ist doch nur eine Ausrede, um nichts zahlen zu müssen."',
-          good: '„Das ist ein fairer Gedanke – ich will mich gern beweisen. Lass uns das konkret machen: Welche zwei, drei Ziele müsste ich erreichen, damit du sagst ‚Das passt‘? Wenn ich die erreiche – könnten wir dann jetzt schon festhalten, dass mein Gehalt zum 1. Juli auf 70.000 Euro steigt? Und nach sechs Monaten setzen wir uns zu einer Zwischenbilanz zusammen."',
-          note: 'Der Vorwurf „Ausrede" zwingt die Führungskraft, ihre Bedingung zu verteidigen. Die zweite Antwort nimmt die Bedingung an und macht sie verbindlich: Ziele, Datum, Betrag. Aus „dann reden wir" wird eine Vereinbarung, auf die du dich später berufen kannst.',
         },
       ],
       exercises: [
@@ -1477,6 +1572,27 @@ export const salaryNegotiation: Module = {
           ],
         },
         {
+          kind: 'example',
+          title: 'Die Follow-up-Mail nach dem Gespräch',
+          bad: 'Betreff: Gespräch\n\nHi Markus,\n\ndanke nochmal für vorhin! Ich gehe dann davon aus, dass das mit der Erhöhung klargeht, wie besprochen. Ach so, und wegen dem Homeoffice-Tag und der Zertifizierung hatten wir ja auch gesprochen, das wäre auch super.\n\nLG Jana',
+          good: 'Betreff: Zusammenfassung unseres Gesprächs vom 12.11.\n\nHallo Markus,\n\nvielen Dank für das offene Gespräch heute. Ich fasse kurz zusammen, was wir vereinbart haben:\n\n• Mein Jahresgehalt steigt zum 1. Januar auf 70.000 € brutto.\n• Die Kosten für die Mendix-Advanced-Zertifizierung im ersten Quartal übernimmt das Unternehmen.\n• Du stimmst die Erhöhung bis Ende November mit HR ab.\n• Im Juni setzen wir uns zu einer Zwischenbilanz zur Teamleitung zusammen – ich schicke dir dafür eine Einladung.\n\nGib mir gern kurz Bescheid, ob das so passt oder ich etwas anders verstanden habe.\n\nViele Grüße\nJana',
+          note: 'In der ersten Mail steht weder Betrag noch Datum, dafür zwei Wünsche, bei denen offenbleibt, ob sie vereinbart sind. Die zweite kann Markus mit einem Wort bestätigen oder an HR weiterleiten: Jeder Punkt hat einen Betrag, einen Termin oder eine Zuständigkeit.',
+        },
+        {
+          kind: 'example',
+          title: 'Reaktion auf ein klares Nein',
+          bad: '„Okay. Dann weiß ich ja Bescheid, was meine Arbeit hier wert ist. Ich denke, dann muss ich mir mal überlegen, ob ich hier noch richtig bin."',
+          good: '„Das enttäuscht mich, ehrlich gesagt – ich hatte mir mehr erhofft. Mir ist aber wichtig, dass wir eine Perspektive haben: Was müsste aus deiner Sicht passieren, damit du meinem Vorschlag zustimmen kannst? … Gut. Dann lass uns diese zwei Ziele festhalten und uns im Mai noch einmal zusammensetzen. Ich schicke dir eine kurze Zusammenfassung."',
+          note: 'Die erste Reaktion ist eine verdeckte Drohung und beendet das Gespräch. Die zweite benennt die Enttäuschung in einem Satz und fragt dann nach den Bedingungen für ein Ja. Am Ende stehen zwei Ziele und ein Termin: ein „Noch nicht" statt eines Neins.',
+        },
+        {
+          kind: 'example',
+          title: 'Die Führungskraft sagt zum Schluss: „Ich kläre das mit HR und melde mich."',
+          bad: '„Okay, dann warte ich mal ab. Meld dich einfach, wenn du etwas weißt."',
+          good: '„Danke. Damit wir beide dasselbe mitnehmen: Du klärst die Erhöhung auf 70.000 Euro mit HR. Bis wann hast du eine Rückmeldung? Dann trage ich uns für diesen Tag einen kurzen Termin ein und schicke dir heute noch eine Zusammenfassung."',
+          note: 'Eine Vertagung ohne Frist verschwindet im Tagesgeschäft, und du bist auf das Gedächtnis deiner Führungskraft angewiesen. Die zweite Antwort hält Zuständigkeit, Frist und Folgetermin fest, ohne zu drängeln: Sie fragt nur, bis wann.',
+        },
+        {
           kind: 'phrases',
           title: 'Sätze zum Mitnehmen',
           items: [
@@ -1528,20 +1644,6 @@ export const salaryNegotiation: Module = {
             'Bei einem Nein: Enttäuschung ruhig benennen, dann fragen „Was müsste passieren?" – Kriterien, Termin, Zahl.',
             'Wiederholtes Nein trotz erfüllter Kriterien ist eine Information: dann die eigene BATNA ernsthaft prüfen.',
           ],
-        },
-        {
-          kind: 'example',
-          title: 'Die Follow-up-Mail nach dem Gespräch',
-          bad: 'Betreff: Gespräch\n\nHi Markus,\n\ndanke nochmal für vorhin! Ich gehe dann davon aus, dass das mit der Erhöhung klargeht, wie besprochen. Ach so, und wegen dem Homeoffice-Tag und der Zertifizierung hatten wir ja auch gesprochen, das wäre auch super.\n\nLG Jana',
-          good: 'Betreff: Zusammenfassung unseres Gesprächs vom 12.11.\n\nHallo Markus,\n\nvielen Dank für das offene Gespräch heute. Ich fasse kurz zusammen, was wir vereinbart haben:\n\n• Mein Jahresgehalt steigt zum 1. Januar auf 70.000 € brutto.\n• Die Kosten für die Mendix-Advanced-Zertifizierung im ersten Quartal übernimmt das Unternehmen.\n• Du stimmst die Erhöhung bis Ende November mit HR ab.\n• Im Juni setzen wir uns zu einer Zwischenbilanz zur Teamleitung zusammen – ich schicke dir dafür eine Einladung.\n\nGib mir gern kurz Bescheid, ob das so passt oder ich etwas anders verstanden habe.\n\nViele Grüße\nJana',
-          note: 'In der ersten Mail steht weder Betrag noch Datum, dafür zwei Wünsche, bei denen offenbleibt, ob sie vereinbart sind. Die zweite kann Markus mit einem Wort bestätigen oder an HR weiterleiten: Jeder Punkt hat einen Betrag, einen Termin oder eine Zuständigkeit.',
-        },
-        {
-          kind: 'example',
-          title: 'Reaktion auf ein klares Nein',
-          bad: '„Okay. Dann weiß ich ja Bescheid, was meine Arbeit hier wert ist. Ich denke, dann muss ich mir mal überlegen, ob ich hier noch richtig bin."',
-          good: '„Das enttäuscht mich, ehrlich gesagt – ich hatte mir mehr erhofft. Mir ist aber wichtig, dass wir eine Perspektive haben: Was müsste aus deiner Sicht passieren, damit du meinem Vorschlag zustimmen kannst? … Gut. Dann lass uns diese zwei Ziele festhalten und uns im Mai noch einmal zusammensetzen. Ich schicke dir eine kurze Zusammenfassung."',
-          note: 'Die erste Reaktion ist eine verdeckte Drohung und beendet das Gespräch. Die zweite benennt die Enttäuschung in einem Satz und fragt dann nach den Bedingungen für ein Ja. Am Ende stehen zwei Ziele und ein Termin: ein „Noch nicht" statt eines Neins.',
         },
       ],
       exercises: [
@@ -1675,6 +1777,21 @@ export const salaryNegotiation: Module = {
           ],
         },
         {
+          kind: 'freetext',
+          id: 'salary-follow-up-f1',
+          task: 'Dein Gespräch ist mit einem Teilergebnis zu Ende gegangen: Das Gehalt steigt ab April von 64.000 auf 67.000 Euro, über weitere 3.000 Euro wird im Oktober gesprochen, wenn du die Teamleitung erfolgreich übernommen hast (Kriterien: Team-Onboarding abgeschlossen, zwei Releases termingerecht). Die Führungskraft stimmt die Erhöhung mit HR ab. Schreibe die Follow-up-Mail.',
+          placeholder: 'Betreff: …\n\nHallo …,\n\n…',
+          sampleSolution:
+            'Betreff: Zusammenfassung unseres Gesprächs vom 5. Februar\n\nHallo Frau Becker,\n\nvielen Dank für das offene und konstruktive Gespräch heute. Ich fasse kurz zusammen, was wir vereinbart haben:\n\n• Mein Jahresgehalt steigt zum 1. April von 64.000 € auf 67.000 € brutto.\n• Sie stimmen die Erhöhung mit HR ab.\n• Im Oktober sprechen wir über eine weitere Anpassung auf 70.000 € brutto, wenn ich die Teamleitung erfolgreich übernommen habe.\n• Kriterien dafür: Onboarding des Teams abgeschlossen, zwei Releases termingerecht ausgeliefert.\n• Für den Oktobertermin schicke ich Ihnen eine Einladung.\n\nGeben Sie mir gern kurz Bescheid, ob das so passt oder ob ich etwas anders verstanden habe.\n\nViele Grüße\nTobias Neumann',
+          checklist: [
+            'Der Betreff verweist eindeutig auf das Gespräch und sein Datum.',
+            'Beträge sind als Bruttojahresgehalt mit Datum genannt.',
+            'Die Kriterien für die zweite Stufe sind konkret und messbar festgehalten.',
+            'Zuständigkeiten und nächste Schritte (HR-Abstimmung, Einladung für Oktober) sind klar.',
+            'Die Mail endet mit der Bitte um Bestätigung und enthält keine neuen Forderungen.',
+          ],
+        },
+        {
           kind: 'scenario',
           id: 'salary-follow-up-s2',
           situation:
@@ -1698,21 +1815,6 @@ export const salaryNegotiation: Module = {
               feedback:
                 'Eine unbestätigte Zusammenfassung ist nur deine Sicht. Die Nachfrage kostet eine Minute und klärt, ob Kriterien und Zahl bei ihr genauso angekommen sind. Ihr „Passt so" hältst du mit einer kurzen Antwort auf deine eigene Mail fest.',
             },
-          ],
-        },
-        {
-          kind: 'freetext',
-          id: 'salary-follow-up-f1',
-          task: 'Dein Gespräch ist mit einem Teilergebnis zu Ende gegangen: Das Gehalt steigt ab April von 64.000 auf 67.000 Euro, über weitere 3.000 Euro wird im Oktober gesprochen, wenn du die Teamleitung erfolgreich übernommen hast (Kriterien: Team-Onboarding abgeschlossen, zwei Releases termingerecht). Die Führungskraft stimmt die Erhöhung mit HR ab. Schreibe die Follow-up-Mail.',
-          placeholder: 'Betreff: …\n\nHallo …,\n\n…',
-          sampleSolution:
-            'Betreff: Zusammenfassung unseres Gesprächs vom 5. Februar\n\nHallo Frau Becker,\n\nvielen Dank für das offene und konstruktive Gespräch heute. Ich fasse kurz zusammen, was wir vereinbart haben:\n\n• Mein Jahresgehalt steigt zum 1. April von 64.000 € auf 67.000 € brutto.\n• Sie stimmen die Erhöhung mit HR ab.\n• Im Oktober sprechen wir über eine weitere Anpassung auf 70.000 € brutto, wenn ich die Teamleitung erfolgreich übernommen habe.\n• Kriterien dafür: Onboarding des Teams abgeschlossen, zwei Releases termingerecht ausgeliefert.\n• Für den Oktobertermin schicke ich Ihnen eine Einladung.\n\nGeben Sie mir gern kurz Bescheid, ob das so passt oder ob ich etwas anders verstanden habe.\n\nViele Grüße\nTobias Neumann',
-          checklist: [
-            'Der Betreff verweist eindeutig auf das Gespräch und sein Datum.',
-            'Beträge sind als Bruttojahresgehalt mit Datum genannt.',
-            'Die Kriterien für die zweite Stufe sind konkret und messbar festgehalten.',
-            'Zuständigkeiten und nächste Schritte (HR-Abstimmung, Einladung für Oktober) sind klar.',
-            'Die Mail endet mit der Bitte um Bestätigung und enthält keine neuen Forderungen.',
           ],
         },
         {
