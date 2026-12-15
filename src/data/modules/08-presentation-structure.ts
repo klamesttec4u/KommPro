@@ -538,6 +538,30 @@ export const presentationStructure: Module = {
           body: 'Im Projektalltag hast du selten Zeit für einen Krimi, aber manchmal eine Empfehlung, die jemandem im Raum wehtut. Dafür beschreibt Minto eine kurze Einleitung vor der Spitze: die Situation (was alle im Raum wissen und unterschreiben), die Komplikation (was sich geändert hat oder nicht mehr funktioniert) und die Frage, die sich daraus ergibt. Dann folgt die Antwort, also deine Kernbotschaft. Das sind drei, vier Sätze, keine zehn Folien. Sie holen das Publikum bei etwas ab, dem es zustimmt, bevor die unbequeme Antwort kommt.',
         },
         {
+          kind: 'flow',
+          title: 'Der Vorlauf vor der Spitze: von der Lage zur Antwort',
+          steps: [
+            {
+              label: 'Situation',
+              text: 'Was alle im Raum wissen und unterschreiben.',
+            },
+            {
+              label: 'Komplikation',
+              text: 'Was sich geändert hat oder nicht mehr funktioniert.',
+            },
+            {
+              label: 'Frage',
+              text: 'Die Frage, die sich daraus ergibt.',
+            },
+            {
+              label: 'Antwort',
+              text: 'Deine Kernbotschaft, die Spitze der Pyramide.',
+            },
+          ],
+          caption:
+            'Die ersten drei Schritte sind je ein Satz. Die Antwort fällt trotzdem in der ersten Minute, und danach geht es mit den Gründen weiter wie in jeder Pyramide.',
+        },
+        {
           kind: 'example',
           title: 'Unbequeme Empfehlung im Jour fixe: den Eigenbau stoppen',
           bad: '„Wir empfehlen, die Eigenentwicklung der Tourenplanung zu stoppen."',

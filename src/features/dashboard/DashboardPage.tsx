@@ -22,7 +22,8 @@ import { lessonReadingMinutes } from '@/lib/readingTime'
 import type { Module, ModuleCategory } from '@/types/content'
 
 const trackSummaries: Record<ModuleCategory, string> = {
-  communication: 'Gespräche führen, Feedback geben, Meetings leiten, verhandeln.',
+  communication:
+    'Gespräche führen, Feedback geben, Meetings leiten, verhandeln – mit der passenden Haltung.',
   presentation: 'Vom Ziel zur Struktur, von der Geschichte zum Auftritt.',
   consulting: 'Gezielte Vorbereitung auf das Qualifizierungsgespräch.',
 }

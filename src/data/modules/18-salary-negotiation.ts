@@ -79,6 +79,29 @@ export const salaryNegotiation: Module = {
           body: 'Bitte um einen eigenen Termin – nicht im Jour fixe zwischen zwei Projektpunkten. Am besten schriftlich, per Mail oder als Kalendereinladung mit kurzer Nachricht. Die Mail hat genau eine Aufgabe: Deine Führungskraft soll wissen, worum es geht, damit sie sich vorbereiten kann (zum Beispiel Budgetrahmen klären, mit HR sprechen). Wer den Anlass verschweigt („Hast du mal 30 Minuten?"), erzeugt Rätselraten oder Sorge – und die Führungskraft sitzt unvorbereitet im Gespräch und kann nur vertagen.\n\nVier Bausteine reichen: (1) Anlass klar benennen – „meine Gehaltsentwicklung" oder „meine Vergütung". (2) Einen kurzen positiven Rahmen setzen – du sprichst als jemand, der gern hier arbeitet und mehr Verantwortung übernommen hat. (3) Zeitrahmen und Form vorschlagen – 30 bis 45 Minuten, persönlich oder per Video, nicht zwischen zwei Terminen. (4) Kein konkreter Betrag, keine Argumente, keine Drohung. Die Zahl und die Begründung gehören ins Gespräch, wo du sie erläutern und auf Rückfragen reagieren kannst. In der Mail würde eine Zahl nur einen Anker setzen, gegen den sich die Führungskraft vorab innerlich positioniert.\n\nDer Betreff ist nüchtern und eindeutig: „Termin: Gespräch zu meiner Gehaltsentwicklung". Keine Floskeln wie „Kurze Frage" und kein Drama wie „Dringend – Zukunft im Unternehmen".',
         },
         {
+          kind: 'spectrum',
+          title: 'Wie viel gehört in die Termin-Mail?',
+          lowPole: 'zu wenig',
+          highPole: 'zu viel',
+          zones: [
+            {
+              label: 'Anlass verschwiegen',
+              text: '„Hast du mal 30 Minuten?" Die Führungskraft rätselt und kommt unvorbereitet.',
+            },
+            {
+              label: 'Anlass, Rahmen, Terminvorschlag',
+              text: 'Sie weiß, worum es geht, und kann Budget und HR vorab klären.',
+              highlight: true,
+            },
+            {
+              label: 'Zahl, Argumente, Drohung',
+              text: 'Sie legt sich innerlich fest, bevor du etwas erläutern konntest.',
+            },
+          ],
+          caption:
+            'Die Mail soll das Gespräch ermöglichen, nicht vorwegnehmen: klar im Anlass, offen in der Zahl.',
+        },
+        {
           kind: 'example',
           title: 'Die Mail um einen Termin',
           bad: 'Betreff: Kurze Frage\n\nHi Markus,\n\nhast du die Tage mal ein paar Minuten? Muss was mit dir besprechen, ist mir echt wichtig. Ehrlich gesagt bin ich mit meinem Gehalt schon länger nicht mehr zufrieden, andere Firmen zahlen für meinen Job locker 10.000 € mehr. Ich hätte gern 72.000 €, sonst muss ich mir überlegen, wie es weitergeht.\n\nLG',
@@ -338,6 +361,34 @@ export const salaryNegotiation: Module = {
           body: 'Im Gehaltsgespräch gewinnt selten, wer am geschicktesten redet – sondern wer am besten vorbereitet ist. Deine Führungskraft muss deine Erhöhung oft gegenüber der nächsten Ebene oder HR begründen. Je besser deine Argumente, desto leichter machst du ihr diese Aufgabe: Du lieferst ihr die Munition, mit der sie für dich kämpfen kann.\n\nDie Vorbereitung hat vier Teile: deinen Marktwert kennen, deine Leistungsbilanz belegen, drei Zahlen festlegen – und dir überlegen, was du tust, wenn es kein Ja gibt.',
         },
         {
+          kind: 'flow',
+          title: 'Die Vorbereitung in vier Teilen',
+          steps: [
+            {
+              marker: '1',
+              label: 'Marktwert',
+              text: 'Mehrere vergleichbare Quellen ergeben eine Spanne.',
+            },
+            {
+              marker: '2',
+              label: 'Leistungsbilanz',
+              text: 'Drei bis fünf Belege mit Ergebnis, gegliedert nach SEAT.',
+            },
+            {
+              marker: '3',
+              label: 'Drei Zahlen',
+              text: 'Forderung, Ziel und Untergrenze als Bruttojahresgehalt.',
+            },
+            {
+              marker: '4',
+              label: 'Plan B',
+              text: 'Deine Alternative und ein priorisiertes Alternativpaket.',
+            },
+          ],
+          caption:
+            'Jeder Teil baut auf dem vorigen auf: Ohne Marktspanne und Belege lassen sich die drei Zahlen nicht begründen.',
+        },
+        {
           kind: 'text',
           heading: 'Teil 1: Marktwert recherchieren – objektive Kriterien statt Bauchgefühl',
           body: '„Ich finde, ich verdiene zu wenig" ist ein Gefühl. „Für meine Rolle mit fünf Jahren Erfahrung in unserer Region liegt das Marktgehalt laut drei Quellen zwischen 68.000 und 76.000 Euro" ist ein Argument. Das ist das Harvard-Prinzip der objektiven Kriterien angewandt auf dein Gehalt.\n\nGute Quellen sind Gehaltsreports und Gehaltsvergleichsportale (zum Beispiel von Jobbörsen und Bewertungsplattformen), der Entgeltatlas der Bundesagentur für Arbeit, Tarifverträge deiner Branche, Stellenanzeigen mit Gehaltsangabe für vergleichbare Rollen sowie Gespräche im Netzwerk oder mit Recruitern. Nutze mehrere Quellen und achte auf Vergleichbarkeit: gleiche Rolle, ähnliche Erfahrung, Region, Unternehmensgröße und Branche.\n\nIn Deutschland gibt es zudem einen gesetzlichen Hebel: Nach dem Entgelttransparenzgesetz können Beschäftigte in Betrieben mit mehr als 200 Mitarbeitenden Auskunft darüber verlangen, wie Kolleginnen und Kollegen des jeweils anderen Geschlechts in vergleichbarer Tätigkeit bezahlt werden (als Median). Die EU-Entgelttransparenzrichtlinie, die bis Juni 2026 in nationales Recht umzusetzen war, baut diese Rechte weiter aus. Prüfe, was in deinem Unternehmen aktuell gilt – oft hilft der Betriebsrat oder HR weiter.',
@@ -381,7 +432,7 @@ export const salaryNegotiation: Module = {
         {
           kind: 'text',
           heading: 'SEAT nach Richard McMunn – übertragen auf deine Leistungsbilanz',
-          body: 'Die SEAT-Methode kennst du aus dem Modul zur Consultant-Qualifizierung: Der Interview-Coach Richard McMunn (How2Become) lehrt sie als Gerüst für „Erzählen Sie etwas über sich" – Skills, Experience, Achievements, Type of Person. McMunn hat sie für das Vorstellungsgespräch entwickelt, nicht für die Gehaltsrunde. Sie lässt sich aber eins zu eins übertragen, denn die Aufgabe ist dieselbe: In wenigen Minuten belegen, was du kannst, was du erreicht hast – und was das Gegenüber davon hat.\n\nDer Unterschied liegt im Zeitraum und im Adressaten. Im Vorstellungsgespräch erzählst du deine Laufbahn einem Fremden. Im Gehaltsgespräch zeigst du deiner Führungskraft, was sich seit der letzten Gehaltsanpassung verändert hat. Sie kennt dich schon – deshalb zählen nicht die Aufgaben, die in deiner Stellenbeschreibung stehen, sondern das, was dazugekommen ist.\n\nS – Skills: Welche Fähigkeiten hast du dazugewonnen oder vertieft, die das Unternehmen gerade braucht?\nE – Experience: Wo hast du sie eingesetzt – neue Aufgaben, mehr Verantwortung, Zertifizierungen, Weiterbildungen?\nA – Achievements: Welcher Erfolg kam messbar heraus? Ein bis zwei Ergebnisse mit Zahl, jedes im STAR-Muster vorbereitet.\nT – Type of Person: Wie arbeitest du – und was hat das Unternehmen künftig davon? Dieser Satz ist dein Schlusspunkt und leitet direkt zur Forderung über.\n\nAuch hier gilt McMunns Warnung: Am häufigsten fehlen das messbare Achievement und der T-Abschluss. Wer nach der Bilanz einfach aufhört, lässt die Führungskraft selbst die Brücke zum Gehalt schlagen – und das tut sie selten zu deinen Gunsten.',
+          body: 'Die SEAT-Methode begegnet dir später im Modul „Qualifizierungsgespräch: IT-Consultant" noch ausführlich: Der Interview-Coach Richard McMunn (How2Become) lehrt sie als Gerüst für „Erzählen Sie etwas über sich" – Skills, Experience, Achievements, Type of Person. McMunn hat sie für das Vorstellungsgespräch entwickelt, nicht für die Gehaltsrunde. Sie lässt sich aber eins zu eins übertragen, denn die Aufgabe ist dieselbe: In wenigen Minuten belegen, was du kannst, was du erreicht hast – und was das Gegenüber davon hat.\n\nDer Unterschied liegt im Zeitraum und im Adressaten. Im Vorstellungsgespräch erzählst du deine Laufbahn einem Fremden. Im Gehaltsgespräch zeigst du deiner Führungskraft, was sich seit der letzten Gehaltsanpassung verändert hat. Sie kennt dich schon – deshalb zählen nicht die Aufgaben, die in deiner Stellenbeschreibung stehen, sondern das, was dazugekommen ist.\n\nS – Skills: Welche Fähigkeiten hast du dazugewonnen oder vertieft, die das Unternehmen gerade braucht?\nE – Experience: Wo hast du sie eingesetzt – neue Aufgaben, mehr Verantwortung, Zertifizierungen, Weiterbildungen?\nA – Achievements: Welcher Erfolg kam messbar heraus? Ein bis zwei Ergebnisse mit Zahl, jedes im STAR-Muster vorbereitet.\nT – Type of Person: Wie arbeitest du – und was hat das Unternehmen künftig davon? Dieser Satz ist dein Schlusspunkt und leitet direkt zur Forderung über.\n\nAuch hier gilt McMunns Warnung: Am häufigsten fehlen das messbare Achievement und der T-Abschluss. Wer nach der Bilanz einfach aufhört, lässt die Führungskraft selbst die Brücke zum Gehalt schlagen – und das tut sie selten zu deinen Gunsten.',
         },
         {
           kind: 'table',
@@ -429,6 +480,31 @@ export const salaryNegotiation: Module = {
           kind: 'text',
           heading: 'Teil 4: Plan B und Alternativpaket',
           body: 'Was tust du, wenn deine Führungskraft kein oder nur ein kleines Plus anbieten kann? Wer darauf keine Antwort hat, nimmt entweder enttäuscht alles an oder reagiert verletzt. Das Konzept dahinter kennst du aus dem Modul Verhandeln: die BATNA, deine beste Alternative. Intern kann das bedeuten: ein Termin in sechs Monaten mit klaren Kriterien. Extern: ein anderes Jobangebot – aber nur, wenn es real ist und du es auch annehmen würdest.\n\nLege dir außerdem ein Alternativpaket zurecht. Wenn das Grundgehalt gedeckelt ist, gibt es oft Spielraum bei anderen Bausteinen: Einmalzahlung oder Bonus, Weiterbildung oder Zertifizierung, betriebliche Altersvorsorge, Jobrad oder Jobticket, zusätzliche Urlaubstage, mobiles Arbeiten, ein neuer Titel oder eine neue Rolle – und ein fester Termin für die nächste Gehaltsüberprüfung. Priorisiere vorher: Was ist dir davon wirklich etwas wert?',
+        },
+        {
+          kind: 'circles',
+          title: 'Das Alternativpaket: Bausteine rund um das Grundgehalt',
+          rings: [
+            {
+              label: 'Grundgehalt',
+              items: ['oft gedeckelt'],
+            },
+            {
+              label: 'Weitere Bausteine',
+              items: [
+                'Einmalzahlung oder Bonus',
+                'Weiterbildung, Zertifizierung',
+                'Altersvorsorge',
+                'Jobrad oder Jobticket',
+                'Urlaubstage',
+                'mobiles Arbeiten',
+                'Titel oder Rolle',
+                'Überprüfungstermin',
+              ],
+            },
+          ],
+          caption:
+            'Ist der Kern gedeckelt, bleibt oft Spielraum im äußeren Ring. Lege vorher fest, welche Bausteine dir wirklich etwas wert sind.',
         },
         {
           kind: 'example',
@@ -767,12 +843,35 @@ export const salaryNegotiation: Module = {
         {
           kind: 'text',
           heading: 'Richards Regeln – übertragen auf die Leistungsbilanz im Gespräch',
-          body: 'Gliedere deine Bilanz nach SEAT, so wie du sie in der Vorbereitung aufgeschrieben hast. Die Regeln, die Richard McMunn für die Selbstvorstellung im Vorstellungsgespräch mitgibt, passen fast unverändert auch hierher:\n\n1. Maßschneidern statt Standardtext: Richte Skills und Achievements an dem aus, was deiner Führungskraft und der Abteilung gerade wichtig ist – Teamziele, aktuelle Projekte, Engpässe. Ein Erfolg, der ihr Problem löst, wiegt schwerer als drei, die sie nicht interessieren.\n2. Kurz bleiben: Die Bilanz dauert rund zwei Minuten. Danach gibst du den Ball zurück („Wie hast du das erlebt?").\n3. Keine Stellenbeschreibung vortragen: „Ich kümmere mich ja um die Entwicklung, die Tickets und die Abstimmung" beschreibt deinen Job, nicht deinen Mehrwert. Und unbelegte Adjektive wie „zuverlässig" oder „engagiert" bringen – wie im Vorstellungsgespräch – keine Punkte.\n4. Keine Firmengeschichte: „Als ich vor sechs Jahren angefangen habe …" versteckt die relevanten Punkte in der Chronologie. Es zählt der Zeitraum seit der letzten Gehaltsanpassung.\n5. Privates bleibt draußen: Miete, Hausbau, Familie sind kein Teil der Bilanz.\n6. Mit dem Nutzen enden: Der T-Satz sagt, was das Unternehmen künftig von dir hat – und leitet direkt zu deiner Forderung über.\n7. Laut üben: Sprich Bilanz und Forderung mehrmals laut, am besten mit der Aufnahme-Funktion im Trainingsbereich. Was du nie laut gesagt hast, klingt im Gespräch holprig – und gerade bei der Zahl hört man jedes Zögern.\n\nDazu kommt ein Grundsatz, den McMunn in seinem Tutorial zur Gehaltsfrage betont: Eine Gehaltsverhandlung muss für beide Seiten ein Gewinn sein – der Arbeitgeber rechnet genauso wie du. Übertragen heißt das: Stell deine Forderung nicht als Ausgleich für erlittene Mühen dar, sondern als Gegenwert für das, was das Unternehmen bekommt und künftig bekommen wird.',
+          body: 'Gliedere deine Bilanz nach SEAT, so wie du sie in der Vorbereitung aufgeschrieben hast. Die Regeln, die Richard McMunn für die Selbstvorstellung im Vorstellungsgespräch mitgibt, passen fast unverändert auch hierher:\n\n1. Maßschneidern statt Standardtext: Richte Skills und Achievements an dem aus, was deiner Führungskraft und der Abteilung gerade wichtig ist – Teamziele, aktuelle Projekte, Engpässe. Ein Erfolg, der ihr Problem löst, wiegt schwerer als drei, die sie nicht interessieren.\n2. Kurz bleiben: Die Bilanz dauert rund zwei Minuten. Danach gibst du den Ball zurück („Wie hast du das erlebt?").\n3. Keine Stellenbeschreibung vortragen: „Ich kümmere mich ja um die Entwicklung, die Tickets und die Abstimmung" beschreibt deinen Job, nicht deinen Mehrwert. Und unbelegte Adjektive wie „zuverlässig" oder „engagiert" bringen – wie im Vorstellungsgespräch – keine Punkte.\n4. Keine Firmengeschichte: „Als ich vor sechs Jahren angefangen habe …" versteckt die relevanten Punkte in der Chronologie. Es zählt der Zeitraum seit der letzten Gehaltsanpassung.\n5. Privates bleibt draußen: Miete, Hausbau, Familie sind kein Teil der Bilanz.\n6. Mit dem Nutzen enden: Der T-Satz sagt, was das Unternehmen künftig von dir hat – und leitet direkt zu deiner Forderung über.\n7. Laut üben: Sprich Bilanz und Forderung mehrmals laut, am besten mit der Aufnahme-Funktion im Trainingscenter. Was du nie laut gesagt hast, klingt im Gespräch holprig – und gerade bei der Zahl hört man jedes Zögern.\n\nDazu kommt ein Grundsatz, den McMunn in seinem Tutorial zur Gehaltsfrage betont: Eine Gehaltsverhandlung muss für beide Seiten ein Gewinn sein – der Arbeitgeber rechnet genauso wie du. Übertragen heißt das: Stell deine Forderung nicht als Ausgleich für erlittene Mühen dar, sondern als Gegenwert für das, was das Unternehmen bekommt und künftig bekommen wird.',
         },
         {
           kind: 'text',
           heading: 'Phase 3: Die Forderung – konkret, begründet, und dann schweigen',
           body: 'Jetzt nennst du deine Forderung. Drei Regeln dafür. Erstens: eine konkrete Zahl, als Bruttojahresgehalt. Nicht „etwas mehr", nicht „zehn bis fünfzehn Prozent". Wer eine Spanne nennt, hört von der Gegenseite fast immer nur den unteren Wert. Eine Zahl wie 73.500 statt 75.000 Euro wirkt zudem durchdacht; Verhandlungsstudien deuten darauf hin, dass präzise Anker zu kleineren Gegenangeboten führen als runde.\n\nZweitens: Die Begründung kommt mit. Ein Satz verknüpft deine Zahl mit Leistung und Markt: „Auf Basis meiner neuen Aufgaben und der Marktdaten für vergleichbare Rollen halte ich 73.500 Euro für angemessen."\n\nDrittens – und das ist das Schwierigste: Nach der Zahl schweigst du. Die Pause fühlt sich lang an, ist aber ganz normal: Deine Führungskraft denkt nach. Wer jetzt weiterredet, verhandelt gegen sich selbst („… also, es könnten auch 70.000 sein, wenn das zu viel ist …") und gibt Spielraum her, ohne dass die Gegenseite überhaupt etwas gesagt hat. Atme, halte Blickkontakt, warte.',
+        },
+        {
+          kind: 'spectrum',
+          title: 'Wie konkret du deine Forderung nennst',
+          lowPole: 'vage',
+          highPole: 'konkret',
+          zones: [
+            {
+              label: '„Etwas mehr"',
+              text: 'Ohne eigene Zahl wird das erste Angebot der Führungskraft zum Maßstab.',
+            },
+            {
+              label: 'Eine Spanne',
+              text: '„Zehn bis fünfzehn Prozent": Die Gegenseite hört fast immer nur den unteren Wert.',
+            },
+            {
+              label: 'Eine Zahl mit Begründung',
+              text: '„73.500 Euro brutto im Jahr", verknüpft mit Leistung und Markt. Dann Pause.',
+              highlight: true,
+            },
+          ],
+          caption:
+            'Je weiter links du bleibst, desto mehr Spielraum gibst du her, bevor die Führungskraft etwas gesagt hat.',
         },
         {
           kind: 'text',
@@ -1156,6 +1255,29 @@ export const salaryNegotiation: Module = {
         {
           kind: 'text',
           body: '„Dafür ist kein Budget da." – „Andere bekommen auch nicht mehr." – „Erst mal müssten Sie …" Fast jedes Gehaltsgespräch hat einen Moment, in dem die Führungskraft bremst. Viele hören darin ein Nein und geben auf. Dabei ist ein Einwand meist etwas anderes: eine Frage, ein Bedenken, eine Grenze, die sie selbst hat – oder schlicht ein Test, wie überzeugt du von deiner Forderung bist.\n\nDeine Aufgabe ist nicht, den Einwand wegzuargumentieren, sondern ihn zu verstehen – und dann einen Weg zu finden, der für beide funktioniert.',
+        },
+        {
+          kind: 'iceberg',
+          title: 'Der Einwand und was dahinterstecken kann',
+          above: {
+            label: 'Was du hörst',
+            items: [
+              '„Dafür ist kein Budget da."',
+              '„Andere bekommen auch nicht mehr."',
+              '„Erst mal müssten Sie …"',
+            ],
+          },
+          below: {
+            label: 'Was es meist ist',
+            items: [
+              'eine Frage',
+              'ein Bedenken',
+              'eine Grenze, die die Führungskraft selbst hat',
+              'ein Test, wie überzeugt du bist',
+            ],
+          },
+          caption:
+            'Über der Wasserlinie klingt jeder Einwand wie ein Nein. Was darunter liegt, erfährst du nur durch Nachfragen.',
         },
         {
           kind: 'text',
@@ -1544,6 +1666,30 @@ export const salaryNegotiation: Module = {
           kind: 'text',
           heading: 'Wenn die Antwort Nein ist: aus „Nein" ein „Noch nicht" machen',
           body: 'Ein Nein tut weh, auch wenn man es sachlich nimmt. Du darfst Enttäuschung zeigen – ehrlich und ruhig: „Das enttäuscht mich, ehrlich gesagt." Was du vermeiden solltest: beleidigt das Gespräch beenden, Vorwürfe machen oder in den Wochen danach demonstrativ Dienst nach Vorschrift machen. Das bestätigt im Nachhinein jede Entscheidung gegen dich.\n\nStattdessen nutzt du das Nein als Information. Die wichtigste Frage: „Was müsste passieren, damit du meinem Vorschlag zustimmen kannst?" Daraus entsteht im besten Fall ein Plan: zwei, drei messbare Kriterien, ein fester Termin für die nächste Überprüfung (zum Beispiel in sechs Monaten) und, wenn möglich, die Zahl, die dann gilt. Halte auch das in einer Follow-up-Mail fest. Prüfe außerdem dein Alternativpaket: Vielleicht geht beim Grundgehalt nichts, aber bei Weiterbildung, Einmalzahlung oder Arbeitszeit.\n\nUnd dann die ehrliche Bilanz für dich selbst: Gibt es eine realistische Perspektive? Wenn auch nach erfüllten Kriterien und mehreren Anläufen nichts passiert und dein Gehalt deutlich unter dem Markt liegt, ist das eine wichtige Information. Dann ist es Zeit, deine BATNA ernsthaft zu prüfen – ohne Groll, aber mit Konsequenz.',
+        },
+        {
+          kind: 'flow',
+          title: 'Vom Nein zum „Noch nicht"',
+          steps: [
+            {
+              label: 'Enttäuschung benennen',
+              text: 'Ehrlich und ruhig, in einem Satz.',
+            },
+            {
+              label: 'Bedingung erfragen',
+              text: '„Was müsste passieren, damit du zustimmen kannst?"',
+            },
+            {
+              label: 'Plan vereinbaren',
+              text: 'Zwei, drei messbare Kriterien, ein fester Termin, wenn möglich die Zahl.',
+            },
+            {
+              label: 'Schriftlich festhalten',
+              text: 'Auch dieser Plan gehört in eine Follow-up-Mail.',
+            },
+          ],
+          caption:
+            'Bleibt es trotz erfüllter Kriterien und mehrerer Anläufe beim Nein, ist das eine Information: Dann prüfst du deine BATNA.',
         },
         {
           kind: 'table',

@@ -39,6 +39,26 @@ export const salesPsychology: Module = {
           body: 'Autorität: Menschen folgen erkennbarer Expertise. Der Trick der Profis: Autorität wird gezeigt, nicht behauptet. Statt „Ich bin Experte für Integration" sagt der Profi „Bei der letzten OData-Anbindung sind wir über drei typische Fallstricke gestolpert – die prüfe ich bei Ihnen zuerst." Die Präzision belegt die Expertise nebenbei.\n\nKonsistenz: Menschen wollen zu dem stehen, was sie gesagt und entschieden haben. Verkäufer sammeln deshalb kleine Jas: „Sehen Sie das Problem auch bei sich?" – „Wäre es wertvoll, das zu lösen?" Wer dreimal zugestimmt hat, trägt die große Entscheidung eher mit. Seriös eingesetzt heißt das: Hol dir Zwischen-Bestätigungen, statt am Ende mit einem Gesamtpaket zu überfallen.\n\nKnappheit: Was begrenzt verfügbar ist, wirkt wertvoller. Hier liegt die größte Manipulationsgefahr – künstliche Deadlines und erfundene Konkurrenzangebote zerstören Vertrauen, wenn sie auffliegen. Die seriöse Variante: echte Knappheit transparent machen. „Ich kann ab März starten, ab Mai bin ich für ein anderes Projekt angefragt" ist keine Drohung, sondern eine ehrliche Information – und sie wirkt trotzdem.',
         },
         {
+          kind: 'flow',
+          title: 'Konsistenz: kleine Jas vor der großen Entscheidung',
+          steps: [
+            {
+              label: 'Problem bestätigen lassen',
+              text: '„Sehen Sie das Problem auch bei sich?"',
+            },
+            {
+              label: 'Wert bestätigen lassen',
+              text: '„Wäre es wertvoll, das zu lösen?"',
+            },
+            {
+              label: 'Vorschlag machen',
+              text: 'Wer vorher zugestimmt hat, trägt die große Entscheidung eher mit.',
+            },
+          ],
+          caption:
+            'Seriös eingesetzt heißt das: Zwischen-Bestätigungen holen, statt am Ende mit einem Gesamtpaket zu überfallen.',
+        },
+        {
           kind: 'example',
           title: 'Lenkungsausschuss: Du empfiehlst, den Go-live um vier Wochen zu verschieben',
           bad: '„Ich gehe jetzt die 18 Folien durch, und am Ende bitte ich Sie um Zustimmung zum neuen Termin."',
@@ -456,6 +476,24 @@ export const salesPsychology: Module = {
           bad: '„Da sind Sie bei uns richtig. So etwas bauen wir mit Mendix in wenigen Wochen, inklusive Offline-Modus und Dashboard. Ich teile mal meinen Bildschirm."',
           good: '„Erzählen Sie mir bitte zuerst, wo es heute hakt. … Die Berichte kommen also erst nach Tagen im Büro an. Was heißt das für die Rechnung an Ihren Kunden? … Drei Wochen später. Über wie viele Einsätze im Monat reden wir?"',
           note: 'Die bessere Fassung zeigt noch nichts und erreicht mehr: Nach drei Fragen hat der Kunde selbst gesagt, dass ihn die späten Berichte Geld kosten. Darauf kannst du in Demo und Angebot zurückkommen.',
+        },
+        {
+          kind: 'iceberg',
+          title: 'Herr Aydins Wunsch und der Bedarf darunter',
+          above: {
+            label: 'Was der Kunde sagt',
+            items: ['„Wir brauchen eine App für unsere Serviceaufträge."'],
+          },
+          below: {
+            label: 'Was erst die Fragen zeigen',
+            items: [
+              'Techniker haben in der Halle kein Netz',
+              'Berichte kommen erst nach Tagen im Büro an',
+              'Die Rechnung geht drei Wochen später raus',
+            ],
+          },
+          caption:
+            'Eine Demo, die nur den Wunsch über der Wasserlinie bedient, trifft den Bedarf höchstens zufällig.',
         },
         {
           kind: 'text',
@@ -881,6 +919,29 @@ export const salesPsychology: Module = {
           body: 'Kein Verkäufer verlässt einen Termin ohne vereinbarten nächsten Schritt – Kandidaten tun es ständig. Dabei ist der Gesprächsabschluss deine letzte und oft am besten erinnerte Wirkungschance.\n\nDrei Elemente gehören hinein: Erstens ein ehrliches Interessensignal – wenn du das Projekt willst, sag es klar („Das Projekt reizt mich aus zwei Gründen …"); Zurückhaltung wird oft als Desinteresse gelesen, nicht als Coolness. Zweitens die Prozessfrage: „Wie geht es von Ihrer Seite weiter – was ist der nächste Schritt, und bis wann entscheiden Sie?" Das ist die höfliche Form der Abschlussfrage: Sie zeigt Verbindlichkeit und gibt dir Planbarkeit. Drittens, wenn es passt, ein konkretes Angebot als Brücke: „Wenn es hilft, skizziere ich Ihnen gern auf einer Seite, wie ich die ersten 30 Tage angehen würde." Das ist Reziprozität, Eigeninitiative und ein Vorgeschmack auf die Zusammenarbeit in einem Satz. Was du weglässt: jede Form von Hard-Closing, also Abschluss unter Druck („Ich habe noch zwei andere Angebote, Sie müssten sich diese Woche entscheiden") – was beim Autokauf schon unangenehm ist, disqualifiziert einen Berater endgültig.',
         },
         {
+          kind: 'spectrum',
+          title: 'Wie viel Nachdruck am Gesprächsende?',
+          lowPole: 'kein Abschluss',
+          highPole: 'Abschluss unter Druck',
+          zones: [
+            {
+              label: 'Verpuffen lassen',
+              text: '„Sie melden sich dann, oder?" Zurückhaltung wird als Desinteresse gelesen.',
+            },
+            {
+              label: 'Interesse und Prozessfrage',
+              text: '„Das Projekt reizt mich. Wie geht es von Ihrer Seite weiter?"',
+              highlight: true,
+            },
+            {
+              label: 'Hard-Closing',
+              text: '„Sie müssten sich diese Woche entscheiden." Disqualifiziert einen Berater.',
+            },
+          ],
+          caption:
+            'Die Mitte zeigt Verbindlichkeit ohne Druck: Du sagst, dass du das Projekt willst, und fragst nach dem nächsten Schritt.',
+        },
+        {
           kind: 'example',
           title: 'Die letzten zwei Minuten des Gesprächs',
           bad: '„Ja, dann … danke für das Gespräch. Sie melden sich dann einfach, wenn es was wird, oder? Ach so, und falls es relevant ist: Ich habe noch zwei andere Anfragen laufen, lange kann ich Ihnen den Slot nicht freihalten."',
@@ -890,7 +951,7 @@ export const salesPsychology: Module = {
         {
           kind: 'text',
           heading: 'Woran du merkst, dass du am Bedarf vorbeiverkaufst',
-          body: 'Du erkennst sie an deinem eigenen Verhalten:',
+          body: 'Vier Gewohnheiten verraten es. Du erkennst sie an deinem eigenen Verhalten:',
         },
         {
           kind: 'table',

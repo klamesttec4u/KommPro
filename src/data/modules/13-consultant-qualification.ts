@@ -26,6 +26,28 @@ export const consultantQualification: Module = {
           body: 'Typische Runde: eine Führungskraft oder Projektleitung aus dem Fachbereich, ein technischer Ansprechpartner (Architekt, Lead Developer) und manchmal jemand aus Einkauf oder HR. Jeder prüft etwas anderes: Die Projektleitung will wissen, ob du selbstständig arbeitest und mit Stakeholdern umgehen kannst. Der Techniker testet, ob deine Mendix-Erfahrung echt ist. Der Einkauf achtet auf Verfügbarkeit und Konditionen.\n\nBei einer Rolle wie deiner – Entwicklung plus Pre-Sales- und Workshop-Unterstützung – kommt eine Besonderheit dazu: Das Gespräch selbst ist deine Arbeitsprobe. Wer dich für Kundentermine und Workshops einsetzen will, beobachtet genau, wie du dich präsentierst, wie strukturiert du antwortest und wie du mit kritischen Nachfragen umgehst. Deine Kommunikation im Gespräch IST der Beleg für deine Pre-Sales-Tauglichkeit.',
         },
         {
+          kind: 'pyramid',
+          title: 'Eine Kernfrage, drei Prüfer: wer worauf achtet',
+          top: 'Kann diese Person ab Tag eins in unserem Projekt liefern?',
+          levels: ['Kernfrage', 'Prüfer', 'Prüfpunkt'],
+          branches: [
+            {
+              label: 'Projektleitung',
+              points: ['Arbeitest du selbstständig?', 'Kommst du mit Stakeholdern zurecht?'],
+            },
+            {
+              label: 'Architekt oder Lead Developer',
+              points: ['Ist deine Mendix-Erfahrung echt?'],
+            },
+            {
+              label: 'Einkauf oder HR',
+              points: ['Verfügbarkeit', 'Konditionen'],
+            },
+          ],
+          caption:
+            'Alle drei entscheiden über dieselbe Frage, aber jeder achtet auf etwas anderes.',
+        },
+        {
           kind: 'table',
           headers: ['Prüfkriterium', 'Was der Kunde wissen will', 'Dein Beleg'],
           rows: [
@@ -443,6 +465,36 @@ export const consultantQualification: Module = {
           body: 'KI-gestützte Entwicklung ist ein Differenzierungsmerkmal – wenn du sie richtig erzählst. Konkrete, glaubwürdige Einsatzfelder rund um Mendix: Code-Review und Generierung von Java Actions, komplexe XPath- und OQL-Ausdrücke, Testfall-Entwürfe, technische Dokumentation, Aufbereitung von User Stories und Workshop-Agenden. Benenne den Effekt („schneller, weniger Fehler, bessere Doku") statt nur das Tool.\n\nEntscheidend: Adressiere die unausgesprochene Sorge des Kunden, bevor er sie ausspricht. Also immer im selben Atemzug die Leitplanken nennen: Jedes KI-Ergebnis wird von dir geprüft und verantwortet, sensible Kundendaten landen nicht in beliebigen Tools, und du richtest dich nach den KI-Richtlinien des Kunden. So wird aus „Der lässt die KI arbeiten" ein „Der arbeitet moderner als andere – und hat es im Griff".',
         },
         {
+          kind: 'pyramid',
+          title: 'Die KI-Aussage: Einsatzfelder, Effekt, Leitplanken',
+          top: '„Der arbeitet moderner als andere – und hat es im Griff."',
+          levels: ['Wirkung', 'Bausteine', 'Konkret'],
+          branches: [
+            {
+              label: 'Einsatzfelder',
+              points: [
+                'Java Actions entwerfen und reviewen',
+                'XPath- und OQL-Ausdrücke',
+                'Testfälle und Dokumentation',
+              ],
+            },
+            {
+              label: 'Effekt',
+              points: ['schneller', 'weniger Fehler', 'bessere Doku'],
+            },
+            {
+              label: 'Leitplanken',
+              points: [
+                'Jedes Ergebnis von dir geprüft',
+                'Keine sensiblen Kundendaten',
+                'KI-Richtlinien des Kunden gelten',
+              ],
+            },
+          ],
+          caption:
+            'Fehlt die rechte Säule, füllt der Kunde die Lücke mit seiner Sorge. Nenne alle drei im selben Atemzug.',
+        },
+        {
           kind: 'text',
           heading: 'Typische Fehler beim Erzählen – und woran du sie bei dir erkennst',
           body: 'Wer sein Projekt kennt, erzählt es noch lange nicht gut. Die vier häufigsten Muster merkst du meist erst am Gesicht des Gegenübers, deshalb hier die Erkennungszeichen, die du schon beim Üben selbst bemerken kannst:',
@@ -821,7 +873,7 @@ export const consultantQualification: Module = {
         {
           kind: 'text',
           heading: 'Richards Regeln für die Selbstvorstellung',
-          body: 'Neben dem SEAT-Gerüst gibt Richard McMunn eine Handvoll Regeln mit, an denen die meisten Vorstellungen scheitern:\n\n1. Maßschneidern statt Standardtext: Lies die Ausschreibung, markiere die wichtigsten Anforderungen und wähle Skills und Achievement genau danach aus. Dieselbe Vorstellung für jeden Kunden ist eine schwache Vorstellung.\n2. Kurz bleiben: rund zwei Minuten, als Kurzfassung 60 Sekunden. Danach aufhören und den Ball zurückgeben.\n3. Kein Lebenslauf-Vortrag: „Das meiste steht ja in meinem Lebenslauf" plus ein paar unbelegte Adjektive wie „fleißig" und „teamfähig" bringt laut Richard null Punkte. Der Interviewer hat den Lebenslauf gelesen – er will hören, was du daraus machst.\n4. Keine Lebensgeschichte: Chronologisch von der Schule bis heute zu erzählen, versteckt die relevanten Punkte in der Masse.\n5. Privates nur am Rand: Hobbys höchstens in einem Satz und nur, wenn sie etwas über dich in der Rolle aussagen (etwa Weiterbildung oder Teamsport).\n6. Mit dem Nutzen enden: Der letzte Satz sagt, was der Kunde bekommt, wenn er dich einsetzt – das ist der T-Baustein.\n7. Laut üben: mehrmals, vor dem Spiegel, mit einer vertrauten Person oder mit der Aufnahme-Funktion im Trainingsbereich. Was du nie laut gesagt hast, klingt im Gespräch holprig.',
+          body: 'Neben dem SEAT-Gerüst gibt Richard McMunn eine Handvoll Regeln mit, an denen die meisten Vorstellungen scheitern:\n\n1. Maßschneidern statt Standardtext: Lies die Ausschreibung, markiere die wichtigsten Anforderungen und wähle Skills und Achievement genau danach aus. Dieselbe Vorstellung für jeden Kunden ist eine schwache Vorstellung.\n2. Kurz bleiben: rund zwei Minuten, als Kurzfassung 60 Sekunden. Danach aufhören und den Ball zurückgeben.\n3. Kein Lebenslauf-Vortrag: „Das meiste steht ja in meinem Lebenslauf" plus ein paar unbelegte Adjektive wie „fleißig" und „teamfähig" bringt laut Richard null Punkte. Der Interviewer hat den Lebenslauf gelesen – er will hören, was du daraus machst.\n4. Keine Lebensgeschichte: Chronologisch von der Schule bis heute zu erzählen, versteckt die relevanten Punkte in der Masse.\n5. Privates nur am Rand: Hobbys höchstens in einem Satz und nur, wenn sie etwas über dich in der Rolle aussagen (etwa Weiterbildung oder Teamsport).\n6. Mit dem Nutzen enden: Der letzte Satz sagt, was der Kunde bekommt, wenn er dich einsetzt – das ist der T-Baustein.\n7. Laut üben: mehrmals, vor dem Spiegel, mit einer vertrauten Person oder mit der Aufnahme-Funktion im Trainingscenter. Was du nie laut gesagt hast, klingt im Gespräch holprig.',
         },
         {
           kind: 'text',
@@ -870,6 +922,18 @@ export const consultantQualification: Module = {
           kind: 'text',
           heading: 'Der Deep-Dive: wenn der Architekt tiefer bohrt',
           body: 'Im Deep-Dive überzeugst du nicht mit Vollständigkeit, sondern mit Entscheidungen: „Wir standen vor der Wahl, die SAP-Anbindung über REST oder über eine Middleware zu lösen. Ich habe REST direkt gewählt, weil …, der Preis dafür war …" Wer Trade-offs benennen kann, hat das Projekt wirklich verantwortet – das lässt sich nicht vortäuschen.\n\nZwei Grenzen gehören dazu: Erstens ehrlich sagen, was du heute anders machen würdest – ein reflektiertes Learning wirkt stärker als behauptete Fehlerlosigkeit. Zweitens Vertraulichkeit wahren: Kundennamen nur nennen, wenn sie öffentlich bekannt oder freigegeben sind, Zahlen notfalls als Größenordnung („ein dreistelliger Nutzerkreis"). Diskretion ist kein Hindernis, sondern ein Qualitätssignal – der Kunde sieht daran, wie du später über IHN sprechen wirst.',
+        },
+        {
+          kind: 'flow',
+          title: 'Eine Entscheidung im Deep-Dive erzählen',
+          steps: [
+            { label: 'Die Wahl', text: 'Zwischen welchen Wegen ihr standet.' },
+            { label: 'Deine Entscheidung', text: 'Was du gewählt hast und warum.' },
+            { label: 'Der Preis', text: 'Was diese Entscheidung gekostet hat.' },
+            { label: 'Das Learning', text: 'Was du heute anders machen würdest.' },
+          ],
+          caption:
+            'Wer Alternative, Grund und Preis nennen kann, hat das Projekt verantwortet und nicht nur begleitet.',
         },
         {
           kind: 'example',
@@ -1064,7 +1128,7 @@ export const consultantQualification: Module = {
               text: 'Interna früherer Kunden gezielt teilen, wenn danach gefragt wird – schließlich zeigt das Insiderwissen und Marktkenntnis.',
               correct: false,
               explanation:
-                'Genau das ist die Falle der Wettbewerber-Frage: Wer Interna ausplaudert, disqualifiziert sich sofort. Die souveräne Antwort: Interna bleiben vertraulich – geteilt wird allgemeine Branchenerfahrung.',
+                'Genau das ist die Falle bei Fragen nach früheren Kunden oder Wettbewerbern: Wer Interna ausplaudert, disqualifiziert sich sofort. Die souveräne Antwort: Interna bleiben vertraulich – geteilt wird allgemeine Branchenerfahrung.',
             },
           ],
         },
@@ -1165,7 +1229,30 @@ export const consultantQualification: Module = {
         },
         {
           kind: 'text',
-          body: 'Die Fragen im Quali-Gespräch lassen sich vier Typen zuordnen: fachliche Fragen (Mendix-Konzepte, Architektur, Best Practices), methodische Fragen (Vorgehen, Scrum, Anforderungserhebung, Workshops), situative Fragen („Was tun Sie, wenn …?") und kritische Fragen (Lücken im Profil, Verfügbarkeit, Wechselhistorie). Wer die Typen erkennt, kann gezielt antworten: Bei fachlichen Fragen zählt Präzision, bei situativen dein Vorgehen, bei kritischen deine Souveränität.\n\nEine Grundregel für alle Typen: erst kurz und klar antworten, dann vertiefen, wenn Interesse besteht. Prüfer schätzen Kandidaten, die eine Frage in zwei Sätzen beantworten können – und misstrauen denen, die zu jeder Frage einen Monolog starten.',
+          body: 'Die Fragen im Quali-Gespräch lassen sich vier Typen zuordnen: fachliche Fragen (Mendix-Konzepte, Architektur, Best Practices), methodische Fragen (Vorgehen, Scrum, Anforderungserhebung, Workshops), situative Fragen („Was tun Sie, wenn …?") und kritische Fragen (Lücken im Profil, Verfügbarkeit, Wechselhistorie). Wer die Typen erkennt, kann gezielt antworten: Bei fachlichen Fragen zählt Präzision, bei situativen dein Vorgehen, bei kritischen deine Souveränität.\n\nEine Grundregel für alle Typen: erst kurz und klar antworten, dann vertiefen, wenn Interesse besteht. Prüfer schätzen Kandidaten, die eine Frage in zwei Sätzen beantworten können – und misstrauen denen, die zu jeder Frage einen Monolog starten. Kurz heißt dabei nicht einsilbig: Wer nur „Ja, habe ich gemacht" sagt, wirkt desinteressiert und lässt seine Erfahrung unsichtbar. Zur Kernaussage gehört ein Beleg.',
+        },
+        {
+          kind: 'spectrum',
+          title: 'Wie lang eine Antwort im Gespräch sein darf',
+          lowPole: 'wortkarg',
+          highPole: 'Monolog',
+          zones: [
+            {
+              label: 'Ein Satz ohne Beleg',
+              text: 'Wirkt desinteressiert, deine Erfahrung bleibt unsichtbar.',
+            },
+            {
+              label: 'Kurz und belegt',
+              text: 'Kernaussage in zwei Sätzen, ein Beleg, dann Tiefe anbieten.',
+              highlight: true,
+            },
+            {
+              label: 'Vortrag zu jeder Frage',
+              text: 'Der Fragende unterbricht, und für seine übrigen Fragen fehlt die Zeit.',
+            },
+          ],
+          caption:
+            'Kurz heißt nicht einsilbig: Die mittlere Zone beantwortet die Frage und überlässt dem Gegenüber, wo es tiefer geht.',
         },
         {
           kind: 'table',
@@ -1982,7 +2069,7 @@ export const consultantQualification: Module = {
         },
         {
           kind: 'text',
-          body: 'So könnte dein Qualifizierungsgespräch tatsächlich ablaufen: ein 45-minütiges Telefon-Interview für die Rolle „Consultant & Mendix-Entwickler mit Pre-Sales-Anteil", geführt von der Projektleiterin (Frau Berg) und einem Lead-Architekten (Herr Costa). Jede Frage siehst du zweimal beantwortet: links die ideale Muster-Antwort, rechts eine typische Fehler-Antwort.\n\nLies das Gespräch am besten zweimal: einmal die grüne Spur am Stück (so klingt ein starkes Gespräch) und einmal die rote (so klingen die Fehler aus den vorigen Lektionen in Aktion – Weichmacher, Monologe, Bluffen, Ich-Brille). Die Zeitangaben zeigen dir nebenbei, wie wenig Zeit pro Antwort wirklich bleibt.',
+          body: 'So könnte dein Qualifizierungsgespräch tatsächlich ablaufen: ein 45-minütiges Telefon-Interview für die Rolle „Consultant & Mendix-Entwickler mit Pre-Sales-Anteil", geführt von der Projektleiterin (Frau Berg) und einem Lead-Architekten (Herr Costa). Jede Frage siehst du zweimal beantwortet: links die ideale Muster-Antwort, rechts eine typische Fehler-Antwort.\n\nLies das Gespräch am besten zweimal: einmal die grüne Spur am Stück (so klingt ein starkes Gespräch) und einmal die rote (so klingen die typischen Fehler aus der Tabelle unten in Aktion – Monologe, Weichmacher, Bluffen, Ich-Brille). Die Zeitangaben zeigen dir nebenbei, wie wenig Zeit pro Antwort wirklich bleibt.',
         },
         {
           kind: 'flow',

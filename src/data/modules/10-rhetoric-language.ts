@@ -27,6 +27,29 @@ export const rhetoricLanguage: Module = {
           body: 'Die Dreierfigur (Trikolon) ist das vielleicht stärkste Mittel: Drei Elemente wirken vollständig, rhythmisch und merkfähig – „schneller, einfacher, günstiger". Zwei wirken unfertig, vier überladen. Deshalb funktionieren Aufzählungen in Dreierpacks so gut. Baue sie aus drei gleich gebauten Gliedern und stelle das wichtigste ans Ende.\n\nDie rhetorische Frage aktiviert das Publikum, ohne eine Antwort zu verlangen: „Wollen wir wirklich weitere zwei Jahre auf diese Lösung warten?" Der Zuhörer antwortet innerlich – und ist damit beteiligt statt berieselt. Die Anapher, die Wiederholung desselben Satzanfangs, erzeugt Rhythmus und Nachdruck: „Wir haben das Budget. Wir haben das Team. Wir haben den Plan."\n\nDie Metapher übersetzt Abstraktes in Bilder: „Unser Datenbestand ist ein Rohdiamant – wertvoll, aber ungeschliffen." Bilder bleiben hängen, wo Fachbegriffe verpuffen. Der Kontrast schließlich stellt zwei Pole gegeneinander und schärft so die Botschaft: „Es geht nicht darum, mehr zu arbeiten – sondern am Richtigen." Das Muster dahinter ist fast immer „nicht X, sondern Y".',
         },
         {
+          kind: 'spectrum',
+          title: 'Warum gerade drei? Die Dreierfigur zwischen unfertig und überladen',
+          lowPole: 'weniger Glieder',
+          highPole: 'mehr Glieder',
+          zones: [
+            {
+              label: 'Zwei Glieder',
+              text: 'Die Aufzählung wirkt unfertig.',
+            },
+            {
+              label: 'Drei Glieder',
+              text: '„Schneller, einfacher, günstiger": vollständig, rhythmisch, merkfähig.',
+              highlight: true,
+            },
+            {
+              label: 'Vier Glieder',
+              text: 'Die Aufzählung wirkt überladen.',
+            },
+          ],
+          caption:
+            'Hast du nur zwei belegbare Punkte, hilft kein Füllglied. Dann ist der Kontrast das passende Mittel.',
+        },
+        {
           kind: 'table',
           headers: ['Mittel', 'Wirkung', 'Business-Beispiel'],
           rows: [
@@ -213,7 +236,7 @@ export const rhetoricLanguage: Module = {
               text: 'Drei Elemente wirken vollständig und rhythmisch – zwei wirken unfertig, vier überladen das Gedächtnis.',
               correct: true,
               explanation:
-                'Richtig. Die Dreierstruktur trifft genau das Muster, das unser Gehirn als rund und abgeschlossen empfindet – deshalb funktionieren Slogans und Kernbotschaften im Dreierpack so gut.',
+                'Richtig. Drei Glieder wirken vollständig und bleiben trotzdem überschaubar: Zwei klingen unfertig, vier überladen – deshalb funktionieren Slogans und Kernbotschaften im Dreierpack so gut.',
             },
             {
               text: 'Weil drei Argumente objektiv immer ausreichen, um jede Behauptung zu beweisen.',
@@ -501,6 +524,29 @@ export const rhetoricLanguage: Module = {
           kind: 'text',
           heading: 'Welches Muster ist deins?',
           body: 'Meist sind es ein oder zwei Muster, die sich unter Druck von selbst einschalten. Geh die Tabelle mit deinem letzten Kundentermin im Kopf durch. Die letzte Zeile ist die Gegenrichtung: Wer mit den Weichmachern auch Begründung und Rückfrage streicht, klingt schroff statt klar.',
+        },
+        {
+          kind: 'spectrum',
+          title: 'Klar liegt zwischen weichgespült und schroff',
+          lowPole: 'zu viele Wörter um die Aussage',
+          highPole: 'nur noch die Aussage',
+          zones: [
+            {
+              label: 'Weichgespült',
+              text: 'Füllwörter, Weichmacher und Konjunktiv nehmen die Aussage zurück.',
+            },
+            {
+              label: 'Klar',
+              text: 'Klare Aussage, ein Grund, eine Frage. Der Ton bleibt freundlich.',
+              highlight: true,
+            },
+            {
+              label: 'Schroff',
+              text: 'Einsilbige Sätze. Begründung und Rückfrage fehlen.',
+            },
+          ],
+          caption:
+            'Gestrichen werden nur die Wörter, die deine Aussage abschwächen. Grund und Rückfrage bleiben stehen.',
         },
         {
           kind: 'table',

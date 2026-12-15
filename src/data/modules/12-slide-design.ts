@@ -867,6 +867,16 @@ export const slideDesign: Module = {
           body: 'Was tun, wenn du die Antwort nicht kennst? Niemals bluffen – ein einziger ertappter Bluff kostet mehr Glaubwürdigkeit als zehn ehrliche Wissenslücken. Die souveräne Formel: zugeben, zusichern, liefern. „Das kann ich Ihnen jetzt nicht seriös beantworten. Ich kläre es und melde mich bis Freitag bei Ihnen." Und dann: wirklich liefern – daran wirst du gemessen.',
         },
         {
+          kind: 'flow',
+          title: 'Wissenslücke: zugeben, zusichern, liefern',
+          steps: [
+            { label: 'Zugeben', text: 'Sagen, was du weißt und wo dein Wissen endet.' },
+            { label: 'Zusichern', text: 'Klärung zusagen und einen Termin nennen.' },
+            { label: 'Liefern', text: 'Zum Termin wirklich antworten.' },
+          ],
+          caption: 'Gemessen wirst du am dritten Schritt: ob die zugesagte Antwort kommt.',
+        },
+        {
           kind: 'example',
           title: 'Herr Brandt fragt nach 5.000 gleichzeitigen Nutzern',
           bad: '„Das ist kein Problem, die Plattform skaliert."',
@@ -883,7 +893,24 @@ export const slideDesign: Module = {
         {
           kind: 'text',
           heading: 'Schwierige Frager',
-          body: 'Für schwierige Frager gilt: Trenne die Person von der Frage. Beim aggressiv Fragenden beantwortest du den sachlichen Kern ruhig und ignorierst die Schärfe – meist entwaffnet genau das. Beim Vielredner, der ein Koreferat hält, hilft freundliches Unterbrechen mit Zusammenfassung: „Wenn ich Sie richtig verstehe, ist Ihre Frage, ob … – darauf antworte ich gern." Wiederholt sich jemand hartnäckig, verlagere das Gespräch: „Das Thema verdient mehr Zeit, als wir hier haben – lassen Sie uns das bilateral vertiefen." So bleibst du respektvoll und schützt zugleich die Zeit der anderen.',
+          body: 'Für schwierige Frager gilt: Trenne die Person von der Frage. Beim aggressiv Fragenden beantwortest du den sachlichen Kern ruhig und ignorierst die Schärfe – meist entwaffnet genau das. Beim Vielredner, der ein Korreferat hält, hilft freundliches Unterbrechen mit Zusammenfassung: „Wenn ich Sie richtig verstehe, ist Ihre Frage, ob … – darauf antworte ich gern." Wiederholt sich jemand hartnäckig, verlagere das Gespräch: „Das Thema verdient mehr Zeit, als wir hier haben – lassen Sie uns das bilateral vertiefen." So bleibst du respektvoll und schützt zugleich die Zeit der anderen.',
+        },
+        {
+          kind: 'iceberg',
+          title: 'Die scharfe Frage aus dem Lenkungsausschuss',
+          above: {
+            label: 'Was du hörst: die Schärfe',
+            items: [
+              '„Das ist die dritte Verschiebung."',
+              '„Haben Sie das Projekt überhaupt im Griff?"',
+            ],
+          },
+          below: {
+            label: 'Was gefragt ist: der Sachkern',
+            items: ['Hält der neue Termin?', 'Woran hängt er?'],
+          },
+          caption:
+            'Du antwortest auf das, was unter der Wasserlinie liegt. Die Schärfe darüber lässt du stehen.',
         },
         {
           kind: 'example',

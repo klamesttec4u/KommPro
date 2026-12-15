@@ -143,6 +143,27 @@ export const communicationBasics: Module = {
           body: 'Kanäle sind unterschiedlich reich. Reich heißt: viele Signale gleichzeitig und sofortige Rückfragen. Im persönlichen Gespräch hast du Worte, Tonfall und Gesicht und kannst sofort nachfragen. Am Telefon fehlt das Gesicht, in E-Mail und Chat fehlen auch Tonfall und direkte Rückfrage.\n\nDie Faustregel: Je wichtiger die Botschaft, desto reicher der Kanal. Gespräch schlägt E-Mail. Eine Verzögerung, eine Kritik oder eine strittige Anforderung gehören ins Gespräch oder in den Call. Schriftliches ist dokumentiert, aber nicht automatisch verstanden. Es ergänzt das Gespräch und ersetzt es nicht: erst reden, dann das Vereinbarte kurz festhalten. Für Routine und reine Fakten wie Termine, Links oder Protokolle ist der schriftliche Kanal dagegen der richtige.',
         },
         {
+          kind: 'spectrum',
+          title: 'Wie reich ist dein Kanal?',
+          lowPole: 'arm: wenige Signale',
+          highPole: 'reich: viele Signale, sofortige Rückfrage',
+          zones: [
+            {
+              label: 'E-Mail und Chat',
+              text: 'Nur Worte. Tonfall und direkte Rückfrage fehlen. Richtig für Routine und reine Fakten.',
+            },
+            {
+              label: 'Telefon',
+              text: 'Worte und Tonfall, Rückfragen sofort. Das Gesicht fehlt.',
+            },
+            {
+              label: 'Persönliches Gespräch',
+              text: 'Worte, Tonfall und Gesicht, Rückfragen sofort. Richtig für Heikles und Strittiges.',
+            },
+          ],
+          caption: 'Je wichtiger die Botschaft, desto weiter rechts sollte dein Kanal liegen.',
+        },
+        {
           kind: 'example',
           title: 'Der Go-live verschiebt sich um zwei Wochen',
           bad: 'Per E-Mail: „Sehr geehrter Herr Brandt, leider verschiebt sich der Go-live auf den 15. Die Gründe finden Sie im angehängten Statusbericht."',
@@ -523,6 +544,26 @@ export const communicationBasics: Module = {
           body: 'Zwischen dem Satz und deiner Reaktion liegen drei Schritte, die normalerweise zu einem verschmelzen: Du nimmst etwas wahr (Sandra fragt nach dem Teststatus), du deutest es (sie hält mich für langsam) und du fühlst etwas dazu (Ärger). Nur der erste Schritt ist eine Tatsache. Die Deutung stammt von dir, und sie lässt sich überprüfen.\n\nDrei Handgriffe für den Moment:\n\n1. Die Sachfrage zuerst beantworten. Das ist nie falsch und verschafft dir Zeit.\n2. Bewusst das Ohr wechseln: Was sagt der Satz über die Lage des anderen? Was braucht er von mir?\n3. Nachfragen, wenn die Deutung nicht verschwindet – ohne den Vorwurf schon zu unterstellen. „Wie meinst du das?" klingt je nach Ton selbst nach Angriff. Besser ist eine Frage mit Auswahl: „Geht es dir um den Termin oder um die Qualität?"',
         },
         {
+          kind: 'flow',
+          title: 'Vom Satz zur Reaktion: drei Schritte, die zu einem verschmelzen',
+          steps: [
+            {
+              label: 'Wahrnehmen',
+              text: 'Sandra fragt nach dem Teststatus. Das ist die Tatsache.',
+            },
+            {
+              label: 'Deuten',
+              text: '„Sie hält mich für langsam." Das stammt von dir.',
+            },
+            {
+              label: 'Fühlen',
+              text: 'Ärger – und daraus die scharfe Antwort.',
+            },
+          ],
+          caption:
+            'Nur der erste Schritt ist eine Tatsache. Die Deutung im zweiten kannst du überprüfen, bevor du antwortest.',
+        },
+        {
           kind: 'text',
           heading: 'Als Sender: die heikle Seite aussprechen',
           body: 'Als Sender kannst du dem Empfänger das Raten ersparen. Je kürzer und beiläufiger ein Satz ist, desto mehr Spielraum lässt er – und desto eher füllt das Beziehungsohr die Lücke mit einem Vorwurf. Drei Ergänzungen machen aus einer mehrdeutigen Frage eine klare:\n\n1. Den Anlass nennen: warum du fragst und wofür du die Antwort brauchst. Das ist ausgesprochene Selbstkundgabe.\n2. Die Beziehung klären, wenn die Frage nach Kontrolle klingen könnte: „Das ist kein Zweifel an deiner Arbeit."\n3. Den Appell aussprechen statt andeuten: was genau du brauchst und bis wann.\n\nSchriftlich gilt das doppelt. Im Chat und in der E-Mail fehlen Tonfall und Gesichtsausdruck, also genau die Signale, an denen der Empfänger die Beziehungsseite sonst abliest. „Wo bleibt das Konzept?" ist gesprochen oft harmlos und geschrieben fast immer ein Vorwurf.',
@@ -882,6 +923,26 @@ export const communicationBasics: Module = {
           kind: 'text',
           heading: 'Die Beziehung färbt den Inhalt, und jeder sieht einen anderen Anfang',
           body: 'Zwei Axiome sind im Projekt besonders nützlich.\n\nDas zweite sagt dasselbe wie der Eisberg: Jede Kommunikation hat einen Inhalts- und einen Beziehungsaspekt, wobei die Beziehung den Inhalt färbt. Deshalb gilt: zuerst Vertrauen, dann Argumente. Wer beim Kunden neu ist, erreicht mit Zuhören und gehaltenen Zusagen mehr als mit der besten Folie.\n\nDas dritte erklärt Teufelskreise. Kommunikation wird unterschiedlich „interpunktiert": Jeder setzt den Anfang der Geschichte woanders und sieht sein Verhalten als Reaktion auf den anderen. „Ich ziehe mich zurück, WEIL du nörgelst" – „Ich nörgle, WEIL du dich zurückziehst." Beide Sichtweisen sind in sich stimmig, deshalb lässt sich die Frage „Wer hat angefangen?" nicht klären. Heraus kommt ihr, wenn eine Seite den Kreislauf beschreibt und ihren eigenen Anteil ändert.',
+        },
+        {
+          kind: 'cycle',
+          title: 'Interpunktion: knappe Antworten und lange Rückfragen im Kreis',
+          steps: [
+            {
+              label: 'Der Kunde antwortet knapp',
+            },
+            {
+              label: 'Du schickst genauere Rückfragen',
+              text: 'Deine Sicht: Ich frage nach, weil er so knapp antwortet.',
+            },
+            {
+              label: 'Die langen Rückfragen erschlagen ihn',
+              text: 'Seine Sicht: Ich antworte knapp, weil er so viel fragt.',
+            },
+          ],
+          center: 'Jeder sieht sich als den, der nur reagiert',
+          caption:
+            'Der Kreis hat keinen Anfang, deshalb bleibt „Wer hat angefangen?" ohne Antwort. Er endet, wenn eine Seite ihren Anteil ändert.',
         },
         {
           kind: 'example',

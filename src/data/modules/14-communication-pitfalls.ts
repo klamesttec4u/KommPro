@@ -118,6 +118,29 @@ export const communicationPitfalls: Module = {
           body: 'Das Gegenstück zum Übertreiben ist genauso schädlich: das Kleinreden. Formulierungen wie „da habe ich nur zugearbeitet", „das war eigentlich nichts Besonderes" oder „das kann heute ja jeder" nehmen deinen Leistungen die Beweiskraft – und der Prüfer kann nicht einordnen, was du wirklich geleistet hast.\n\nDie professionelle Mitte: Fakten sprechen lassen. Nicht „Ich bin ein herausragender Mendix-Entwickler", sondern „Die App ist seit zwei Jahren produktiv, 800 Nutzer, seitdem zwei kleinere Bugfixes – darauf bin ich ehrlich gesagt stolz." Belegte Ergebnisse wirken selbstbewusst, ohne arrogant zu sein.',
         },
         {
+          kind: 'spectrum',
+          title: 'Über die eigene Leistung sprechen: zwischen Kleinreden und Übertreiben',
+          lowPole: 'Kleinreden',
+          highPole: 'Übertreiben',
+          zones: [
+            {
+              label: 'Unsichtbar',
+              text: '„Da habe ich nur zugearbeitet." Deine Leistung verliert ihre Beweiskraft.',
+            },
+            {
+              label: 'Fakten sprechen lassen',
+              text: '„Seit zwei Jahren produktiv, 800 Nutzer, zwei kleinere Bugfixes."',
+              highlight: true,
+            },
+            {
+              label: 'Eigenlob und Bluff',
+              text: '„Ich bin ein herausragender Entwickler." Fällt bei der ersten Nachfrage.',
+            },
+          ],
+          caption:
+            'Die Mitte braucht kein Adjektiv: Ein belegtes Ergebnis wirkt selbstbewusst, ohne arrogant zu sein.',
+        },
+        {
           kind: 'text',
           heading: 'Im Gespräch: fünf Handgriffe',
           body: '1. Vor der Antwort kurz innehalten und dich fragen: Was will mein Gegenüber mit dieser Frage herausfinden?\n2. Mit der Kernaussage beginnen, nicht mit der Vorgeschichte.\n3. Deinen Anteil mit „ich" benennen und ein Ergebnis dazu nennen.\n4. Nach zwei bis drei Sätzen aufhören und Vertiefung anbieten.\n5. Wenn du merkst, dass du schon im Monolog bist: abbrechen und zusammenfassen. „Ich kürze ab. Der Kern ist: …"',
@@ -758,7 +781,35 @@ export const communicationPitfalls: Module = {
         {
           kind: 'text',
           heading: 'Warum ein kleiner Fehler alles einfärbt',
-          body: 'Verhaltensfehler werden nicht als Ausrutscher gelesen, sondern als Charakter-Signal. Wer zu spät kommt, gilt als unzuverlässig. Wer das Handy checkt, als respektlos. Diese Urteile fallen in Sekunden, färben alles Folgende ein und lassen sich im Gespräch kaum noch korrigieren. Die Psychologie nennt das Halo-Effekt (der Begriff geht auf Edward Thorndike zurück): Ein einzelner auffälliger Eindruck überstrahlt die Beurteilung aller anderen Eigenschaften.\n\nDie gute Nachricht: Verhaltens-No-Gos sind die am leichtesten vermeidbaren Fehler überhaupt. Sie kosten keine Vorbereitung im eigentlichen Sinn – nur eine Checkliste und etwas Disziplin. Am einfachsten denkst du in drei Phasen.',
+          body: 'Verhaltensfehler werden nicht als Ausrutscher gelesen, sondern als Charakter-Signal. Wer zu spät kommt, gilt als unzuverlässig. Wer das Handy checkt, als respektlos. Diese Urteile fallen in Sekunden, färben alles Folgende ein und lassen sich im Gespräch kaum noch korrigieren. Die Psychologie nennt das Halo-Effekt (der Begriff geht auf Edward Thorndike zurück): Ein einzelner auffälliger Eindruck überstrahlt die Beurteilung aller anderen Eigenschaften.',
+        },
+        {
+          kind: 'circles',
+          title: 'Halo-Effekt: wie ein Moment das ganze Gespräch einfärbt',
+          rings: [
+            {
+              label: 'Ein sichtbarer Moment',
+              items: ['zu spät ohne Nachricht', 'Blick aufs Handy'],
+            },
+            {
+              label: 'Das schnelle Urteil',
+              items: ['unzuverlässig', 'respektlos'],
+            },
+            {
+              label: 'Was es einfärbt',
+              items: [
+                'alle weiteren Antworten',
+                'dein Interesse am Projekt',
+                'deine Eignung für Kundentermine',
+              ],
+            },
+          ],
+          caption:
+            'Lies von innen nach außen: Der eine Moment sitzt in der Mitte, das Urteil legt sich über alles, was du sonst zeigst.',
+        },
+        {
+          kind: 'text',
+          body: 'Die gute Nachricht: Verhaltens-No-Gos sind die am leichtesten vermeidbaren Fehler überhaupt. Sie kosten keine Vorbereitung im eigentlichen Sinn – nur eine Checkliste und etwas Disziplin. Am einfachsten denkst du in drei Phasen.',
         },
         {
           kind: 'flow',
@@ -861,6 +912,29 @@ export const communicationPitfalls: Module = {
           kind: 'text',
           heading: 'Nach dem Gespräch: das vergessene Drittel',
           body: 'Das Gespräch endet nicht mit dem Händedruck. Zwei Fehler sind typisch: gar nicht nachfassen (wirkt desinteressiert, gerade wenn der Kunde zwischen zwei Kandidaten schwankt) – oder täglich nachbohren (wirkt verzweifelt). Professionell ist eine kurze Dank-Nachricht am selben oder nächsten Tag über den vereinbarten Kanal, mit einem inhaltlichen Bezug zum Gespräch, und danach Geduld bis zum genannten Entscheidungstermin.\n\nUnd wenn es eine Absage gibt: niemals beleidigt reagieren. Bedanke dich, frag nach dem ausschlaggebenden Punkt (ehrliches Feedback ist Gold) und halte die Tür offen. Der IT-Markt ist klein, Projektleiter wechseln die Firma – wer bei einer Absage professionell bleibt, hat gute Chancen auf einen zweiten Anruf.',
+        },
+        {
+          kind: 'spectrum',
+          title: 'Nachfassen nach dem Gespräch: wie oft ist richtig?',
+          lowPole: 'gar nicht melden',
+          highPole: 'täglich nachbohren',
+          zones: [
+            {
+              label: 'Kein Nachfassen',
+              text: 'Wirkt desinteressiert, gerade wenn der Kunde zwischen zwei Kandidaten schwankt.',
+            },
+            {
+              label: 'Einmal, mit Bezug',
+              text: 'Kurzer Dank am selben oder nächsten Tag, dann Geduld bis zum genannten Termin.',
+              highlight: true,
+            },
+            {
+              label: 'Ständiges Nachfragen',
+              text: 'Wirkt verzweifelt und baut Druck auf.',
+            },
+          ],
+          caption:
+            'Eine Nachricht mit einem inhaltlichen Bezug zum Gespräch reicht. Danach gilt der Termin, den der Kunde genannt hat.',
         },
         {
           kind: 'example',
@@ -1196,6 +1270,29 @@ export const communicationPitfalls: Module = {
           kind: 'text',
           heading: 'Heikles, das auf den Tisch gehört',
           body: 'Die Projektbrille gilt auch für heikle Themen, die du ansprechen solltest: Wenn du z.B. nur vier Tage pro Woche verfügbar bist, gehört das auf den Tisch – aber als Rahmenbedingung mit Lösungsangebot („Ich bin vier Tage verfügbar und würde den Freitag als festen Fokus-Tag für Doku und Reviews vorschlagen"), nicht als Beichte am Ende oder Verschweigen bis zum Vertragsentwurf. Ehrlichkeit zu Rahmenbedingungen ist professionell; sie zu verstecken rächt sich immer.',
+        },
+        {
+          kind: 'spectrum',
+          title: 'Wann du eine eigene Rahmenbedingung ansprichst',
+          lowPole: 'früh im Gespräch',
+          highPole: 'erst im Vertragsentwurf',
+          zones: [
+            {
+              label: 'Früh, mit Vorschlag',
+              text: 'Klingt wie eine geklärte Arbeitsweise. Der Kunde kann sofort planen.',
+              highlight: true,
+            },
+            {
+              label: 'Beiläufig beim Verabschieden',
+              text: 'Klingt wie ein Geständnis, als wüsstest du selbst, dass etwas nicht passt.',
+            },
+            {
+              label: 'Verschweigen bis zum Vertrag',
+              text: 'Der Kunde fühlt sich getäuscht, das Vertrauen aus dem Gespräch ist weg.',
+            },
+          ],
+          caption:
+            'Die Information ist in allen drei Fällen dieselbe. Je später sie kommt, desto mehr kostet sie.',
         },
         {
           kind: 'example',

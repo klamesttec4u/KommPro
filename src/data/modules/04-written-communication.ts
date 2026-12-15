@@ -405,6 +405,29 @@ export const writtenCommunication: Module = {
           body: 'Positive Formulierung heißt: sagen, was geht, statt was nicht geht. „Das Dokument liegt Ihnen am Montag vor" statt „Vor Montag kann ich Ihnen das nicht schicken" – derselbe Sachverhalt, völlig andere Wirkung. Das ist keine Schönfärberei: Die Information bleibt identisch, aber der Leser erhält eine Zusage statt einer Abfuhr. Besonders in Kundenkommunikation und bei Absagen macht das den Unterschied zwischen „schwierig" und „lösungsorientiert".\n\nDie Grenze: Positiv formulieren heißt nie, Fakten zu verschweigen oder etwas zuzusagen, das du nicht halten kannst. Eine gebrochene Zusage kostet mehr Vertrauen als jede ehrlich mitgeteilte Verzögerung. Das Nein bleibt im Text, es steht nur nicht allein.',
         },
         {
+          kind: 'spectrum',
+          title: 'Wie viel Nein steht im Text?',
+          lowPole: 'nur das Nein',
+          highPole: 'nur das Angenehme',
+          zones: [
+            {
+              label: 'Das nackte Nein',
+              text: '„Das ist nicht mehr möglich." Richtig, aber der Leser erhält eine Abfuhr.',
+            },
+            {
+              label: 'Positiv formuliert',
+              text: 'Sagt, was geht und bis wann. Das Nein bleibt im Text, steht aber nicht allein.',
+              highlight: true,
+            },
+            {
+              label: 'Geschönt',
+              text: 'Verschweigt Fakten oder sagt etwas zu, das du nicht halten kannst.',
+            },
+          ],
+          caption:
+            'Positiv formulieren liegt in der Mitte: dieselbe Information wie links, aber ohne die leere Zusage von rechts.',
+        },
+        {
           kind: 'example',
           title: 'Die Antwort an Herrn Kessler',
           bad: 'Sehr geehrter Herr Kessler,\n\neine Änderung des Freigabe-Workflows ist vor dem Go-live nicht mehr möglich. Der Umfang wurde im Workshop abgestimmt. Änderungswünsche können danach als Change Request eingereicht werden.\n\nMit freundlichen Grüßen',
@@ -618,7 +641,7 @@ export const writtenCommunication: Module = {
             'Warum müssen geschriebene Texte freundlicher formuliert werden, als es mündlich nötig wäre?',
           options: [
             {
-              text: 'Schrift hat keinen Tonfall und keine Mimik – neutrale Texte werden systematisch negativer gelesen als gemeint (Negativ-Verzerrung).',
+              text: 'Schrift hat keinen Tonfall und keine Mimik – neutrale Texte werden tendenziell negativer gelesen als gemeint (Negativ-Verzerrung).',
               correct: true,
               explanation:
                 'Richtig: Was mündlich durch ein Lächeln oder einen warmen Ton entschärft wird, fehlt im Text komplett. Die Freundlichkeit muss deshalb in die Wortwahl – sonst liest der Empfänger Kälte, wo keine gemeint war.',
@@ -633,7 +656,7 @@ export const writtenCommunication: Module = {
               text: 'Das stimmt nicht – ein sachlicher Text wird genauso sachlich gelesen, wie er gemeint ist.',
               correct: false,
               explanation:
-                'Genau das ist der Irrtum: Studien zeigen, dass Empfänger neutrale Texte negativer deuten als beabsichtigt. Wer nur sachlich schreibt, klingt beim Leser schnell kühl oder verärgert.',
+                'Genau das ist der Irrtum: Empfänger deuten neutrale Texte tendenziell negativer als beabsichtigt. Wer nur sachlich schreibt, klingt beim Leser schnell kühl oder verärgert.',
             },
           ],
         },
@@ -818,6 +841,30 @@ export const writtenCommunication: Module = {
           kind: 'text',
           heading: 'Chat-Grundregeln, die Zeit sparen',
           body: 'Regel eins: kein „Hallo" ohne Inhalt. Wer nur „Hi, hast du kurz Zeit?" schickt und auf Antwort wartet, erzwingt einen zweiten Kommunikationsschritt und lässt das Gegenüber rätseln. Besser die ganze Frage in die erste Nachricht: „Hi Lena! Weißt du, wer die Zugänge fürs CRM freischaltet? Ich brauche einen für unseren neuen Werkstudenten." Das Gegenüber kann antworten, wann es passt – genau das ist die Stärke von asynchroner Kommunikation.\n\nRegel zwei: Threads nutzen und Kontext geben. Antworten gehören in den Thread zur Ursprungsnachricht, nicht als neue Nachricht in den Kanal – sonst zerfasert jede Diskussion. Regel drei: Erreichbarkeit respektieren. Der Status („Fokuszeit", „im Termin", abwesend) ist eine Information, kein Dekor. Niemand schuldet eine Antwort in Minuten – wer echte Dringlichkeit hat, ruft an. Und außerhalb der Arbeitszeiten gilt: Nachrichten planen oder ohne Antworterwartung senden („Keine Eile – bis morgen reicht völlig").\n\nIm gemeinsamen Kanal mit dem Kunden kommt dazu: Sie, ganze Sätze, keine internen Abkürzungen. Ein knappes „ok" wirkt unter Kollegen locker und beim Kunden schnell unwirsch.',
+        },
+        {
+          kind: 'flow',
+          title: 'Eine Chat-Nachricht, die ohne Rückfrage beantwortet werden kann',
+          steps: [
+            {
+              label: 'Gruß',
+              text: 'In derselben Nachricht, nicht als eigene.',
+            },
+            {
+              label: 'Anliegen',
+              text: 'Was du brauchst, in einem Satz.',
+            },
+            {
+              label: 'Kontext',
+              text: 'Wofür du es brauchst, mit Link oder Fundstelle.',
+            },
+            {
+              label: 'Frage und Frist',
+              text: 'Konkret gefragt, mit ehrlicher Dringlichkeit.',
+            },
+          ],
+          caption:
+            'Fehlt ein Teil, muss der andere nachfragen, und aus einer Nachricht werden drei.',
         },
         {
           kind: 'example',

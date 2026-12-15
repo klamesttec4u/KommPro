@@ -22,6 +22,29 @@ export const feedbackConversations: Module = {
           body: 'Feedback ist eines der wirksamsten Entwicklungsinstrumente im Berufsleben – und eines der am häufigsten verpatzten. Zwischen „Das sage ich lieber gar nicht erst" und „Das musste jetzt mal raus" liegt ein schmaler Korridor, in dem Feedback tatsächlich wirkt: wenn es konkret, respektvoll und umsetzbar ist.\n\nSchlechtes Feedback hat zwei typische Formen: das Pauschalurteil („Deine Präsentationen sind chaotisch"), bei dem der andere nicht erfährt, was genau nicht stimmt, und die Nicht-Ansprache (das Problem wird monatelang geschluckt, bis es im Jahresgespräch explodiert). Beides lässt sich mit wenigen Regeln vermeiden.',
         },
         {
+          kind: 'spectrum',
+          title: 'Der schmale Korridor, in dem Feedback wirkt',
+          lowPole: 'schlucken',
+          highPole: 'herausplatzen',
+          zones: [
+            {
+              label: 'Nicht-Ansprache',
+              text: '„Das sage ich lieber gar nicht erst." Das Problem wird geschluckt, bis es im Jahresgespräch explodiert.',
+            },
+            {
+              label: 'Wirksames Feedback',
+              text: 'Konkret, respektvoll und umsetzbar.',
+              highlight: true,
+            },
+            {
+              label: 'Pauschalurteil',
+              text: '„Das musste jetzt mal raus." Der andere erfährt nicht, was genau nicht stimmt.',
+            },
+          ],
+          caption:
+            'Beide Ränder verpatzen das Feedback auf ihre Art. Die Regeln der Lektion halten dich in der Mitte.',
+        },
+        {
           kind: 'text',
           heading: 'Die wichtigsten Feedbackregeln',
           body: 'Vier Regeln entscheiden, ob dein Gegenüber zuhört oder sich verteidigt:\n\nZeitnah: möglichst kurz nach der Situation, nicht Wochen später, wenn sich niemand mehr an Details erinnert.\nKonkret: Du beschreibst beobachtbares Verhalten („Du hast im Termin dreimal unterbrochen"), keine Charakterzüge („Du bist respektlos").\nUnter vier Augen: Feedback ist persönlich adressiert. Kritik vor Publikum ist Bloßstellung, kein Feedback.\nAls Angebot: Du fällst kein Urteil. Der Empfänger entscheidet, was er damit macht.\n\nZentral ist die Ich-Botschaft, ein Begriff des Psychologen Thomas Gordon. Statt „Du machst immer …" (Du-Botschaft, löst Verteidigung aus) beschreibst du deine eigene Wahrnehmung und Wirkung: „Mir ist aufgefallen …", „Auf mich wirkte das …". Über deine Wahrnehmung kann niemand mit dir streiten – und genau deshalb kommt sie an. Das Wort „ich" allein genügt nicht: „Ich finde, du bist unzuverlässig" bleibt ein Urteil über den anderen.',
@@ -130,6 +153,30 @@ export const feedbackConversations: Module = {
           kind: 'text',
           heading: 'Im Moment: wenn dich Kritik trifft',
           body: '1. Ausreden lassen. Nichts richtigstellen, auch wenn ein Detail nicht stimmt.\n2. Bei Unklarem konkret nachfragen: „Kannst du mir ein Beispiel nennen?"\n3. Danken – für die Offenheit, nicht für den Inhalt.\n4. Später in Ruhe entscheiden, was du mit dem Feedback machst. Oft lohnt ein zweiter Blick am nächsten Tag: Was davon stimmt, auch wenn es unbequem ist?\n\nKommt die Kritik vor anderen, nimmst du sie kurz an und verlegst die Details in ein Gespräch zu zweit.',
+        },
+        {
+          kind: 'flow',
+          title: 'Feedback annehmen: vier Schritte statt Rechtfertigung',
+          steps: [
+            {
+              label: 'Ausreden lassen',
+              text: 'Nichts richtigstellen, auch wenn ein Detail nicht stimmt.',
+            },
+            {
+              label: 'Nachfragen',
+              text: '„Kannst du mir ein Beispiel nennen?"',
+            },
+            {
+              label: 'Danken',
+              text: 'Für die Offenheit, nicht für den Inhalt.',
+            },
+            {
+              label: 'Später entscheiden',
+              text: 'In Ruhe prüfen, was davon stimmt.',
+            },
+          ],
+          caption:
+            'Die Rechtfertigung kommt in keinem Schritt vor. Ob du dem Feedback zustimmst, entscheidest du erst im vierten.',
         },
         {
           kind: 'phrases',
@@ -372,6 +419,27 @@ export const feedbackConversations: Module = {
           body: 'Die Gewaltfreie Kommunikation (GFK) nach Marshall B. Rosenberg klingt nach Therapiesitzung – ist aber eines der präzisesten Werkzeuge für harte Business-Situationen: Konflikte im Team, Verhandlungen, eskalierende E-Mail-Threads. Der Kern: Hinter jedem Vorwurf steckt ein unerfülltes Bedürfnis. Bedürfnis meint hier, was du brauchst, um gut arbeiten zu können, etwa Verlässlichkeit oder Klarheit. Wer lernt, Bedürfnisse statt Vorwürfe zu kommunizieren, verwandelt Angriff und Verteidigung in Problemlösung.\n\n„Gewaltfrei" meint dabei nicht „weichgespült": GFK ist radikal ehrlich – sie trennt nur sauber zwischen dem, was passiert ist, und dem Urteil darüber.',
         },
         {
+          kind: 'iceberg',
+          title: 'Der Projektchat am Dienstagabend: zwei Vorwürfe, drei Bedürfnisse',
+          above: {
+            label: 'Geschrieben: Vorwürfe',
+            items: [
+              'Du: „Jedes Mal wird alles zerpflückt."',
+              'Frau Lindner: „Wenn das Modell unsere Richtlinien einhielte …"',
+            ],
+          },
+          below: {
+            label: 'Nicht gesagt: Bedürfnisse',
+            items: [
+              'Du: Klarheit, was zu ändern ist',
+              'Du: Planbarkeit bis zum Sprintende',
+              'Frau Lindner: Sicherheit, dass das Modell die Vorgaben erfüllt',
+            ],
+          },
+          caption:
+            'Auf einen Vorwurf folgt der nächste. Die Bedürfnisse darunter hätten beide verstanden.',
+        },
+        {
           kind: 'text',
           heading: 'Die vier Schritte: Beobachtung – Gefühl – Bedürfnis – Bitte',
           body: 'Schritt 1, Beobachtung: Beschreibe konkret, was du wahrgenommen hast – ohne Bewertung. „Du hast meine letzten zwei Mails nicht beantwortet" ist eine Beobachtung; „Du ignorierst mich" ist bereits ein Urteil. Wer beides vermischt, erreicht laut Rosenberg, dass das Gegenüber Kritik hört und in den Widerstand geht.\n\nSchritt 2, Gefühl: Benenne, was das bei dir auslöst – echte Gefühle wie „frustriert", „verunsichert", „angespannt". Vorsicht vor Pseudo-Gefühlen, die versteckte Vorwürfe sind: „Ich fühle mich übergangen" klingt nach Gefühl, enthält aber die Anklage „Du übergehst mich".\n\nSchritt 3, Bedürfnis: Mach sichtbar, welches Bedürfnis dahintersteht – etwa Verlässlichkeit, Klarheit, Wertschätzung, Planbarkeit. Das ist der Schritt, der den Unterschied macht: Bedürfnisse sind universell und verbinden, Vorwürfe trennen.\n\nSchritt 4, Bitte: Formuliere eine konkrete, erfüllbare Bitte im Hier und Jetzt – positiv formuliert (was du willst, nicht was aufhören soll) und als Bitte, nicht als Forderung: Das Gegenüber darf auch Nein sagen, sonst war es keine Bitte.',
@@ -517,7 +585,7 @@ export const feedbackConversations: Module = {
               text: '„Du interessierst dich offensichtlich nicht für unsere Meetings."',
               correct: false,
               explanation:
-                'Das ist eine Interpretation des Verhaltens, kein Beobachtung. Ob Desinteresse dahintersteckt, weißt du nicht – vielleicht ist es Überlastung.',
+                'Das ist eine Interpretation des Verhaltens, keine Beobachtung. Ob Desinteresse dahintersteckt, weißt du nicht – vielleicht ist es Überlastung.',
             },
             {
               text: '„Du bist in Meetings immer total abwesend."',

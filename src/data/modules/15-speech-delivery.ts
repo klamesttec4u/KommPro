@@ -22,6 +22,22 @@ export const speechDelivery: Module = {
           body: 'Die vier Stellschrauben der Stimme sind Pausen, Betonung, Tempo und Lautstärke. Darunter liegt die Atmung: Ohne Luft funktioniert keine der vier.\n\nDie meisten Redner nutzen keine davon bewusst. Sie sprechen durchgehend im selben Tempo, in derselben Lautstärke, ohne Pausen – und wundern sich, dass das Publikum nach fünf Minuten auf die Handys schaut. Monotonie ist das akustische Signal für „nichts Wichtiges, du kannst abschalten".\n\nIn den Beispielen dieser Lektion steht (Pause) für ein bis zwei Sekunden Stille, das betonte Wort ist in GROSSBUCHSTABEN geschrieben. Genauso kannst du deinen eigenen Sprechzettel markieren.',
         },
         {
+          kind: 'circles',
+          title: 'Die Stimme: vier Stellschrauben um ein Fundament',
+          rings: [
+            {
+              label: 'Atmung',
+              items: ['tief in den Bauch', 'jede Pause ein Atemzug'],
+            },
+            {
+              label: 'Vier Stellschrauben',
+              items: ['Pausen', 'Betonung', 'Tempo', 'Lautstärke'],
+            },
+          ],
+          caption:
+            'Die Atmung sitzt in der Mitte: Ohne Luft funktioniert keine der vier Stellschrauben außen.',
+        },
+        {
           kind: 'flow',
           title: 'Ein Kernsatz, hörbar gemacht',
           steps: [
@@ -402,6 +418,29 @@ export const speechDelivery: Module = {
           body: 'Im Deutschen fällt die Stimme am Ende einer Aussage ab – dieser kleine Schlusspunkt nach unten signalisiert: Ich bin sicher, der Gedanke ist fertig. Zwei Muster zerstören diese Wirkung.\n\nDas erste ist die Frage-Melodie bei Aussagen (im Englischen „Uptalk" genannt): Die Stimme geht am Satzende nach oben, als stünde ein Fragezeichen dort. „Wir haben das Projekt erfolgreich abgeschlossen?" – gesprochen mit steigender Melodie klingt die stärkste Leistung wie eine Bitte um Erlaubnis. Das Publikum hört Unsicherheit, wo keine ist.\n\nDas zweite Muster sind hängende Satzenden: Die Stimme bleibt oben in der Schwebe, und die Sätze reihen sich mit „und … und … wobei …" endlos aneinander. Das Publikum wartet vergeblich auf den Punkt – und schaltet ab, weil nie ein Gedanke abgeschlossen wird. Die Lösung ist in beiden Fällen dieselbe: Sprich in Sätzen mit hörbarem Punkt. Stimme runter, kurze Pause, nächster Gedanke.',
         },
         {
+          kind: 'spectrum',
+          title: 'Was die Stimme am Satzende macht',
+          lowPole: 'Stimme steigt',
+          highPole: 'Stimme fällt',
+          zones: [
+            {
+              label: 'Frage-Melodie',
+              text: 'Die Aussage klingt wie eine Bitte um Erlaubnis.',
+            },
+            {
+              label: 'Hängendes Satzende',
+              text: 'Die Stimme bleibt in der Schwebe, kein Gedanke wird fertig.',
+            },
+            {
+              label: 'Hörbarer Punkt',
+              text: 'Stimme runter, kurze Pause: Ich bin sicher, der Gedanke ist fertig.',
+              highlight: true,
+            },
+          ],
+          caption:
+            'Nur rechts kommt eine Aussage als Aussage an. Bei den beiden anderen Mustern wartet das Publikum auf den Punkt.',
+        },
+        {
           kind: 'example',
           title: 'Projektergebnis im Lenkungskreis verkünden',
           bad: '„Ja, also wir sind jetzt mit der Migration durch? (Stimme oben) Und es gab eigentlich auch keine Datenverluste? Und wir waren auch irgendwie früher fertig und …" – jede Aussage klingt wie eine Frage, kein Satz wird fertig, und das beste Ergebnis des Jahres klingt wie eine Entschuldigung.',
@@ -419,6 +458,29 @@ export const speechDelivery: Module = {
           kind: 'text',
           heading: 'Begeisterung ist hörbar – und sie beginnt vor dem Vortrag',
           body: 'Niemand kann dauerhaft Begeisterung spielen, die er nicht empfindet – das Publikum hat ein feines Ohr für aufgesetzten Enthusiasmus. Der Weg führt deshalb über die Vorbereitung: Such dir vor jedem Auftritt deine ehrliche Antwort auf die Frage „Was ist an diesem Thema wirklich bemerkenswert?". Auch am trockensten Migrationsprojekt gibt es etwas – die eingesparte Zeit, das abgewendete Risiko, der Moment, in dem es zum ersten Mal lief. Aus dieser Antwort sprichst du.\n\nDazu kommt das Energie-Level. Eine Faustregel aus dem Rhetoriktraining: Vor Publikum brauchst du etwa zwanzig Prozent mehr Energie als im normalen Gespräch – was sich für dich leicht übertrieben anfühlt, kommt vorne als normal und präsent an. Die Zahl ist eine Merkhilfe, kein Messwert. Gemeint ist: spürbar mehr, weil Distanz, Raumgröße und Mikrofon einen Teil schlucken, aber kein Dauer-Vollgas – für die wichtigen Momente brauchst du Spielraum nach oben.\n\nUnd ein einfacher Handgriff: Lächeln ist hörbar. Die Mundwinkel verändern den Klang der Stimme, selbst am Telefon. Wer freundlich klingt, dem hört man lieber zu.',
+        },
+        {
+          kind: 'spectrum',
+          title: 'Wie viel Energie vor Publikum?',
+          lowPole: 'gedämpft',
+          highPole: 'Dauer-Vollgas',
+          zones: [
+            {
+              label: 'Gesprächslevel',
+              text: 'Distanz, Raum und Mikrofon schlucken einen Teil. Vorne kommt es flach an.',
+            },
+            {
+              label: 'Spürbar mehr',
+              text: 'Rund 20 % über dem Gespräch. Fühlt sich für dich leicht übertrieben an und wirkt präsent.',
+              highlight: true,
+            },
+            {
+              label: 'Immer am Anschlag',
+              text: 'Wirkt aufgesetzt, und für die wichtigen Momente fehlt der Spielraum nach oben.',
+            },
+          ],
+          caption:
+            'Die 20 Prozent sind eine Merkhilfe, kein Messwert. Gemeint ist die mittlere Zone mit Luft nach oben.',
         },
         {
           kind: 'example',
@@ -608,7 +670,7 @@ export const speechDelivery: Module = {
               text: 'Etwa zwanzig Prozent mehr als im normalen Gespräch – was sich für dich leicht übertrieben anfühlt, kommt vorne als normal und präsent an.',
               correct: true,
               explanation:
-                'Richtig. Distanz, Raumgröße und Nervosität schlucken Energie – das normale Gesprächslevel wirkt auf der Bühne flach. Die leichte Übersteuerung gleicht das aus. Und: Lächeln ist hörbar, selbst am Telefon.',
+                'Richtig. Distanz, Raumgröße und Mikrofon schlucken Energie – das normale Gesprächslevel wirkt auf der Bühne flach. Die leichte Übersteuerung gleicht das aus. Und: Lächeln ist hörbar, selbst am Telefon.',
             },
             {
               text: 'Exakt das gleiche wie im Alltagsgespräch – alles andere wirkt unauthentisch.',
@@ -721,6 +783,25 @@ export const speechDelivery: Module = {
           kind: 'text',
           heading: 'Langeweile entsteht durch Gleichmaß',
           body: 'Langeweile entsteht fast nie durch trockene Themen, sondern durch vorhersehbares Sprechen. Ein Thema ist nie zu langweilig für einen guten Vortrag; ein Vortrag kann nur zu eintönig für sein Thema sein.\n\nAufmerksamkeit lässt im Lauf eines Vortrags nach, wenn sich nichts ändert – bei jedem Publikum und jedem Redner. Eine feste Minutenzahl, nach der alle abschalten, gibt es allerdings nicht; die oft zitierte Aufmerksamkeitsspanne von zehn Minuten ist nicht belegt. Gut belegt ist dagegen der Mechanismus dahinter: Das Gehirn gewöhnt sich an alles, was gleich bleibt, und blendet es aus wie das Ticken einer Uhr. Fachleute nennen das Habituation. Was sich ändert, holt die Aufmerksamkeit zurück. Gleich bleiben können Tempo, Tonhöhe, Satzbau und Folienrhythmus, und genau dort setzt du an.',
+        },
+        {
+          kind: 'cycle',
+          title: 'Warum Aufmerksamkeit kommt und geht',
+          steps: [
+            { label: 'Etwas ändert sich', text: 'Der Wechsel holt die Aufmerksamkeit zurück.' },
+            {
+              label: 'Es bleibt gleich',
+              text: 'Tempo, Tonhöhe, Satzbau und Folienrhythmus ändern sich nicht mehr.',
+            },
+            {
+              label: 'Das Gehirn gewöhnt sich',
+              text: 'Habituation: Gleichbleibendes wird ausgeblendet wie das Ticken einer Uhr.',
+            },
+            { label: 'Der Raum schaltet ab', text: 'Bis sich wieder etwas ändert.' },
+          ],
+          center: 'Aufmerksamkeit folgt dem Wechsel',
+          caption:
+            'Der Kreislauf läuft bei jedem Publikum und jedem Redner. Planen kannst du die erste Station: den Wechsel.',
         },
         {
           kind: 'text',

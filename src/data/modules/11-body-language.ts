@@ -44,6 +44,26 @@ export const bodyLanguage: Module = {
           body: 'Für die Gestik gilt eine einfache Faustregel: oberhalb der Gürtellinie. Gesten zwischen Hüfte und Brust sind für alle sichtbar und unterstützen das Gesagte; herabhängende oder versteckte Hände lassen dich passiv wirken. Am meisten helfen Gesten, die zeigen, was du sagst: eine Größe, eine Reihenfolge, ein „einerseits, andererseits". Die Gesten dürfen groß sein – je größer der Raum und das Publikum, desto großzügiger die Gestik.\n\nDas Hände-Problem („Wohin bloß mit den Händen?") löst du mit einer neutralen Grundposition: Hände locker auf Bauchnabelhöhe, leicht geöffnet oder locker aneinander – nicht verschränkt, nicht in den Taschen, nicht hinter dem Rücken. Aus dieser Grundposition entstehen Gesten natürlich, und sie kehren dorthin zurück. Nimm nichts in die Hand, womit du spielen kannst. Stift klicken, Karten mischen, an Ringen drehen: Solche Übersprungshandlungen – Bewegungen, in die sich Anspannung entlädt – saugen Aufmerksamkeit von deinem Inhalt ab.\n\nAuch Bewegung im Raum setzt du bewusst: Ein paar Schritte zum Themenwechsel oder auf das Publikum zu wirken dynamisch. Dauerhaftes Hin- und Herlaufen, das sogenannte Tigern, wirkt getrieben und macht das Publikum unruhig. Faustregel: gehen, dann stehen und sprechen. Die wichtigen Sätze kommen im Stand.',
         },
         {
+          kind: 'cycle',
+          title: 'Bewegung im Raum: gehen, stehen, sprechen',
+          steps: [
+            {
+              label: 'Gehen',
+              text: 'Ein paar Schritte zum Themenwechsel oder auf das Publikum zu.',
+            },
+            {
+              label: 'Stehen',
+              text: 'Beide Füße stehen, der Oberkörper ist den Zuhörern zugewandt.',
+            },
+            {
+              label: 'Sprechen',
+              text: 'Der wichtige Satz kommt im Stand.',
+            },
+          ],
+          center: 'Pro Thema eine Runde',
+          caption: 'Beim Tigern fehlt die Station Stehen: Die wichtigen Sätze fallen im Gehen.',
+        },
+        {
           kind: 'table',
           headers: ['Signal', 'Wirkt souverän', 'Wirkt unsicher'],
           rows: [
@@ -188,7 +208,7 @@ export const bodyLanguage: Module = {
               text: 'Füße etwa hüftbreit, Gewicht gleichmäßig auf beiden Beinen, Knie locker, Oberkörper aufrecht.',
               correct: true,
               explanation:
-                'Richtig. Dieser Stand erdet dich sichtbar und spürbar – er wirkt souverän auf das Publikum und beruhigt dich selbst, weil Haltung in beide Richtungen wirkt.',
+                'Richtig. Dieser Stand erdet dich sichtbar und spürbar – er wirkt souverän auf das Publikum und macht dich meist selbst etwas sicherer, weil Haltung in beide Richtungen wirkt.',
             },
             {
               text: 'Gewicht locker auf ein Bein verlagert – das wirkt entspannt und nahbar.',
@@ -411,6 +431,26 @@ export const bodyLanguage: Module = {
           body: 'Die meisten Redner haben unbewusst eine Lieblingsseite, oft die mit den freundlich nickenden Gesichtern. Teile den Raum deshalb gedanklich in Zonen – links, Mitte, rechts, vorne, hinten – und wandere bewusst durch alle. In großen Räumen reicht es, in eine Zone zu blicken: Aus der Entfernung erkennt niemand genau, wen du ansiehst, und die Menschen dort fühlen sich gemeint.\n\nAm Besprechungstisch sind die Zonen die Personen. Hier folgt die Lieblingsseite oft der Hierarchie: Man spricht zum Ranghöchsten oder zum Fragesteller und vergisst die Stillen, etwa den Architekten oder die Key-User, die oft mitentscheiden. Bewährt hat sich ein einfaches Muster: Beginne die Antwort beim Fragesteller, nimm beim nächsten Gedanken die anderen dazu und kehre für den Schlusssatz zu ihm zurück.\n\nBlickkontakt braucht freie Augen. Trenne deshalb Lesen und Sprechen: erst auf die Notiz schauen, dann den Kopf heben, dann den Satz zu einer Person sagen.',
         },
         {
+          kind: 'flow',
+          title: 'Eine Frage am Tisch beantworten: Wohin geht der Blick?',
+          steps: [
+            {
+              label: 'Fragesteller',
+              text: 'Die Antwort beginnt bei der Person, die gefragt hat.',
+            },
+            {
+              label: 'Die anderen',
+              text: 'Beim nächsten Gedanken nimmst du die übrigen am Tisch dazu, auch die Stillen.',
+            },
+            {
+              label: 'Zurück zum Fragesteller',
+              text: 'Der Schlusssatz geht wieder an ihn.',
+            },
+          ],
+          caption:
+            'Der Blick wechselt mit dem Gedanken, nicht mitten im Satz. So bekommt jeder am Tisch einen Teil der Antwort.',
+        },
+        {
           kind: 'example',
           title: 'Qualifizierungsgespräch beim Kunden: zwei Gesprächspartner',
           bad: 'Die Projektleiterin stellt die Fragen, der Architekt sitzt daneben und schreibt mit. Malte beantwortet jede Frage ausschließlich in Richtung der Projektleiterin, auch als es um das Datenmodell geht. Nach zehn Minuten legt der Architekt den Stift weg.',
@@ -421,6 +461,30 @@ export const bodyLanguage: Module = {
           kind: 'text',
           heading: 'Präsenz vor dem ersten Wort',
           body: 'Deine Wirkung beginnt nicht mit dem ersten Satz, sondern mit dem Moment, in dem du nach vorne gehst oder in dem alle auf dich schauen. Der häufigste Anfängerfehler: loslegen, während man noch den Laptop anschließt oder zur Position läuft. Besser: hinstellen, Stand finden, zwei bis drei Sekunden in den Raum schauen, Blickkontakt mit zwei, drei Personen aufnehmen – und erst dann sprechen. Diese kurze Stille vor dem ersten Wort sammelt die Aufmerksamkeit und zeigt: Hier steht jemand, der weiß, was er tut. Technik und Folien richtest du deshalb vorher ein.',
+        },
+        {
+          kind: 'flow',
+          title: 'Die Sekunden vor dem ersten Wort',
+          steps: [
+            {
+              label: 'Hinstellen',
+              text: 'Nach vorne gehen und ankommen, ohne schon zu sprechen.',
+            },
+            {
+              label: 'Stand finden',
+              text: 'Erst wenn du ruhig stehst, geht es weiter.',
+            },
+            {
+              label: 'In den Raum schauen',
+              text: 'Zwei bis drei Sekunden, Blickkontakt mit zwei, drei Personen.',
+            },
+            {
+              label: 'Sprechen',
+              text: 'Erst jetzt kommt der erste Satz.',
+            },
+          ],
+          caption:
+            'Die ersten drei Schritte laufen in Stille ab. Sie sammelt die Aufmerksamkeit, bevor du etwas gesagt hast.',
         },
         {
           kind: 'text',
@@ -719,7 +783,32 @@ export const bodyLanguage: Module = {
         {
           kind: 'text',
           heading: 'Lampenfieber ist Startenergie',
-          body: 'Herzklopfen, feuchte Hände, flacher Atem vor dem Auftritt: Lampenfieber kennen sehr viele Menschen, auch erfahrene Redner und Profis auf großen Bühnen. Der Unterschied liegt nicht darin, ob jemand Lampenfieber hat, sondern wie er damit umgeht.\n\nLampenfieber ist keine Schwäche, sondern eine normale Stressreaktion. Dein Körper stellt sich auf eine wichtige Situation ein: Puls und Atmung gehen hoch, du wirst wacher und reagierst schneller. Etwas von dieser Aktivierung brauchst du für einen lebendigen Auftritt. Gegen die Aufregung anzukämpfen („Ich muss jetzt ruhig sein") klappt selten, denn der Körper wird nicht auf Befehl ruhig. Leichter ist es, sie umzudeuten: Das ist keine Angst, das ist Startenergie.\n\nViel Druck nimmt eine Erkenntnis, die die Psychologen Kenneth Savitsky und Thomas Gilovich Illusion der Transparenz nennen: Redner überschätzen, wie viel das Publikum von ihrer Nervosität bemerkt. Du spürst dein Herz rasen, die anderen sehen jemanden, der etwas schnell spricht.',
+          body: 'Herzklopfen, feuchte Hände, flacher Atem vor dem Auftritt: Lampenfieber kennen sehr viele Menschen, auch erfahrene Redner und Profis auf großen Bühnen. Der Unterschied liegt nicht darin, ob jemand Lampenfieber hat, sondern wie er damit umgeht.\n\nLampenfieber ist keine Schwäche, sondern eine normale Stressreaktion. Dein Körper stellt sich auf eine wichtige Situation ein: Puls und Atmung gehen hoch, du wirst wacher und reagierst schneller. Etwas von dieser Aktivierung brauchst du für einen lebendigen Auftritt. Gegen die Aufregung anzukämpfen („Ich muss jetzt ruhig sein") klappt selten, denn der Körper wird nicht auf Befehl ruhig. Leichter ist es, sie umzudeuten: Das ist keine Angst, das ist Startenergie.',
+        },
+        {
+          kind: 'cycle',
+          title: 'Warum „Bleib ruhig" nicht funktioniert',
+          steps: [
+            {
+              label: 'Aufregung spüren',
+              text: 'Herzklopfen, feuchte Hände, flacher Atem.',
+            },
+            {
+              label: 'Dagegen ankämpfen',
+              text: '„Ich muss jetzt ruhig sein."',
+            },
+            {
+              label: 'Unruhiger werden',
+              text: 'Der Körper wird nicht auf Befehl ruhig.',
+            },
+          ],
+          center: 'Der Kampf hält die Aufregung in Gang',
+          caption:
+            'Der Ausstieg liegt an der zweiten Station: umdeuten statt ankämpfen. „Das ist Startenergie."',
+        },
+        {
+          kind: 'text',
+          body: 'Viel Druck nimmt eine Erkenntnis, die die Psychologen Kenneth Savitsky und Thomas Gilovich Illusion der Transparenz nennen: Redner überschätzen, wie viel das Publikum von ihrer Nervosität bemerkt. Du spürst dein Herz rasen, die anderen sehen jemanden, der etwas schnell spricht.',
         },
         {
           kind: 'iceberg',
@@ -1014,7 +1103,7 @@ export const bodyLanguage: Module = {
               text: 'Du sagst offen und mit einem Lächeln: „Da ist mir gerade der Faden gerissen – wo war ich stehen geblieben?" Jemand ruft dir das Stichwort zu, und du machst weiter.',
               quality: 'ok',
               feedback:
-                'Das ist völlig in Ordnung und allemal besser als Panik – das Publikum reagiert auf so viel Ehrlichkeit fast immer wohlwollend. Es ist allerdings die Stufe zwei des Notfallplans: Versuche zuerst die unauffälligere Variante (atmen, Stille aushalten, zusammenfassen) – oft löst sie den Knoten, ohne dass jemand etwas merkt.',
+                'Das ist völlig in Ordnung und allemal besser als Panik – das Publikum reagiert auf so viel Ehrlichkeit fast immer wohlwollend. Es ist allerdings die dritte Stufe des Notfallplans: Versuche zuerst die unauffälligere Variante (atmen, Stille aushalten, zusammenfassen) – oft löst sie den Knoten, ohne dass jemand etwas merkt.',
             },
             {
               text: 'Du überspielst die Lücke, indem du hastig irgendetwas erzählst, das dir gerade einfällt, und blätterst dabei schnell durch deine Folien, bis etwas Bekanntes auftaucht.',

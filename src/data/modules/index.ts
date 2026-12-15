@@ -19,6 +19,7 @@ import { salesPsychology } from './16-sales-psychology'
 import { interviewMindset } from './17-interview-mindset'
 import { salaryNegotiation } from './18-salary-negotiation'
 import { workshopExperience } from './19-workshop-experience'
+import { everydayMindset } from './20-everyday-mindset'
 
 /** All learning modules in display order. */
 export const modules: Module[] = [
@@ -30,6 +31,7 @@ export const modules: Module[] = [
   conflictCommunication,
   negotiation,
   salaryNegotiation,
+  everydayMindset,
   presentationStructure,
   storytelling,
   rhetoricLanguage,

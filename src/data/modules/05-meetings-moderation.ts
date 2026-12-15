@@ -82,6 +82,26 @@ export const meetingsModeration: Module = {
           body: 'Die Agenda geht mit der Einladung raus – nicht fünf Minuten vorher. Sie enthält pro Punkt: die Leitfrage, den Zieltyp, die Zeit und wer den Punkt einbringt. Material, das gelesen sein muss, hängt an der Einladung, mit klarer Ansage („Bitte vorab lesen, wir setzen es voraus").\n\nBeim Teilnehmerkreis gilt: so klein wie möglich. Jede zusätzliche Person verlängert Diskussionen und verdünnt Verantwortung. Wer nur informiert werden muss, bekommt das Protokoll – nicht die Einladung. Für Entscheidungen hilft die Frage: Wer entscheidet, wer trägt bei, wer muss nur Bescheid wissen?\n\nKlare Rollen machen den Unterschied zwischen Gespräch und Arbeitssitzung: Die Moderation führt durch die Agenda, achtet auf Zeit und Beteiligung – und hält sich inhaltlich zurück. Das Protokoll hält Ergebnisse und Action Items fest, also die vereinbarten Aufgaben (vorher festlegen, nicht am Ende suchen). Der Timekeeper achtet auf die Uhr und kann die Moderation entlasten. Wichtig: Wer stark eigene inhaltliche Interessen hat, moderiert besser nicht selbst – oder macht transparent, wann er die Moderatorenrolle kurz verlässt („Jetzt spreche ich mal als Fachseite …").',
         },
         {
+          kind: 'circles',
+          title: 'Wer gehört in den Termin? Der Kreis in drei Ringen',
+          rings: [
+            {
+              label: 'Entscheidet',
+              items: ['im Raum', 'Termin richtet sich nach ihr'],
+            },
+            {
+              label: 'Trägt bei',
+              items: ['im Raum', 'etwa die Key-User'],
+            },
+            {
+              label: 'Muss nur Bescheid wissen',
+              items: ['keine Einladung', 'bekommt das Protokoll'],
+            },
+          ],
+          caption:
+            'Nur die beiden inneren Ringe sitzen im Termin. Der äußere erfährt das Ergebnis schriftlich.',
+        },
+        {
           kind: 'example',
           title: 'Meeting-Einladung an das Projektteam',
           good: 'Betreff: „Entscheidung Release-Termin – Mi 10:00–10:45, bitte Optionspapier vorab lesen"\n\nAgenda: 1. Entscheidung: Release am 15.11. halten oder auf KW 48 schieben? (30 Min, Grundlage: Optionspapier im Anhang, Entscheidung durch Produktleitung) – 2. Info: neuer Staging-Prozess (10 Min, Rückfragen) – Protokoll: Jana.',
@@ -402,6 +422,26 @@ export const meetingsModeration: Module = {
           kind: 'text',
           heading: 'Vielredner bremsen und den Zeitrahmen halten',
           body: 'Vielredner bremst man am besten mit Struktur statt Konfrontation: zusammenfassen und weitergeben („Dein Kernpunkt ist also die Datenqualität – danke! Was sagen die anderen dazu?"), Redezeiten für Runden vereinbaren oder die Person produktiv einbinden („Magst du deine drei wichtigsten Punkte am Flipchart notieren?"). Hilft das nicht, ist die freundlich-klare Unterbrechung legitim – sie schützt die Gruppe: „Ich unterbreche dich kurz, weil ich die anderen Perspektiven noch hören möchte."\n\nFür den Zeitrahmen gilt: Zeitansätze pro Agendapunkt sichtbar machen und rechtzeitig ansagen („Noch fünf Minuten für diesen Punkt"). Themen, die wichtig sind, aber nicht hierher gehören, wandern sichtbar in den Themenspeicher (Parkplatz) – so fühlt sich niemand abgewürgt, und das Meeting bleibt auf Kurs. Der Themenspeicher ist ein Versprechen, kein Mülleimer: Nach dem Termin klärst du, wann und wo jedes geparkte Thema behandelt wird. Läuft ein Punkt über, entscheidet die Moderation transparent: verlängern (und was dafür streichen?), vertagen oder in kleiner Runde klären.',
+        },
+        {
+          kind: 'flow',
+          title: 'Ein Thema parken, ohne es abzuwürgen',
+          steps: [
+            {
+              label: 'Anerkennen',
+              text: 'Sagen, dass der Punkt wichtig ist und heute den Rahmen sprengt.',
+            },
+            {
+              label: 'Sichtbar parken',
+              text: 'In den Themenspeicher schreiben, mit Zusage, bis wann du klärst, wo er hingehört.',
+            },
+            {
+              label: 'Zurückführen',
+              text: 'Sofort die offene Frage des Agendapunkts wieder stellen.',
+            },
+          ],
+          caption:
+            'Die Zusage im zweiten Schritt macht den Unterschied: Ohne sie ist der Themenspeicher ein Mülleimer.',
         },
         {
           kind: 'example',

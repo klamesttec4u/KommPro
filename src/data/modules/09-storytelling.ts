@@ -22,6 +22,22 @@ export const storytelling: Module = {
           body: 'Stell dir zwei Präsentationen zum selben Thema vor. Die erste beginnt: „Unsere Kundenzufriedenheit liegt bei 73 %, der NPS bei 21." (NPS, Net Promoter Score: die Bereitschaft, ein Unternehmen weiterzuempfehlen.) Die zweite beginnt: „Letzte Woche rief Frau Berger an – seit acht Jahren Kundin. Sie sagte: ‚Ich überlege zu kündigen, und ich erzähle Ihnen, warum.‘" Welche Eröffnung bleibt im Kopf?\n\nBei reinen Fakten verarbeitet das Publikum vor allem Sprachinformation und muss sie selbst einordnen. Bei einer Geschichte stellt es sich die Szene vor, fühlt mit der Person mit und verbindet das Gehörte mit eigenem Erleben – die Zuhörer erleben mit, statt nur zuzuhören. Hirn- und Leseforschung stützen das: Beim Verstehen von Geschichten arbeiten neben den Sprachbereichen auch Bereiche mit, die für Vorstellung, Emotion und eigenes Erleben zuständig sind, und erzählende Texte werden im Schnitt besser verstanden und erinnert als rein sachliche.\n\nWie groß dieser Vorsprung ist, hängt von Thema, Publikum und Geschichte ab. Feste Faktoren wie „22-mal besser erinnert", die in Ratgebern kursieren, haben keine belastbare Quelle. Verwende sie nicht, auch nicht in deiner eigenen Präsentation über Storytelling.',
         },
         {
+          kind: 'circles',
+          title: 'Was beim Zuhören mitarbeitet: Fakten und Geschichte im Vergleich',
+          rings: [
+            {
+              label: 'Reine Fakten',
+              items: ['Sprache verarbeiten', 'selbst einordnen'],
+            },
+            {
+              label: 'Geschichte: zusätzlich',
+              items: ['Szene vorstellen', 'mitfühlen', 'eigenes Erleben'],
+            },
+          ],
+          caption:
+            'Die Geschichte ersetzt das Verstehen nicht. Sie legt einen zweiten Ring darum, und an dem bleibt das Gehörte hängen.',
+        },
+        {
           kind: 'text',
           heading: 'Was eine Geschichte ausmacht',
           body: 'Nicht jede Anekdote ist eine Geschichte. Eine Geschichte braucht drei Zutaten: einen Helden, einen Konflikt und eine Auflösung. Der Held ist eine konkrete Person, mit der sich das Publikum identifizieren kann – im Business oft ein Kunde, ein Kollege oder das Team selbst, fast nie das eigene Produkt. Der Konflikt ist das Hindernis, das Problem, der Moment, in dem etwas auf dem Spiel steht. Die Auflösung zeigt, wie der Konflikt überwunden wurde – und was sich dadurch verändert hat.\n\nOhne Konflikt keine Spannung: „Wir haben die Software eingeführt und alles lief gut" ist keine Geschichte, sondern ein Statusbericht. „Drei Wochen vor dem Go-live fiel der Datenimport komplett aus – und das Team hatte genau ein Wochenende Zeit" – jetzt will man wissen, wie es weitergeht.',
@@ -58,6 +74,26 @@ export const storytelling: Module = {
           kind: 'text',
           heading: 'Wann Storytelling passt – und wann nicht',
           body: 'Storytelling ist ein Werkzeug, kein Allheilmittel. Es passt immer dann, wenn du überzeugen, motivieren oder Veränderung anstoßen willst: im Pitch, im Kickoff, bei der Vision für ein Projekt, beim Einstieg in eine Präsentation. Es passt nicht, wenn dein Publikum eine schnelle Entscheidung auf Faktenbasis erwartet: Im Statusmeeting will die Geschäftsführung die Ampelfarbe und die drei kritischen Punkte – keine Heldenreise.\n\nDie Faustregel: Geschichten öffnen Türen, Fakten schließen den Deal. Die beste Business-Kommunikation kombiniert beides – die Geschichte schafft Relevanz und Emotion, die Zahlen liefern die Absicherung für den Verstand.',
+        },
+        {
+          kind: 'flow',
+          title: 'Erst die Tür öffnen, dann absichern',
+          steps: [
+            {
+              label: 'Geschichte',
+              text: 'Ein echter Fall schafft Relevanz und Emotion.',
+            },
+            {
+              label: 'Zahlen',
+              text: 'Sie sichern ab, was die Geschichte gezeigt hat.',
+            },
+            {
+              label: 'Anliegen',
+              text: 'Jetzt kommst du zur Sache: deine Bitte oder dein Vorschlag.',
+            },
+          ],
+          caption:
+            'Im Statusmeeting dreht sich die Reihenfolge um: erst die Fakten, die Geschichte höchstens als ein Satz zur Begründung.',
         },
         {
           kind: 'example',
@@ -273,7 +309,7 @@ export const storytelling: Module = {
             'Du präsentierst der Geschäftsführung dein Konzept für ein neues Onboarding-Programm. Du hast 15 Minuten. Deine Daten zeigen: 30 % der neuen Mitarbeitenden kündigen im ersten Jahr, eine Nachbesetzung kostet rund 25.000 Euro. Wie steigst du ein?',
           choices: [
             {
-              text: 'Mit einer kurzen, echten Geschichte: „Lisa M. war unser Wunschkandidat – nach fünf Monaten war sie weg. In ihrem Austrittsgespräch sagte sie einen Satz, der mich nicht losgelassen hat …" Danach die Zahlen als Beleg, dass Lisa kein Einzelfall ist.',
+              text: 'Mit einer kurzen, echten Geschichte: „Lisa M. war unsere Wunschkandidatin – nach fünf Monaten war sie weg. In ihrem Austrittsgespräch sagte sie einen Satz, der mich nicht losgelassen hat …" Danach die Zahlen als Beleg, dass Lisa kein Einzelfall ist.',
               quality: 'best',
               feedback:
                 'Sehr gut: Die Geschichte macht das abstrakte Problem konkret und emotional greifbar, die Zahlen liefern direkt danach die rationale Absicherung. Genau diese Kombination überzeugt Entscheider – Herz zuerst, Verstand direkt hinterher.',
@@ -393,6 +429,34 @@ export const storytelling: Module = {
           kind: 'text',
           heading: 'Vorher-Nachher, Problem-Lösung-Nutzen und STAR',
           body: 'Das Vorher-Nachher-Muster ist die einfachste Story-Struktur: Zeichne die Welt vor der Veränderung (konkret, mit fühlbaren Schmerzpunkten), dann die Welt danach – und lass den Kontrast wirken. Es eignet sich perfekt für Referenzen und Erfolgsberichte.\n\nFür Pitches hat sich Problem-Lösung-Nutzen bewährt: Erst das Problem so schildern, dass das Publikum nickt („Genau das kenne ich!"), dann die Lösung in einem Satz, dann den Nutzen konkret und möglichst beziffert. Der häufigste Fehler: zu schnell zur Lösung springen, bevor das Problem wirklich schmerzt.\n\nFür Beispiele aus eigener Erfahrung – etwa im Bewerbungs- oder Qualifizierungsgespräch oder wenn du Kompetenz belegen willst – nutzt du die STAR-Struktur: Situation (Kontext in ein, zwei Sätzen), Task (deine Aufgabe oder Verantwortung), Action (was DU konkret getan hast), Result (das messbare Ergebnis). Hier stehst ausnahmsweise du im Mittelpunkt, denn gefragt ist dein Beitrag. STAR zwingt dich zum Punkt und verhindert, dass Beispiele im Ungefähren versanden.',
+        },
+        {
+          kind: 'flow',
+          title: 'STAR: ein eigenes Beispiel in vier Schritten',
+          steps: [
+            {
+              marker: 'S',
+              label: 'Situation',
+              text: 'Der Kontext in ein, zwei Sätzen.',
+            },
+            {
+              marker: 'T',
+              label: 'Task',
+              text: 'Deine Aufgabe oder Verantwortung.',
+            },
+            {
+              marker: 'A',
+              label: 'Action',
+              text: 'Was du selbst konkret getan hast.',
+            },
+            {
+              marker: 'R',
+              label: 'Result',
+              text: 'Das messbare Ergebnis.',
+            },
+          ],
+          caption:
+            'Das Gewicht liegt auf Action und Result. Dort steht „ich" und am Ende eine Zahl oder eine sichtbare Veränderung.',
         },
         {
           kind: 'table',

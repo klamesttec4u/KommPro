@@ -2,12 +2,15 @@ import { ChatIcon, CheckIcon, HighlighterIcon, XIcon } from '@/components/ui/ico
 import { assertNever } from '@/lib/assertNever'
 import type { TheoryBlock } from '@/types/content'
 
+import { CirclesDiagram } from './diagrams/CirclesDiagram'
+import { CycleDiagram } from './diagrams/CycleDiagram'
 import { FlowDiagram } from './diagrams/FlowDiagram'
 import { FourSidesDiagram } from './diagrams/FourSidesDiagram'
 import { IcebergDiagram } from './diagrams/IcebergDiagram'
 import { MatrixDiagram } from './diagrams/MatrixDiagram'
 import { PyramidDiagram } from './diagrams/PyramidDiagram'
 import { SlideComparison } from './diagrams/SlideComparison'
+import { SpectrumDiagram } from './diagrams/SpectrumDiagram'
 import { StairsDiagram } from './diagrams/StairsDiagram'
 import { ZopaDiagram } from './diagrams/ZopaDiagram'
 
@@ -208,6 +211,15 @@ export function TheoryBlockView({ block }: { block: TheoryBlock }) {
 
     case 'slides':
       return <SlideComparison block={block} />
+
+    case 'cycle':
+      return <CycleDiagram block={block} />
+
+    case 'circles':
+      return <CirclesDiagram block={block} />
+
+    case 'spectrum':
+      return <SpectrumDiagram block={block} />
 
     default:
       return assertNever(block)

@@ -58,6 +58,23 @@ export const conflictCommunication: Module = {
           body: 'Ein Sachkonflikt lässt sich mit Daten und Kriterien lösen, ein Beziehungskonflikt nicht. Viele Konflikte tarnen sich aber: Was wie ein Sachstreit über ein Software-Tool aussieht, ist oft ein Beziehungs- oder Anerkennungskonflikt darunter.\n\nDrei Anzeichen dafür: Die Argumente sind ausgetauscht, und nichts bewegt sich. Die Heftigkeit passt nicht zur Bedeutung der Frage. Und der Streit wandert: Kaum ist ein Punkt geklärt, taucht zwischen denselben Personen der nächste auf.',
         },
         {
+          kind: 'iceberg',
+          title: 'Der Streit um die Gutschriften-Freigabe: ein Sachkonflikt als Tarnung',
+          above: {
+            label: 'Vordergründig: ein Sachstreit',
+            items: ['Freigabe in der App oder in SAP?', 'Aufwand und Risiken beider Varianten'],
+          },
+          below: {
+            label: 'Darunter: worum es Herrn Brandt geht',
+            items: [
+              'Wer entscheidet über die Systemlandschaft?',
+              'Er wurde beim Projektstart nicht gefragt',
+            ],
+          },
+          caption:
+            'Dein Vergleich der Varianten beantwortet nur den Teil über der Wasserlinie. Deshalb bewegt er nichts.',
+        },
+        {
           kind: 'example',
           title: 'Zweiergespräch mit dem IT-Architekten des Kunden',
           bad: '„Ich habe die Varianten noch einmal gegenübergestellt, Herr Brandt. Die App-Lösung spart zwölf Tage Aufwand."',
@@ -506,6 +523,31 @@ export const conflictCommunication: Module = {
           body: 'Im Konflikt hört kaum jemand richtig zu – jeder nutzt die Redezeit des anderen, um das nächste Gegenargument vorzubereiten. Aktives Zuhören durchbricht dieses Muster: Du gibst mit eigenen Worten wieder, was du verstanden hast („Wenn ich dich richtig verstehe, ärgert dich vor allem, dass du erst aus der Mail davon erfahren hast?"), und benennst auch das Gefühl dahinter. Wichtig: Verstehen heißt nicht zustimmen. Du kannst die Wut eines Kollegen nachvollziehen und trotzdem in der Sache anderer Meinung bleiben. Aber erst wer sich verstanden fühlt, ist bereit, selbst wieder zuzuhören.\n\nEbenso wirksam: Gemeinsamkeiten betonen. In fast jedem Konflikt gibt es geteilte Interessen – beide wollen das Projekt zum Erfolg führen, beide wollen keine Nachtschichten, beide wollen den Kunden halten. Wer das ausspricht („Uns beiden geht es doch darum, dass die Abnahme klappt"), verschiebt das Bild von „ich gegen dich" zu „wir gegen das Problem".',
         },
         {
+          kind: 'cycle',
+          title: 'Warum es lauter wird: der Kreis aus Vorwurf und Gegenargument',
+          steps: [
+            {
+              label: 'Vorwurf',
+              text: 'Einer greift an, laut oder spitz.',
+            },
+            {
+              label: 'Gegenargument vorbereiten',
+              text: 'Der andere hört nicht zu, sondern legt sich seine Erwiderung zurecht.',
+            },
+            {
+              label: 'Rechtfertigung',
+              text: 'Sie kommt als nächster Angriff an.',
+            },
+            {
+              label: 'Sich ungehört fühlen',
+              text: 'Der Erste legt nach und wird lauter.',
+            },
+          ],
+          center: 'Das Gespräch dreht sich im Kreis',
+          caption:
+            'Aktives Zuhören unterbricht den Kreis an der zweiten Station: Wer sich verstanden fühlt, hört selbst wieder zu.',
+        },
+        {
           kind: 'example',
           title:
             'Testerin Miriam im Daily: „Ihr werft mir die Builds immer erst Freitagnachmittag über den Zaun!"',
@@ -548,6 +590,29 @@ export const conflictCommunication: Module = {
               'Den Kanal wechseln: anrufen oder einen Termin vorschlagen.',
             ],
           ],
+        },
+        {
+          kind: 'spectrum',
+          title: 'Zwischen Nachgeben und Zurückschießen',
+          lowPole: 'nachgeben',
+          highPole: 'zurückschießen',
+          zones: [
+            {
+              label: 'Nachgeben, damit Ruhe ist',
+              text: 'Du sagst etwas zu, nur damit es aufhört, und ärgerst dich danach.',
+            },
+            {
+              label: 'Deeskalieren',
+              text: 'Den Ärger anerkennen, in der Sache nichts zusagen, den nächsten Schritt nennen.',
+              highlight: true,
+            },
+            {
+              label: 'Sich rechtfertigen',
+              text: '„Das stimmt nicht." Der andere fühlt sich nicht gehört und wird lauter.',
+            },
+          ],
+          caption:
+            'Deeskalieren heißt weder zustimmen noch kontern: Du nimmst den Ärger ernst und bleibst in der Sache frei.',
         },
         {
           kind: 'example',

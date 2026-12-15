@@ -82,9 +82,9 @@ export const glossaryEntries: GlossaryEntry[] = [
     lessonId: 'meetings-facilitation',
   },
   {
-    term: 'Entscheidungsprotokoll',
+    term: 'Ergebnisprotokoll',
     definition:
-      'Knappes Protokoll, das nur Entscheidungen, Verantwortliche und Termine festhält (wer macht was bis wann) – statt das ganze Gespräch nachzuerzählen.',
+      'Knappes Protokoll, das nur Beschlüsse, offene Punkte und Action Items festhält (wer macht was bis wann) – statt wie ein Verlaufsprotokoll das ganze Gespräch nachzuerzählen.',
     lessonId: 'meetings-results',
   },
   {
@@ -189,6 +189,66 @@ export const glossaryEntries: GlossaryEntry[] = [
       'Die wichtigste Zeile jeder E-Mail: Sie entscheidet über Öffnen und Priorität. Gut ist, was Inhalt und erwartete Aktion vorab erkennen lässt.',
     lessonId: 'written-emails',
   },
+  {
+    term: 'Maximal- und Minimalziel',
+    definition:
+      'Doppeltes Ziel für ein schwieriges Gespräch, vorab festgelegt: was ideal wäre und was das Minimum ist, mit dem du das Gespräch beenden kannst.',
+    lessonId: 'feedback-difficult',
+  },
+  {
+    term: 'Vertagen',
+    definition:
+      'Ein festgefahrenes oder hitziges Gespräch bewusst unterbrechen und mit einem konkreten neuen Termin fortsetzen – kein Scheitern, sondern Gesprächsführung.',
+    lessonId: 'feedback-difficult',
+  },
+  {
+    term: 'Negativ-Verzerrung',
+    definition:
+      'Neutrale geschriebene Texte werden tendenziell negativer gelesen als gemeint, weil Tonfall und Mimik fehlen – Freundlichkeit muss deshalb in die Wortwahl.',
+    lessonId: 'written-tone',
+  },
+  {
+    term: 'Positiv formulieren',
+    definition:
+      'Schreiben, was geht und bis wann, statt was nicht geht („Das Dokument liegt Ihnen am Montag vor") – ohne Fakten zu verschweigen oder etwas zuzusagen, das du nicht halten kannst.',
+    lessonId: 'written-tone',
+  },
+  {
+    term: 'Asynchrone Kommunikation',
+    definition:
+      'Senden und Antworten sind zeitlich entkoppelt: Jeder schreibt und antwortet, wann es passt. Die Nachricht muss deshalb ohne Rückfrage verständlich sein, und niemand schuldet eine Antwort in Minuten.',
+    lessonId: 'written-chat',
+  },
+  {
+    term: 'Thread',
+    definition:
+      'Antwortstrang unter einer Chat-Nachricht, in dem die Diskussion zu genau diesem Thema bleibt – statt neuer Nachrichten, die den Kanal zerfasern.',
+    lessonId: 'written-chat',
+  },
+  {
+    term: 'Konfliktgespräch',
+    definition:
+      'Klärendes Gespräch mit festem Ablauf: vorbereiten, Rahmen schaffen, eigene Sicht als Ich-Botschaft schildern, Sicht des anderen erfragen, Lösung entwickeln, konkret vereinbaren.',
+    lessonId: 'conflict-talk',
+  },
+  {
+    term: 'Du-Botschaft',
+    definition:
+      'Vorwurf mit einem Urteil über die Person („Du lieferst ständig zu spät zu!") – löst Gegenangriff oder Rechtfertigung aus. Gegenstück zur Ich-Botschaft aus Beobachtung, Wirkung und Wunsch.',
+    lessonId: 'conflict-talk',
+  },
+  {
+    term: 'Dreischritt bei Einwänden',
+    definition:
+      'Grundmuster für Einwände im Gehaltsgespräch: den Einwand anerkennen, nachfragen, was dahintersteckt, und erst dann eine Lösung anbieten. Wer eine Lösung anbietet, bevor er nachgefragt hat, löst oft das falsche Problem.',
+    lessonId: 'salary-objections',
+  },
+  {
+    term: 'Präzedenzfall',
+    definition:
+      'Die Sorge der Führungskraft, dass eine Erhöhung für dich Forderungen im übrigen Team auslöst – oft der Hintergrund von „Andere bekommen auch nicht mehr". Du nimmst sie, indem du bei deiner veränderten Rolle bleibst, statt über Kollegen zu sprechen.',
+    lessonId: 'salary-objections',
+  },
 
   // --- Presentation ---
   {
@@ -218,8 +278,8 @@ export const glossaryEntries: GlossaryEntry[] = [
   {
     term: 'Elevator Pitch',
     definition:
-      'Kurzvorstellung einer Idee oder Person in der Dauer einer Aufzugsfahrt (30–120 Sekunden): Wer bist du, welches Problem löst du, was ist der Beweis, was soll passieren?',
-    lessonId: 'story-patterns',
+      'Kurzvorstellung einer Idee oder Person in der Dauer einer Aufzugsfahrt (30–120 Sekunden): Wer bist du, welches Problem löst du, was ist der Beweis, was soll passieren? Für die Selbstvorstellung im Gespräch: der 2-Minuten-Pitch aus Rolle, Relevanz und Beweis.',
+    lessonId: 'quali-pitch',
   },
   {
     term: 'Daten-Storytelling',
@@ -328,6 +388,48 @@ export const glossaryEntries: GlossaryEntry[] = [
     definition:
       'Zahlen so darstellen, dass die Aussage auf einen Blick erkennbar ist: das richtige Diagramm wählen, Unwichtiges entfernen, die Kernaussage hervorheben.',
     lessonId: 'slides-data',
+  },
+  {
+    term: 'Storytelling',
+    definition:
+      'Eine Botschaft über eine Geschichte vermitteln statt über eine Faktenliste: eine konkrete Person, ein Konflikt, eine Auflösung. Die Geschichte schafft Relevanz, die Zahlen sichern danach ab.',
+    lessonId: 'story-why',
+  },
+  {
+    term: 'Held, Konflikt, Auflösung',
+    definition:
+      'Die drei Zutaten, die aus einer Anekdote eine Geschichte machen: eine Person zum Mitfühlen, ein Moment, in dem etwas auf dem Spiel steht, und ein Ausgang, der zeigt, was sich verändert hat.',
+    lessonId: 'story-why',
+  },
+  {
+    term: 'Neutrale Grundposition',
+    definition:
+      'Ruheposition der Hände beim Präsentieren: locker auf Bauchnabelhöhe, leicht geöffnet oder locker aneinander. Von dort entstehen Gesten, und dorthin kehren sie zurück.',
+    lessonId: 'body-posture',
+  },
+  {
+    term: 'Übersprungshandlung',
+    definition:
+      'Unbewusste Bewegung, in die sich Anspannung entlädt – Stift klicken, Karten mischen, an Ringen drehen. Sie zieht Aufmerksamkeit vom Inhalt ab; das Gegenmittel sind leere Hände.',
+    lessonId: 'body-posture',
+  },
+  {
+    term: '7-38-55-Regel',
+    definition:
+      'Verbreitete Fehldeutung zweier Experimente von Albert Mehrabian (1967): Die Zahlen gelten nur für widersprüchliche Gefühlsbotschaften aus einzelnen Wörtern, nicht für Vorträge oder Fachgespräche.',
+    lessonId: 'body-posture',
+  },
+  {
+    term: 'Zugeben, zusichern, liefern',
+    definition:
+      'Formel für Fragen, deren Antwort du nicht kennst: die Lücke offen zugeben, eine Antwort bis zu einem festen Termin zusichern und sie dann wirklich liefern. Ein ertappter Bluff kostet mehr Glaubwürdigkeit als jede ehrliche Wissenslücke.',
+    lessonId: 'slides-questions',
+  },
+  {
+    term: 'Backup-Folie',
+    definition:
+      'Vorbereitete Folie nach dem letzten Slide oder im Anhang, die du nur zeigst, wenn eine erwartbare Detailfrage kommt. Sie hält den Hauptteil schlank und macht die Fragerunde zu einem starken Moment.',
+    lessonId: 'slides-questions',
   },
 
   // --- IT consulting ---
@@ -463,6 +565,42 @@ export const glossaryEntries: GlossaryEntry[] = [
       'Vier Schritte für hypothetische Fragen im Gespräch: einordnen (das Prinzip in einem Satz), echtes Beispiel, Vorgehen in Schritten, Grenze (wovon es abhängt). Fehlt das passende Beispiel, nennst du das nächstliegende und sagst das dazu.',
     lessonId: 'workshop-deep-dive',
   },
+  {
+    term: 'Vier Fragetypen im Quali-Gespräch',
+    definition:
+      'Fachliche, methodische, situative und kritische Fragen. Wer den Typ erkennt, antwortet gezielt: Bei fachlichen Fragen zählt Präzision, bei situativen das Vorgehen, bei kritischen die Souveränität.',
+    lessonId: 'quali-questions',
+  },
+  {
+    term: 'Rückfragen',
+    definition:
+      'Deine eigenen Fragen auf „Haben Sie noch Fragen?" am Ende des Gesprächs. Starke Rückfragen richten sich auf Projekt und Zusammenarbeit, etwa auf das wichtigste Ziel der nächsten Monate, und zeigen Seniorität.',
+    lessonId: 'quali-questions',
+  },
+  {
+    term: 'Dauer-„wir"',
+    definition:
+      'Inhaltlicher Fehler im Gespräch: Du erzählst alles in der Wir-Form, sodass dein eigener Beitrag unsichtbar bleibt. Du erkennst ihn daran, dass du bei „Und was war Ihr Teil?" erst überlegen musst.',
+    lessonId: 'mistakes-content',
+  },
+  {
+    term: 'Kleinreden',
+    definition:
+      'Gegenstück zum Übertreiben: Formulierungen wie „da habe ich nur zugearbeitet" nehmen deinen Leistungen die Beweiskraft. Besser nennst du nüchtern Rolle, Fakten und Ergebnis.',
+    lessonId: 'mistakes-content',
+  },
+  {
+    term: 'Drei Workshop-Geschichten',
+    definition:
+      'Drei vorbereitete Geschichten aus eigenen Workshops, die fast jede Workshop-Frage tragen: eine Planungsentscheidung, ein schwieriger Moment und ein messbares Ergebnis. Jede erzählst du nach STAR in 60 bis 90 Sekunden.',
+    lessonId: 'workshop-stories',
+  },
+  {
+    term: 'Rollenangabe',
+    definition:
+      'Die ehrliche Benennung deines Anteils an einem Workshop im ersten Satz der Geschichte: moderiert, co-moderiert, fachlich vorbereitet oder teilgenommen. Eine kleine, ehrliche Rolle ist stärker als eine große, die bei der Nachfrage zerbricht.',
+    lessonId: 'workshop-stories',
+  },
 
   // --- Mindset ---
   {
@@ -530,5 +668,91 @@ export const glossaryEntries: GlossaryEntry[] = [
     definition:
       'Zehn Minuten Nachbereitung direkt nach dem Gespräch: drei Dinge, die gut liefen, eine Sache fürs nächste Mal, offene Punkte – solange die Erinnerung frisch ist.',
     lessonId: 'mindset-routine',
+  },
+
+  // --- Everyday mindset ---
+  {
+    term: 'ABC-Modell',
+    definition:
+      'Modell nach Albert Ellis: Zwischen Auslöser (A) und Konsequenz (C) liegt die eigene Bewertung (B). Nicht die Situation bestimmt Gefühl und Verhalten, sondern das, was du dir dazu sagst – und das lässt sich prüfen.',
+    lessonId: 'everyday-inner-critic',
+  },
+  {
+    term: 'Innerer Kritiker',
+    definition:
+      'Die innere Stimme, die vor Blamage und Fehlern schützen will und dafür alte Regeln anwendet. Sie wird nicht bekämpft, sondern geprüft: anhören, an den Tatsachen messen, selbst entscheiden.',
+    lessonId: 'everyday-inner-critic',
+  },
+  {
+    term: 'Glaubenssatz',
+    definition:
+      'Überzeugung über dich oder die Welt, die sich wie Wissen anfühlt und deshalb nicht mehr überprüft wird, etwa „Wer fragt, zeigt, dass er es nicht kann".',
+    lessonId: 'everyday-inner-critic',
+  },
+  {
+    term: 'Denkfallen',
+    definition:
+      'Typische Denkfehler, in denen der innere Kritiker spricht: Gedankenlesen, Katastrophisieren, Schwarz-Weiß-Denken, Verallgemeinern und Sollte-Sätze. Zu jeder gehört eine Prüffrage, die den Gedanken an die Tatsachen bindet.',
+    lessonId: 'everyday-inner-critic',
+  },
+  {
+    term: 'Einflussbereich (Circle of Influence)',
+    definition:
+      'Nach Stephen Covey der Teil dessen, was dich beschäftigt, an dem du etwas ändern kannst. In der Fassung mit drei Kreisen: Kontrolle (entscheidest du), Einfluss (gestaltest du mit), Interesse (betrifft dich nur). Energie im Einflussbereich lässt ihn wachsen.',
+    lessonId: 'everyday-influence',
+  },
+  {
+    term: 'Kontrollüberzeugung',
+    definition:
+      'Begriff nach Julian Rotter: die Erwartung, ob das, was dir passiert, eher von deinem Handeln oder von äußeren Umständen abhängt. Keine feste Eigenschaft – sie verschiebt sich mit jeder Erfahrung, in der du etwas bewegst.',
+    lessonId: 'everyday-influence',
+  },
+  {
+    term: 'Proaktive Sprache',
+    definition:
+      'Sätze, die dich als jemanden beschreiben, der wählt: „Ich übernehme das, dafür verschiebt sich …" statt „Ich muss". Sie trennt Festes von Beweglichem und macht Folgen verhandelbar.',
+    lessonId: 'everyday-influence',
+  },
+  {
+    term: 'Erklärungsstil',
+    definition:
+      'Nach Martin Seligman die Art, wie du dir Rückschläge erklärst, geprüft an drei Fragen: Liegt es nur an mir (persönlich)? Bleibt es so (dauerhaft)? Betrifft es alles (allumfassend)? Ein realistischer Stil beantwortet jede einzeln.',
+    lessonId: 'everyday-setbacks',
+  },
+  {
+    term: 'Selbstmitgefühl',
+    definition:
+      'Nach Kristin Neff: nach einem Fehler mit sich sprechen wie mit einer geschätzten Kollegin – freundlich, im Wissen, dass Fehler allen passieren, und ohne das Gefühl wegzudrücken. Keine Ausrede: Der Fehler bleibt so groß, wie er ist.',
+    lessonId: 'everyday-setbacks',
+  },
+  {
+    term: 'Schuld vs. Scham',
+    definition:
+      'Schuld sagt „Ich habe etwas falsch gemacht" und führt zum Beheben. Scham sagt „Ich bin falsch" und führt zu Rückzug oder Abwehr. Nach einem Fehler hält „habe gemacht" das Lernen offen.',
+    lessonId: 'everyday-setbacks',
+  },
+  {
+    term: 'Innere Antreiber',
+    definition:
+      'Fünf verinnerlichte Gebote nach Taibi Kahler: „Sei perfekt", „Mach es allen recht", „Sei stark", „Streng dich an", „Beeil dich". Nützlich, bis sie zur Bedingung werden – dagegen hilft eine Erlaubnis wie „Gut genug für den Zweck ist gut genug".',
+    lessonId: 'everyday-boundaries',
+  },
+  {
+    term: 'Positives Nein (Ja – Nein – Ja)',
+    definition:
+      'Aufbau nach William Ury: Ja zu dem, was dir wichtig ist, Nein zur Anfrage, Ja zu einer Alternative. Lehnt die Anfrage ab und nicht den Menschen.',
+    lessonId: 'everyday-boundaries',
+  },
+  {
+    term: 'Selbstsicheres Verhalten',
+    definition:
+      'Die Mitte zwischen passiv (Ja sagen und Nein meinen) und aggressiv (abwehren auf Kosten des anderen): klar sagen, was geht und was nicht, und dabei freundlich bleiben.',
+    lessonId: 'everyday-boundaries',
+  },
+  {
+    term: 'Sozialer Vergleich',
+    definition:
+      'Nach Leon Festinger schätzen wir uns über den Vergleich mit anderen ein. Unfair wird er, wenn du dein Inneres (Zweifel, Entwürfe) mit dem fertigen Ergebnis der anderen vergleichst. Besser: aus dem Urteil eine konkrete Frage machen.',
+    lessonId: 'everyday-boundaries',
   },
 ]

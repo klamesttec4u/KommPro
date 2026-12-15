@@ -99,12 +99,53 @@ export type TheoryBlock =
     }
   /** The same slide before and after, drawn as two small slide mock-ups */
   | { kind: 'slides'; title: string; bad: SlideMock; good: SlideMock; note?: string }
+  /** A closed loop of three to six stations, e.g. thought, feeling, behaviour, result */
+  | {
+      kind: 'cycle'
+      title: string
+      steps: CycleStep[]
+      /** What the loop produces or reinforces, shown in its middle */
+      center?: string
+      caption?: string
+    }
+  /** Two or three nested rings, listed from the innermost outwards */
+  | { kind: 'circles'; title: string; rings: CircleRing[]; caption?: string }
+  /** A scale between two poles with three to five zones, in order from the low pole */
+  | {
+      kind: 'spectrum'
+      title: string
+      /** Name of the left end, e.g. "passiv" */
+      lowPole: string
+      /** Name of the right end, e.g. "aggressiv" */
+      highPole: string
+      zones: SpectrumZone[]
+      caption?: string
+    }
 
 export interface FlowStep {
   /** Shown in the circle instead of the running number, e.g. "S" for a STAR step */
   marker?: string
   label: string
   text?: string
+}
+
+export interface CycleStep {
+  label: string
+  text?: string
+}
+
+export interface CircleRing {
+  /** Name of the ring, e.g. "Einflussbereich" */
+  label: string
+  /** Two to five short entries; keep them brief, they are drawn as chips */
+  items: string[]
+}
+
+export interface SpectrumZone {
+  label: string
+  text: string
+  /** Marks the zone the lesson recommends */
+  highlight?: boolean
 }
 
 export interface IcebergPart {

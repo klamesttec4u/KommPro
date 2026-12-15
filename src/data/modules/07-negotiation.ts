@@ -479,11 +479,31 @@ export const negotiation: Module = {
           body: 'Wo innerhalb der ZOPA ihr landet, beeinflusst vor allem der Anker: das erste konkrete Angebot. Der Ankereffekt ist in der Forschung gut belegt. Die zuerst genannte Zahl zieht das Ergebnis in ihre Richtung, selbst wenn alle Beteiligten wissen, dass sie taktisch gewählt ist. Wenn du den Markt gut kennst, setze den ersten Anker deshalb selbst, ambitioniert, aber begründbar. Ein Anker ohne Begründung wirkt unseriös. Ein Anker mit nachvollziehbarer Herleitung („auf Basis der Marktpreise für vergleichbare Projekte") verschiebt den Rahmen zu deinen Gunsten.\n\nWirst du selbst geankert, verhandelst du nicht an der fremden Zahl entlang: Jedes Gegenangebot in ihrer Nähe bestätigt ihren Rahmen. Ignorieren hilft auch nicht, die Zahl steht im Raum und wirkt weiter. Benenne den Anker und rahme neu: „Die Zahl überrascht mich. Lassen Sie uns erst klären, welcher Leistungsumfang dahintersteckt, bevor wir über Preise sprechen." Dann setzt du einen begründeten Gegenanker. Auch das scheinbar faire Treffen in der Mitte hängt ganz davon ab, wo der erste Anker lag.',
         },
         {
+          kind: 'flow',
+          title: 'Die andere Seite ankert zuerst: drei Schritte statt Gegenangebot',
+          steps: [
+            {
+              label: 'Benennen',
+              text: '„Die Zahl überrascht mich."',
+            },
+            {
+              label: 'Neu rahmen',
+              text: 'Erst den Leistungsumfang klären, dann über Preise sprechen.',
+            },
+            {
+              label: 'Gegenanker setzen',
+              text: 'Die eigene Zahl nennen, mit Begründung.',
+            },
+          ],
+          caption:
+            'Ein Gegenangebot in der Nähe der fremden Zahl kommt in keinem Schritt vor: Es würde ihren Rahmen bestätigen.',
+        },
+        {
           kind: 'example',
           title: 'Frau Petersen im Angebotsgespräch: „Unser Rahmen liegt bei 950 Euro."',
           bad: '„950 ist schwierig für uns. Könnten wir uns bei 1.050 treffen?"',
           good: '„950 liegt deutlich unter unserer Kalkulation. Bevor wir über Zahlen reden: Ist in Ihrem Rahmen ein Team vorgesehen, das Ihre App und die SAP-Anbindung schon kennt? Genau dafür stehen die 1.150 Euro. Das ist auch der Satz, zu dem wir die erste Ausbaustufe geliefert haben."',
-          note: 'Die erste Antwort nimmt 950 als Ausgangspunkt, und jede Mitte liegt nun unter deiner Schmerzgrenze. Die zweite benennt den Anker, klärt den Umfang und setzt einen Gegenanker mit einem Maßstab, den der Kunde selbst kennt.',
+          note: 'Die erste Antwort nimmt 950 als Ausgangspunkt, und jede Mitte liegt nun dicht an deiner Schmerzgrenze von 980 Euro statt an deinem Ziel. Die zweite benennt den Anker, klärt den Umfang und setzt einen Gegenanker mit einem Maßstab, den der Kunde selbst kennt.',
         },
         {
           kind: 'example',
@@ -700,7 +720,7 @@ export const negotiation: Module = {
               text: 'Du stimmst zähneknirschend zu: Die Migration wäre eh anstrengend, und der Account Manager sagt ja, dass kaum Spielraum ist.',
               quality: 'bad',
               feedback:
-                'Du abschließt deutlich schlechter als deine BATNA – der Kardinalfehler. „Kaum Spielraum" ist eine Behauptung, kein Fakt, und Wechselaufwand hast du in den 85.000 bereits eingerechnet. Ohne den Vergleich zu nutzen, war deine ganze Vorbereitung umsonst.',
+                'Du schließt deutlich schlechter ab als deine BATNA – der Kardinalfehler. „Kaum Spielraum" ist eine Behauptung, kein Fakt, und Wechselaufwand hast du in den 85.000 bereits eingerechnet. Ohne den Vergleich zu nutzen, war deine ganze Vorbereitung umsonst.',
             },
           ],
         },
@@ -806,6 +826,23 @@ export const negotiation: Module = {
           kind: 'text',
           heading: 'Einwand oder Vorwand?',
           body: 'Ein Einwand ist ein echtes sachliches Bedenken: Der andere hat ein reales Problem mit deinem Vorschlag (Budget, Risiko, Aufwand) und ist bei einer guten Antwort gesprächsbereit. Ein Vorwand ist ein vorgeschobener Grund: Die wahre Ablehnung liegt woanders (keine Entscheidungsbefugnis, kein Vertrauen, kein Interesse, eine schlechte Erfahrung), wird aber nicht ausgesprochen. Am Thema erkennst du den Unterschied nicht und am Tonfall auch nicht: Ein Preiseinwand kann eine echte Budgetgrenze sein oder fehlendes Vertrauen verdecken.\n\nGegen Vorwände kannst du nicht anargumentieren. Widerlegst du einen, taucht sofort der nächste auf. Der klassische Test ist die hypothetische Frage: „Angenommen, wir lösen das Budgetthema – würden Sie dann starten?" Kommt ein klares Ja, war es ein echter Einwand, und du weißt, woran du arbeiten musst. Kommt ein Zögern oder ein „Na ja, da wäre auch noch …", liegt das eigentliche Hindernis woanders. Das erfragst du dann behutsam.',
+        },
+        {
+          kind: 'iceberg',
+          title: 'Herr Vogt in der Demo: der Vorwand und der Grund dahinter',
+          above: {
+            label: 'Ausgesprochen: der Vorwand',
+            items: ['„Das ist uns zu teuer."', '„Excel funktioniert doch auch."'],
+          },
+          below: {
+            label: 'Nicht ausgesprochen: das Hindernis',
+            items: [
+              'Vor zwei Jahren ist ein Tool gescheitert, das er eingeführt hatte',
+              'Er will kein zweites Mal vor der Geschäftsführung stehen',
+            ],
+          },
+          caption:
+            'Jedes Argument zum Preis trifft nur den Teil über der Wasserlinie. Die hypothetische Frage zeigt, ob darunter noch etwas liegt.',
         },
         {
           kind: 'example',

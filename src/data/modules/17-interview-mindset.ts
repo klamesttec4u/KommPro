@@ -98,6 +98,29 @@ export const interviewMindset: Module = {
           body: 'Augenhöhe heißt Respekt in beide Richtungen: Du nimmst dein Gegenüber ernst – und dich selbst auch. Arroganz kippt diese Waage: andere belehren, Fragen als „trivial" abtun, ins Wort fallen, den Kunden spüren lassen, dass er froh sein kann, dich zu bekommen. Das ist keine Stärke, sondern meist dieselbe Unsicherheit in anderer Verkleidung.\n\nEin einfacher Test für jede Formulierung: Würdest du so mit einer geschätzten Kollegin sprechen? Wenn ja, bist du auf Augenhöhe. Wenn du dich kleiner machen würdest, ist es Bittsteller-Ton. Wenn du sie belehren würdest, ist es Arroganz.',
         },
         {
+          kind: 'spectrum',
+          title: 'Zwischen Kleinmachen und Belehren',
+          lowPole: 'dich kleinmachen',
+          highPole: 'den anderen kleinmachen',
+          zones: [
+            {
+              label: 'Bittsteller-Ton',
+              text: '„Ich hoffe, das reicht." Du nimmst dein Gegenüber ernst, aber dich selbst nicht.',
+            },
+            {
+              label: 'Augenhöhe',
+              text: 'Respekt in beide Richtungen: so, wie du mit einer geschätzten Kollegin sprichst.',
+              highlight: true,
+            },
+            {
+              label: 'Arroganz',
+              text: 'Belehren, ins Wort fallen, Fragen als „trivial" abtun.',
+            },
+          ],
+          caption:
+            'Der Kollegen-Test zeigt dir bei jeder Formulierung, ob du in der Mitte bist oder zu einer Seite gekippt.',
+        },
+        {
           kind: 'flow',
           title: 'In den Bittsteller-Ton gerutscht: vier Schritte zurück',
           steps: [
@@ -395,6 +418,29 @@ export const interviewMindset: Module = {
           kind: 'text',
           heading: 'Mittlere Anspannung ist dein Bestzustand',
           body: 'Das Ziel ist nicht null Nervosität. Das Yerkes-Dodson-Gesetz beschreibt den Zusammenhang zwischen Anspannung und Leistung als umgekehrtes U: Bei zu wenig Aktivierung bist du flach und unkonzentriert, bei zu viel blockierst du – die beste Leistung liegt in der Mitte.\n\nFür dich heißt das: Ein spürbar schnellerer Puls vor dem Gespräch ist kein Alarmsignal, sondern genau der Zustand, in dem du wach, schnell und präsent bist. Eingreifen musst du erst, wenn es darüber hinausgeht – wenn die Gedanken rasen oder der Atem flach wird. Dann ist die Atmung dein Regler nach unten.',
+        },
+        {
+          kind: 'spectrum',
+          title: 'Anspannung und Leistung: die Mitte ist das Ziel',
+          lowPole: 'kaum Anspannung',
+          highPole: 'sehr hohe Anspannung',
+          zones: [
+            {
+              label: 'Zu wenig',
+              text: 'Du bist flach und unkonzentriert.',
+            },
+            {
+              label: 'Mittlere Anspannung',
+              text: 'Der Puls ist spürbar schneller. Du bist wach, schnell und präsent.',
+              highlight: true,
+            },
+            {
+              label: 'Zu viel',
+              text: 'Die Gedanken rasen, der Atem wird flach, du blockierst. Jetzt regelt die Atmung herunter.',
+            },
+          ],
+          caption:
+            'Das umgekehrte U als Skala: Eingreifen musst du erst rechts von der Mitte, nicht schon beim ersten Herzklopfen.',
         },
         {
           kind: 'text',
@@ -748,6 +794,31 @@ export const interviewMindset: Module = {
           kind: 'text',
           heading: 'Eine schwache Antwort ist kein verlorenes Gespräch',
           body: 'Das eigentliche Risiko einer missglückten Antwort ist nicht die Antwort selbst, sondern das Grübeln danach. Während du innerlich noch bei Frage vier hängst, beantwortest du Frage fünf und sechs mit halber Aufmerksamkeit – und aus einem Ausrutscher werden drei.\n\nIm Sport gibt es dafür ein Prinzip: nächster Punkt. Tennisspieler trainieren, einen verlorenen Ballwechsel abzuhaken, bevor sie wieder aufschlagen. Dein Reset dauert drei Sekunden: einmal ausatmen, beide Füße auf den Boden, volle Aufmerksamkeit auf die neue Frage. Bewertet wird am Ende der Gesamteindruck – eine schwache Antwort unter zwölf geht darin unter, drei fahrige Folgeantworten nicht.\n\nUnd: Du darfst korrigieren. „Ich möchte meine Antwort von eben noch präzisieren: …" – in einem Satz, an passender Stelle. Das wirkt nicht wie ein Schuldeingeständnis, sondern wie jemand, der mitdenkt und sauber arbeitet.',
+        },
+        {
+          kind: 'cycle',
+          title: 'Wie aus einem Ausrutscher drei werden',
+          steps: [
+            {
+              label: 'Eine Antwort missglückt',
+              text: 'Du merkst es sofort.',
+            },
+            {
+              label: 'Du grübelst weiter',
+              text: 'Innerlich hängst du noch bei der alten Frage.',
+            },
+            {
+              label: 'Halbe Aufmerksamkeit',
+              text: 'Die neue Frage hörst du nur zum Teil.',
+            },
+            {
+              label: 'Die nächste Antwort wird fahrig',
+              text: 'Und das Grübeln hat neuen Stoff.',
+            },
+          ],
+          center: 'Ausstieg: nächster Punkt',
+          caption:
+            'Den Kreis unterbrichst du nach der ersten Station: ausatmen, Füße auf den Boden, volle Aufmerksamkeit auf die neue Frage.',
         },
         {
           kind: 'text',
@@ -1168,6 +1239,33 @@ export const interviewMindset: Module = {
           kind: 'text',
           heading: 'Was du kontrollierst – und was nicht',
           body: 'Ein großer Teil des Drucks entsteht, weil du dich für das Ergebnis verantwortlich fühlst. Aber die Zusage liegt nur zum Teil in deiner Hand. Du kontrollierst deine Vorbereitung, die Klarheit deiner Antworten, deine Fragen, deine Pünktlichkeit und dein Nachfassen. Du kontrollierst nicht das Budget, den internen Wunschkandidaten, den Tagessatz der Mitbewerber oder einen Projektstopp eine Woche später.\n\nMiss dich deshalb an Prozesszielen statt an Ergebniszielen. Ein Ergebnisziel lautet: „Ich bekomme das Projekt." Ein Prozessziel lautet: „Ich erzähle meine drei Storys sauber nach STAR, halte nach jeder Antwort die Pause aus und stelle zwei gute Rückfragen." Das erste kannst du nur erhoffen, das zweite kannst du erreichen – und nur daran lässt sich ehrlich ablesen, ob du gut warst. Ein starkes Gespräch kann mit einer Absage enden und ein mittelmäßiges mit einer Zusage.',
+        },
+        {
+          kind: 'circles',
+          title: 'Was in deiner Hand liegt – und was nicht',
+          rings: [
+            {
+              label: 'In deiner Hand',
+              items: [
+                'Vorbereitung',
+                'Klarheit deiner Antworten',
+                'deine Fragen',
+                'Pünktlichkeit',
+                'Nachfassen',
+              ],
+            },
+            {
+              label: 'Nicht in deiner Hand',
+              items: [
+                'Budget',
+                'interner Wunschkandidat',
+                'Tagessatz der Mitbewerber',
+                'Projektstopp eine Woche später',
+              ],
+            },
+          ],
+          caption:
+            'Prozessziele liegen im inneren Kreis. Die Zusage hängt auch vom äußeren ab – deshalb taugt sie nicht als Maßstab.',
         },
         {
           kind: 'text',
