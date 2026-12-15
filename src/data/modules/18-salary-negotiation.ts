@@ -4,7 +4,7 @@ export const salaryNegotiation: Module = {
   id: 'salary-negotiation',
   title: 'Gehaltsverhandlung im Unternehmen',
   description:
-    'Mehr Gehalt beim eigenen Arbeitgeber: den richtigen Zeitpunkt wählen, das Gespräch per Mail anfragen, Marktwert und Leistungsbilanz vorbereiten, souverän fordern, Einwände der Führungskraft beantworten – und das Ergebnis sauber festhalten, auch wenn es zunächst ein Nein ist.',
+    'Mehr Gehalt beim eigenen Arbeitgeber: den richtigen Zeitpunkt wählen, das Gespräch per Mail anfragen, Marktwert und Leistungsbilanz vorbereiten, als Verhandlungspartner statt als Bittsteller ins Gespräch gehen, souverän fordern, Einwände der Führungskraft beantworten – und das Ergebnis sauber festhalten, auch wenn es zunächst ein Nein ist.',
   category: 'communication',
   lessons: [
     {
@@ -799,6 +799,500 @@ export const salaryNegotiation: Module = {
             'Mein Achievement enthält mindestens ein messbares Ergebnis.',
             'Der T-Satz stützt sich auf S, E und A statt auf Adjektive und nennt den Nutzen für das Unternehmen.',
             'Der T-Satz leitet erkennbar zur Gehaltsforderung über.',
+          ],
+        },
+      ],
+    },
+    {
+      id: 'salary-mindset',
+      title: 'Mindset: vom Bittsteller zum Verhandlungspartner',
+      theory: [
+        {
+          kind: 'text',
+          heading: 'Alles vorbereitet – und die Mail bleibt im Entwurf',
+          body: 'Mitte September. Deine Leistungsbilanz steht, die Marktdaten liegen vor, auf dem Zettel stehen drei Zahlen: 73.500, 70.000, 68.000. Die Termin-Mail an deine Teamleiterin Kerstin liegt seit zwei Wochen im Entwurfsordner. Jeden Morgen findest du einen Grund, sie nicht abzuschicken: „Gerade ist die Stimmung schlecht wegen des verlorenen Kunden." „Eigentlich geht es mir doch gut." „Wenn sie Nein sagt, ist die Zusammenarbeit danach komisch."\n\nIm Oktober wird das Budget für das nächste Jahr verteilt, ohne deine Zahl. Im Januar bekommst du die pauschalen zwei Prozent, die alle bekommen.\n\nAn der Vorbereitung hat nichts gefehlt. Aufgehalten haben dich drei Sätze, die du dir selbst gesagt hast. Dieselben Sätze sorgen später im Gespräch dafür, dass du dich für dein Anliegen entschuldigst, eine Spanne nennst oder deine Zahl zurücknimmst, bevor jemand widersprochen hat. Diese Lektion behandelt die Haltung, mit der du in die Verhandlung gehst: vor dem Termin, im Gespräch und danach.',
+        },
+        {
+          kind: 'text',
+          heading: 'Was du über Geld und Fordern gelernt hast',
+          body: 'Kaum ein Thema ist so stark mit ungeschriebenen Regeln belegt wie Geld. „Über Geld spricht man nicht." „Wer mehr will, ist undankbar." „Gute Arbeit wird von allein gesehen." Solche Sätze hast du nicht geprüft, du hast sie übernommen – aus der Familie, aus der Schule, aus dem ersten Job. Sie fühlen sich nicht wie Meinungen an, sondern wie Anstand.\n\nIn der Psychologie heißen solche Überzeugungen Glaubenssätze. Die Lektion „Der innere Kritiker" im Modul „Mindset im Berufsalltag" zeigt, wie sie entstehen und wie du sie prüfst. Für die Gehaltsverhandlung sind fünf besonders verbreitet. Jeder enthält einen wahren Kern und übersieht etwas Entscheidendes.',
+        },
+        {
+          kind: 'table',
+          headers: ['Der Gedanke', 'Was er übersieht', 'Nüchterner Satz stattdessen'],
+          rows: [
+            [
+              '„Wer mehr fordert, ist undankbar."',
+              'Dankbarkeit und Gehalt sind zwei Themen. Du kannst gern dort arbeiten und trotzdem marktgerecht bezahlt werden wollen.',
+              '„Ich arbeite gern hier. Und mein Gehalt soll zu meiner heutigen Rolle passen."',
+            ],
+            [
+              '„Gute Arbeit wird von allein gesehen."',
+              'Deine Führungskraft führt zehn Leute und ein Budget. Wer nichts sagt, gilt als zufrieden.',
+              '„Wenn ich es nicht anspreche, tut es niemand für mich."',
+            ],
+            [
+              '„Wenn ich frage, belaste ich die Beziehung."',
+              'Gehaltsgespräche gehören zur Arbeit einer Führungskraft. Belastend sind Vorwürfe und Drohungen, nicht ein sachliches Anliegen.',
+              '„Ein begründetes Anliegen ist ein normaler Vorgang."',
+            ],
+            [
+              '„Bin ich das überhaupt wert?"',
+              'Verhandelt wird der Preis für eine Rolle am Markt, nicht dein Wert als Mensch.',
+              '„Der Markt zahlt für diese Rolle 68.000 bis 76.000 Euro."',
+            ],
+            [
+              '„Gerade ist kein guter Zeitpunkt."',
+              'Einen Zeitpunkt ohne Gegenargument gibt es nie. Entscheidend ist, wann das Budget verteilt wird.',
+              '„Das Budget wird im Oktober festgelegt. Also frage ich im September."',
+            ],
+          ],
+        },
+        {
+          kind: 'cycle',
+          title: 'Wie du gegen dich selbst verhandelst',
+          steps: [
+            {
+              label: 'Gedanke',
+              text: '„Eigentlich steht mir das nicht zu."',
+            },
+            {
+              label: 'Gefühl',
+              text: 'Scham und Unbehagen, sobald es um Geld geht.',
+            },
+            {
+              label: 'Verhalten',
+              text: 'Entschuldigen, eine Spanne nennen, die Zahl selbst zurücknehmen.',
+            },
+            {
+              label: 'Ergebnis',
+              text: 'Eine kleine Anpassung oder „Schauen wir nächstes Jahr".',
+            },
+          ],
+          center: '„Siehst du – mehr war nicht drin."',
+          caption:
+            'Das Ergebnis sieht aus wie ein Beweis für den Gedanken. Entstanden ist es durch dein Verhalten: Die Führungskraft hat nur angenommen, was du ihr angeboten hast.',
+        },
+        {
+          kind: 'text',
+          heading: 'Marktwert ist nicht Selbstwert',
+          body: 'Die wichtigste Trennung dieser Lektion: Dein Gehalt ist der Preis, den ein Markt für eine Rolle mit bestimmter Verantwortung zahlt. Es ist kein Maß für deinen Wert als Mensch, keine Belohnung für Fleiß und kein Gefallen deiner Führungskraft.\n\nWer beides vermischt, macht aus jeder Zahl eine Aussage über sich selbst. „73.500 Euro" wird zu „Bin ich so viel wert?", und der Einwand „Dafür ist kein Budget da" wird zu „Du bist es nicht wert". So entsteht die Scham vor der eigenen Forderung und die Kränkung beim ersten Widerspruch.\n\nWer trennt, kann über die Zahl sprechen wie über ein Projektbudget: mit Belegen, mit Spielraum, ohne dass es persönlich wird. Die Trennung gilt in beide Richtungen. Ein Nein macht dich nicht kleiner, und ein hohes Gehalt macht niemanden zu einem besseren Menschen.\n\nEin einfacher Test hilft, wenn sich deine Forderung unverschämt anfühlt: Stell dir eine Kollegin vor, mit deiner Rolle, deinen Ergebnissen und deinen Marktdaten. Wäre die Zahl für sie angemessen? Verhandlungsstudien zeigen, dass viele Menschen für andere deutlich entschlossener verhandeln als für sich selbst. Der Test nutzt das: Wenn die Zahl für sie in Ordnung ist, ist sie es auch für dich.',
+        },
+        {
+          kind: 'example',
+          title: 'Selbstgespräch vor dem Absenden der Termin-Mail',
+          bad: '„Eigentlich geht es mir doch gut, andere verdienen weniger. Und gerade ist die Stimmung sowieso schlecht. Ich warte lieber bis zum Jahresgespräch."',
+          good: '„Ich leite seit März das Portalprojekt, und der Markt zahlt für diese Rolle 68.000 bis 76.000 Euro. Das Budget wird im Oktober festgelegt. Ich schicke die Mail heute."',
+          note: 'Der erste Gedanke klingt bescheiden und vernünftig, enthält aber kein einziges Argument zur Sache – nur Gründe, nicht zu fragen. Der zweite besteht aus drei Tatsachen aus deiner Vorbereitung und einer Entscheidung.',
+        },
+        {
+          kind: 'text',
+          heading: 'Geschäftstermin, kein Bittgang – und kein Tribunal',
+          body: 'Aus der Trennung von Marktwert und Selbstwert ergibt sich die Haltung für das Gespräch. Du bist Verhandlungspartner: Du bringst ein Anliegen mit Belegen und einer Zahl, und ihr sucht gemeinsam, was möglich ist. Für deine Führungskraft ist das ein Geschäftstermin wie eine Budgetrunde oder eine Projektplanung.\n\nVon dieser Mitte kann man auf zwei Seiten abrutschen. Der Bittsteller macht sich klein und hofft auf Wohlwollen. Der Ankläger macht sich groß und verlangt Wiedergutmachung: für Überstunden, für ausgebliebene Anerkennung, für den Kollegen, der mehr verdient. Die Anklage entsteht meist aus langem Schweigen. Wer zwei Jahre lang nichts gesagt hat, kommt mit zwei Jahren Ärger ins Gespräch.\n\nBeide Haltungen machen das Gespräch persönlich und der Führungskraft die Zustimmung schwer. Dem Bittsteller kann sie bequem absagen. Vor dem Ankläger muss sie sich verteidigen – und wer sich verteidigt, sucht keine Lösung mehr.',
+        },
+        {
+          kind: 'spectrum',
+          title: 'Drei Haltungen im Gehaltsgespräch',
+          lowPole: 'sich kleinmachen',
+          highPole: 'anklagen',
+          zones: [
+            {
+              label: 'Bittsteller',
+              text: 'Du bittest um einen Gefallen und entschuldigst dich dafür. Ein Zögern der Führungskraft nimmst du als Nein.',
+            },
+            {
+              label: 'Verhandlungspartner',
+              text: 'Du bringst Belege und eine Zahl. Ein Einwand ist für dich der Anfang des Gesprächs, nicht sein Ende.',
+              highlight: true,
+            },
+            {
+              label: 'Ankläger',
+              text: 'Du verlangst Ausgleich für erlittene Mühen und deutest an, sonst zu gehen.',
+            },
+          ],
+          caption:
+            'Bittsteller und Ankläger sind näher beieinander, als es aussieht: Beide machen aus dem Preis für eine Rolle eine Frage der persönlichen Wertschätzung.',
+        },
+        {
+          kind: 'example',
+          title: 'Nach zwei Jahren ohne Anpassung: Der Ärger spricht mit',
+          bad: '„Ich mache seit zwei Jahren die Arbeit von zwei Leuten, und nie kommt etwas zurück. Ehrlich gesagt finde ich, jetzt bin ich einfach mal dran."',
+          good: '„Seit der letzten Anpassung vor zwei Jahren habe ich die technische Leitung im Portalprojekt übernommen und zwei Kolleginnen eingearbeitet. Mein Gehalt bildet das noch nicht ab. Ich halte 73.500 Euro für angemessen."',
+          note: 'Der Ärger ist verständlich, als Argument aber untauglich: Er zwingt die Führungskraft, sich zu rechtfertigen. Die zweite Fassung enthält dieselben zwei Jahre – als Belege statt als Vorwurf. Darauf kann sie eingehen, ohne ihr Gesicht zu verlieren.',
+        },
+        {
+          kind: 'text',
+          heading: 'Die Angst vor dem Nein, einmal durchgerechnet',
+          body: 'Hinter dem Aufschieben steht fast immer die Angst vor dem Nein. Sie behandelt die Ablehnung wie eine Katastrophe mit Folgen für Ansehen und Zusammenarbeit. Es lohnt sich, die möglichen Ausgänge einmal nüchtern nebeneinanderzulegen.\n\nDas Risiko für die Beziehung liegt nicht im Fragen, sondern im Ton. Ein sachlich vorgetragenes Anliegen mit Belegen hinterlässt bei den meisten Führungskräften Respekt, auch wenn sie absagen müssen. Und ein Nein gilt einer Zahl zu einem Zeitpunkt, nicht dir als Person. Die Lektion „Abschluss, Follow-up-Mail & Umgang mit einem Nein" zeigt, wie du daraus ein „Noch nicht" mit Kriterien und Termin machst.',
+        },
+        {
+          kind: 'table',
+          headers: ['Ausgang', 'Was er bedeutet', 'Wo du danach stehst'],
+          rows: [
+            ['Zusage', 'Deine Zahl oder ein Wert in deinem Zielbereich.', 'Besser als vorher.'],
+            [
+              'Teilerfolg oder Alternativpaket',
+              'Weniger als gefordert, dafür etwa Einmalzahlung, Weiterbildung oder ein fester Überprüfungstermin.',
+              'Besser als vorher.',
+            ],
+            [
+              '„Noch nicht" mit Kriterien',
+              'Dieses Jahr geht es nicht. Ihr vereinbart, woran es hängt und wann ihr wieder sprecht.',
+              'Du weißt, was du tun musst, und dein Wunsch ist bekannt.',
+            ],
+            [
+              'Klares Nein ohne Perspektive',
+              'Selten – und eine wichtige Auskunft über deine Aussichten in diesem Unternehmen.',
+              'Du weißt, woran du bist, und kannst deinen Plan B prüfen.',
+            ],
+            [
+              'Du fragst nicht',
+              'Der einzige Weg mit sicherem Ausgang.',
+              'Es bleibt, wie es ist, und du erfährst nichts.',
+            ],
+          ],
+        },
+        {
+          kind: 'text',
+          heading: 'Die Zahl gehört in den Mund, nicht nur auf den Zettel',
+          body: 'Viele haben ihre Forderung nie laut ausgesprochen, bevor sie im Gespräch sitzen. Dann klingt „73.500 Euro" in den eigenen Ohren plötzlich riesig, die Stimme geht am Satzende nach oben, und aus einer Aussage wird eine Frage. Das liegt nicht an der Zahl, sondern daran, dass du über dein Gehalt sonst mit niemandem sprichst.\n\nDagegen hilft Gewöhnung. Sag den ganzen Satz zehnmal laut: „Ich halte ein Jahresgehalt von 73.500 Euro für angemessen." Erst allein, dann vor einer Person, der du vertraust, dann mit der Aufnahme im Trainingscenter. Beim ersten Mal klingt es fremd, beim zehnten wie eine Feststellung. Wie eine Aussage klingt, die die Stimme am Ende senkt, zeigt die Lektion „Tonfall & Stimmmelodie".\n\nÜbe die Stille gleich mit. Die Pause nach der Zahl ist deshalb so schwer auszuhalten, weil du sie deutest: „Sie findet das unverschämt." Das ist Gedankenlesen. Tatsächlich rechnet deine Führungskraft, oder sie überlegt, wie sie es eine Ebene höher begründet. Sag den Satz, atme aus, zähl innerlich bis fünf.',
+        },
+        {
+          kind: 'example',
+          title: 'Im Gespräch: Kerstin schweigt nach deiner Zahl',
+          bad: 'Du denkst: „Das war zu viel, sie findet das unverschämt." Du sagst: „Also, 70.000 wären natürlich auch in Ordnung."',
+          good: 'Du denkst: „Sie rechnet. Das ist jetzt ihr Teil." Du atmest aus, hältst den Blick und wartest, bis sie etwas sagt.',
+          note: 'Das Verhalten kennst du aus der Lektion zur Durchführung. Hier geht es um den Gedanken davor: Wer die Stille als Urteil deutet, muss sie beenden. Wer sie als Rechenzeit deutet, kann sie aushalten. 3.500 Euro hängen an dieser einen Deutung.',
+        },
+        {
+          kind: 'text',
+          heading: 'Wenn ein Einwand dich trifft',
+          body: 'Auch mit guter Haltung gibt es den Moment, in dem ein Satz sitzt. „Du weißt doch, wie angespannt die Lage ist." „Andere im Team warten schon länger." Du spürst einen Stich, und zwei Reflexe melden sich: zusammensacken („Schon gut, vergiss es") oder zurückschlagen („Dann weiß ich ja, was ich hier wert bin").\n\nBeide Reflexe behandeln den Einwand als Urteil über dich. Übersetze ihn im Kopf zurück: „Der Einwand gilt der Zahl, nicht mir." Dann verschaffst du dir Zeit mit einem neutralen Satz – „Lass mich das kurz sortieren" – und gehst in den Dreischritt aus der Lektion „Einwände der Führungskraft souverän beantworten": anerkennen, nachfragen, Lösung anbieten.\n\nDas Gefühl darf da sein. Enttäuschung und Ärger sind in einer Verhandlung über das eigene Gehalt normal. Nur entschieden wird in diesem Zustand nichts: Du nimmst im Ärger kein Angebot an, und du drohst nicht mit Kündigung. Wenn du merkst, dass du nicht mehr sachlich bist, bittest du um Bedenkzeit.',
+        },
+        {
+          kind: 'flow',
+          title: 'Wenn du merkst, dass du dich kleinmachst: vier Schritte',
+          steps: [
+            {
+              label: 'Bemerken',
+              text: 'Das Signal: Du setzt zu einer Entschuldigung an oder zu „es ginge auch weniger".',
+            },
+            {
+              label: 'Stoppen',
+              text: 'Ausatmen und den Satz nicht sagen. Stille ist erlaubt.',
+            },
+            {
+              label: 'Übersetzen',
+              text: 'Im Kopf: „Es geht um den Preis für eine Rolle, nicht um mich."',
+            },
+            {
+              label: 'Zur Sache',
+              text: 'Den vorbereiteten Satz sagen oder fragen: „Was steht dem im Weg?"',
+            },
+          ],
+          caption:
+            'Derselbe Ablauf gilt, wenn du in die Anklage rutschst. Das Signal ist dann ein Satz, der mit „Nach allem, was ich hier …" beginnt.',
+        },
+        {
+          kind: 'example',
+          title: 'Kerstin sagt: „Du weißt doch, wie angespannt die Lage gerade ist."',
+          bad: '„Ja, natürlich, entschuldige. Dann vergiss es einfach, es war nur eine Frage."',
+          good: '„Die Lage kenne ich, und ich will sie nicht kleinreden. Mein Anliegen bleibt: Meine Rolle hat sich verändert, mein Gehalt nicht. Was wäre unter diesen Bedingungen möglich – und was bräuchtest du dafür von mir?"',
+          note: 'Die erste Antwort hört im Einwand ein Urteil und zieht das Anliegen zurück. Kerstin hatte nicht Nein gesagt, sondern eine Schwierigkeit benannt. Die zweite erkennt die Schwierigkeit an, bleibt beim Anliegen und macht aus dem Einwand eine gemeinsame Aufgabe.',
+        },
+        {
+          kind: 'text',
+          heading: 'Danach: Miss dich an dem, was in deiner Hand lag',
+          body: 'Ob du am Ende 73.500 Euro bekommst, entscheidet nicht nur dein Auftritt. Es hängt auch am Budget, am Zeitpunkt, an HR und an der Ebene über deiner Führungskraft. Wer sich allein am Ergebnis misst, macht seine Zufriedenheit von Dingen abhängig, die er nicht steuert.\n\nIn deiner Hand liegen die Prozessziele: den Termin rechtzeitig angefragt, die Bilanz in zwei Minuten vorgetragen, die Zahl genannt, geschwiegen, beim Einwand nachgefragt, einen nächsten Schritt vereinbart. Hake diese Punkte nach dem Gespräch ab. Wenn du fünf von sechs erreicht hast, hast du gut verhandelt, unabhängig von der Antwort.\n\nUnd wenn es ein Nein war: Die Enttäuschung ist berechtigt, gib ihr einen Abend. Was nicht hilft, ist der stille Rückzug in den Dienst nach Vorschrift – die Anklage ohne Worte. Sie ändert nichts am Gehalt und nimmt dir die Grundlage für das nächste Gespräch. Entscheide lieber mit klarem Kopf: Kriterien und Termin vereinbaren oder den Plan B prüfen.',
+        },
+        {
+          kind: 'example',
+          title: 'Selbstgespräch am Abend nach einem „Noch nicht"',
+          bad: '„Ich bin denen offenbar nichts wert. Dann mache ich ab jetzt eben nur noch das Nötigste."',
+          good: '„Ich habe gefragt, meine Zahl genannt und nicht nachgegeben. Das Budget für dieses Jahr ist verteilt, im März sprechen wir mit zwei festen Kriterien wieder. Enttäuscht bin ich trotzdem, und das darf heute so sein."',
+          note: 'Der erste Gedanke macht aus einer Budgetantwort ein Urteil über die Person und leitet daraus ein Verhalten ab, das dir selbst schadet. Der zweite trennt, was in deiner Hand lag, vom Ergebnis – und lässt die Enttäuschung zu, ohne aus ihr eine Entscheidung zu machen.',
+        },
+        {
+          kind: 'text',
+          heading: 'Typische Muster – und wie du sie bei dir findest',
+          body: 'Die innere Haltung zeigt sich in Gewohnheiten, lange bevor das Gespräch beginnt. Prüfe ehrlich, welche davon du kennst.',
+        },
+        {
+          kind: 'table',
+          headers: ['Gewohnheit', 'Daran erkennst du sie', 'Gegenmittel'],
+          rows: [
+            [
+              'Aufschieben mit guten Gründen',
+              'Die Termin-Mail liegt seit Wochen im Entwurf, und jede Woche gibt es einen neuen Grund.',
+              'Den Budgetzyklus entscheiden lassen: ein Datum festlegen und an diesem Tag senden.',
+            ],
+            [
+              'Dankbarkeit als Bremse',
+              'Deine Sätze beginnen mit „Ich bin ja wirklich dankbar, aber …".',
+              'Dank und Anliegen trennen. Beides stimmt, und keines hebt das andere auf.',
+            ],
+            [
+              'Die Zahl als Selbstaussage',
+              'Deine Forderung fühlt sich unverschämt an, obwohl sie in deinen Marktdaten liegt.',
+              'Der Kolleginnen-Test: Wäre die Zahl für sie mit deiner Rolle angemessen?',
+            ],
+            [
+              'Kränkung beim Einwand',
+              'Auf „kein Budget" wirst du still oder scharf.',
+              '„Der Einwand gilt der Zahl, nicht mir." Dann nachfragen, was dahintersteckt.',
+            ],
+            [
+              'Aufgestauter Ärger',
+              'Du zählst im Kopf auf, was du alles geschluckt hast, und willst es „endlich einmal sagen".',
+              'Vor dem Gespräch aufschreiben und weglegen. Ins Gespräch kommen nur Belege.',
+            ],
+            [
+              'Stiller Rückzug',
+              'Nach einem Nein arbeitest du wortlos nur noch das Nötigste.',
+              'Kriterien und Termin vereinbaren, den Plan B prüfen und dann bewusst entscheiden.',
+            ],
+          ],
+        },
+        {
+          kind: 'phrases',
+          title: 'Sätze zum Mitnehmen',
+          items: [
+            {
+              situation: 'Du zögerst, die Termin-Mail abzuschicken (Selbstgespräch)',
+              phrase: 'Ein begründetes Anliegen ist ein normaler Vorgang. Ich schicke sie heute.',
+            },
+            {
+              situation: 'Deine Zahl fühlt sich zu hoch an (Selbstgespräch)',
+              phrase: 'Verhandelt wird der Preis für meine Rolle, nicht mein Wert als Mensch.',
+            },
+            {
+              situation: 'Du bist dankbar und willst trotzdem fordern',
+              phrase:
+                'Ich arbeite gern hier. Und mein Gehalt soll zu meiner heutigen Rolle passen.',
+            },
+            {
+              situation: 'Nach deiner Zahl entsteht Stille (Selbstgespräch)',
+              phrase: 'Sie rechnet. Das ist jetzt ihr Teil. Ich warte.',
+            },
+            {
+              situation: 'Ein Einwand trifft dich, und du brauchst einen Moment',
+              phrase: 'Lass mich das kurz sortieren.',
+            },
+            {
+              situation: 'Die Führungskraft verweist auf die angespannte Lage',
+              phrase: 'Die Lage kenne ich. Was wäre unter diesen Bedingungen möglich?',
+            },
+            {
+              situation: 'Du merkst, dass du nicht mehr sachlich bist',
+              phrase:
+                'Das möchte ich nicht aus dem Moment heraus beantworten. Ich melde mich morgen.',
+            },
+            {
+              situation: 'Nach einem „Noch nicht" (Selbstgespräch)',
+              phrase: 'Ich habe gefragt und meine Zahl vertreten. Das lag in meiner Hand.',
+            },
+          ],
+        },
+        {
+          kind: 'keypoints',
+          title: 'Das Wichtigste in Kürze',
+          points: [
+            'Was dich aufhält, sind selten fehlende Argumente, sondern gelernte Sätze über Geld: undankbar, unbescheiden, kein guter Zeitpunkt.',
+            'Marktwert ist nicht Selbstwert. Verhandelt wird der Preis für eine Rolle – ein Nein macht dich nicht kleiner.',
+            'Die Haltung der Mitte ist der Verhandlungspartner. Der Bittsteller macht sich klein, der Ankläger verlangt Wiedergutmachung, beide machen es persönlich.',
+            'Rechne das Nein durch: In jedem Ausgang weißt du danach mehr. Nur wer nicht fragt, hat ein sicheres Ergebnis – es bleibt, wie es ist.',
+            'Sprich deine Zahl vorher zehnmal laut aus, bis sie wie eine Feststellung klingt. Die Stille danach ist Rechenzeit, kein Urteil.',
+            'Trifft dich ein Einwand: „Er gilt der Zahl, nicht mir." Zeit verschaffen, nachfragen, im Ärger nichts entscheiden.',
+            'Miss dich an den Prozesszielen, die in deiner Hand lagen, nicht allein am Ergebnis.',
+          ],
+        },
+      ],
+      exercises: [
+        {
+          kind: 'quiz',
+          id: 'salary-mindset-q1',
+          question:
+            'Deine Forderung von 73.500 Euro liegt mitten in den Marktdaten für deine Rolle. Trotzdem fühlt sie sich unverschämt an. Wie ordnet die Lektion das ein?',
+          options: [
+            {
+              text: 'Du vermischst Marktwert und Selbstwert: Die Zahl beschreibt den Preis für eine Rolle, du hörst darin eine Aussage über dich.',
+              correct: true,
+              explanation:
+                'Genau. Das Gefühl kommt aus gelernten Sätzen über Geld, nicht aus den Daten. Der Kolleginnen-Test hilft: Für jemand anderen mit derselben Rolle fändest du die Zahl angemessen.',
+            },
+            {
+              text: 'Das Gefühl ist ein zuverlässiges Warnsignal – du solltest die Forderung senken.',
+              correct: false,
+              explanation:
+                'Dann würdest du gegen dich selbst verhandeln, bevor das Gespräch begonnen hat. Die Zahl ist durch deine Recherche gedeckt, das Unbehagen nicht.',
+            },
+            {
+              text: 'Die Marktdaten sind vermutlich zu hoch angesetzt.',
+              correct: false,
+              explanation:
+                'Dafür gibt es keinen Hinweis. Die Daten stammen aus deiner Vorbereitung mit mehreren Quellen. Infrage steht nicht die Recherche, sondern deine Deutung der Zahl.',
+            },
+          ],
+        },
+        {
+          kind: 'quiz',
+          id: 'salary-mindset-q2',
+          question:
+            'Eine Kollegin entschuldigt sich im Gehaltsgespräch für ihr Anliegen, nennt „vielleicht drei bis zehn Prozent" und bekommt drei. Danach sagt sie: „Siehst du, mehr war nicht drin." Was stimmt daran nicht?',
+          options: [
+            {
+              text: 'Das Ergebnis ist durch ihr eigenes Verhalten entstanden. Die Führungskraft hat nur angenommen, was sie selbst angeboten hat.',
+              correct: true,
+              explanation:
+                'Richtig. Das ist der Kreislauf: Der Gedanke „Das steht mir nicht zu" führt zu einem Verhalten, dessen Ergebnis wie ein Beweis für den Gedanken aussieht. Ob mehr möglich gewesen wäre, hat sie nie geprüft.',
+            },
+            {
+              text: 'Nichts – drei Prozent zeigen, wo die Grenze des Unternehmens liegt.',
+              correct: false,
+              explanation:
+                'Drei Prozent waren der untere Wert ihrer eigenen Spanne. Über die Grenze des Unternehmens sagt das nichts aus.',
+            },
+            {
+              text: 'Sie hätte mit Kündigung drohen müssen, um mehr zu bekommen.',
+              correct: false,
+              explanation:
+                'Das wäre der Wechsel vom Bittsteller zum Ankläger. Gefehlt hat keine Drohung, sondern eine klare Zahl mit Begründung und die Bereitschaft, die Pause auszuhalten.',
+            },
+          ],
+        },
+        {
+          kind: 'quiz',
+          id: 'salary-mindset-q3',
+          question: 'Welcher Satz entspricht der Haltung des Verhandlungspartners?',
+          options: [
+            {
+              text: '„Meine Rolle hat sich seit der letzten Anpassung deutlich erweitert. Auf dieser Basis halte ich 73.500 Euro für angemessen."',
+              correct: true,
+              explanation:
+                'Ein Anliegen mit Begründung und Zahl, ohne Entschuldigung und ohne Vorwurf. Darauf kann die Führungskraft sachlich antworten.',
+            },
+            {
+              text: '„Ich weiß, es ist ein schlechter Zeitpunkt, und ich will wirklich nicht unverschämt sein, aber vielleicht ginge irgendwann ein bisschen mehr?"',
+              correct: false,
+              explanation:
+                'Das ist der Bittsteller: Entschuldigung, keine Zahl, kein Zeitpunkt. Die Gründe für eine Absage liefert der Satz gleich mit.',
+            },
+            {
+              text: '„Nach allem, was ich hier in zwei Jahren weggetragen habe, bin ich jetzt einfach mal dran."',
+              correct: false,
+              explanation:
+                'Das ist der Ankläger: Die Forderung wird zum Ausgleich für erlittene Mühen. Die Führungskraft muss sich verteidigen, statt eine Lösung zu suchen.',
+            },
+          ],
+        },
+        {
+          kind: 'quiz',
+          id: 'salary-mindset-q4',
+          question:
+            'Du überlegst, ob du das Gespräch aus Angst vor einem Nein lieber lässt. Was ergibt die nüchterne Betrachtung der möglichen Ausgänge?',
+          options: [
+            {
+              text: 'Nicht zu fragen ist der einzige Weg mit sicherem Ausgang: Es bleibt, wie es ist, und du erfährst nichts über deine Aussichten.',
+              correct: true,
+              explanation:
+                'Genau. Selbst ein klares Nein liefert dir eine Auskunft, mit der du entscheiden kannst. Zusage, Teilerfolg und „Noch nicht" bringen dich ohnehin weiter.',
+            },
+            {
+              text: 'Ein Nein beschädigt die Beziehung zur Führungskraft dauerhaft, deshalb ist Schweigen sicherer.',
+              correct: false,
+              explanation:
+                'Das Risiko für die Beziehung liegt im Ton, nicht im Fragen. Ein sachliches Anliegen mit Belegen gehört zum normalen Geschäft einer Führungskraft.',
+            },
+            {
+              text: 'Wer gut genug vorbereitet ist, bekommt immer eine Zusage.',
+              correct: false,
+              explanation:
+                'Das Ergebnis hängt auch an Budget, Zeitpunkt und der nächsten Ebene. Deshalb misst du dich an den Prozesszielen, die in deiner Hand liegen.',
+            },
+          ],
+        },
+        {
+          kind: 'scenario',
+          id: 'salary-mindset-s1',
+          situation:
+            'Du sitzt im Termin, den du vor zwei Wochen angefragt hast. Als du das Thema Gehalt nennst, seufzt deine Teamleiterin: „Ach, jetzt kommst du auch noch damit. Ich habe diese Woche wirklich schon genug auf dem Tisch." Du spürst, wie du rot wirst.',
+          choices: [
+            {
+              text: '„Ich sehe, dass bei dir gerade viel zusammenkommt. Das Thema ist mir wichtig, deshalb habe ich einen eigenen Termin dafür angefragt. Darf ich dir in zwei Minuten zeigen, worum es geht?"',
+              quality: 'best',
+              feedback:
+                'Du nimmst ihre Belastung wahr, ohne dein Anliegen zurückzuziehen. Der Seufzer galt ihrer Woche, nicht dir. Mit „zwei Minuten" machst du den Einstieg klein und bleibst Verhandlungspartner.',
+            },
+            {
+              text: '„Wenn heute nicht passt: Sollen wir den Termin auf Donnerstag verschieben? Dann haben wir beide den Kopf frei."',
+              quality: 'ok',
+              feedback:
+                'Ein konkreter neuer Termin ist kein Rückzug, und dein Anliegen bleibt auf dem Tisch. Aber du gibst einen Termin her, den du rechtzeitig angefragt hast – und es gibt keine Woche, in der eine Führungskraft nichts auf dem Tisch hat.',
+            },
+            {
+              text: '„Oh, entschuldige, das wusste ich nicht. Dann vergiss es, so dringend ist es wirklich nicht."',
+              quality: 'bad',
+              feedback:
+                'Du hörst im Seufzer ein Urteil über dein Anliegen und ziehst es zurück. Damit bestätigst du ihr, dass es nicht wichtig war – und das Budget wird ohne deine Zahl verteilt.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'salary-mindset-f1',
+          task: 'Prüfe drei Gedanken. Schreibe zu jedem auf, was er übersieht, und formuliere einen nüchternen Satz, den du dir stattdessen sagen kannst.\n\n1. „Die anderen im Team fragen auch nicht. Wer bin ich, eine Extrawurst zu verlangen?"\n2. „Wenn sie Nein sagt, weiß ich, dass ich hier nichts wert bin."\n3. „Nach allem, was ich hier geschluckt habe, sind die mir das einfach schuldig."',
+          placeholder:
+            '1. Übersieht: …\n   Stattdessen: „…"\n2. Übersieht: …\n   Stattdessen: „…"\n3. Übersieht: …\n   Stattdessen: „…"',
+          sampleSolution:
+            '1. Übersieht: Ob andere fragen, weiß ich nicht – Gehaltsgespräche finden unter vier Augen statt. Und mein Anliegen stützt sich auf meine Rolle, nicht auf einen Vergleich.\n   Stattdessen: „Ich frage für meine Rolle und mit meinen Belegen. Was andere tun, ist ihre Sache."\n2. Übersieht: Ein Nein gilt einer Zahl zu einem Zeitpunkt. Es hängt an Budget und Zyklus, nicht an meinem Wert als Mensch.\n   Stattdessen: „Wenn sie Nein sagt, frage ich, woran es hängt und wann wir wieder sprechen."\n3. Übersieht: Ein Gehalt ist kein Ausgleich für Mühen. Mit einem Vorwurf zwinge ich sie in die Verteidigung.\n   Stattdessen: „Ich habe in zwei Jahren die technische Leitung übernommen. Das ist mein Beleg – den Ärger lasse ich draußen."',
+          checklist: [
+            'Ich habe zu jedem Gedanken benannt, was er übersieht.',
+            'Meine neuen Sätze enthalten Tatsachen oder einen nächsten Schritt, keine Jubel-Parolen.',
+            'Beim zweiten Gedanken trenne ich die Antwort auf die Zahl von meinem Wert als Person.',
+            'Beim dritten Gedanken wird aus dem Vorwurf ein Beleg.',
+          ],
+        },
+        {
+          kind: 'scenario',
+          id: 'salary-mindset-s2',
+          situation:
+            'Du arbeitest seit vierzehn Monaten als Consultant im selben Kundenprojekt. Vor drei Monaten hat dein Arbeitgeber deinen Tagessatz beim Kunden um fünfzehn Prozent erhöht, weil der Kunde ausdrücklich dich für die nächste Phase wollte. Dein Gehalt ist gleich geblieben. Im Gehaltsgespräch sagt dein Bereichsleiter: „Der Tagessatz hat mit deinem Gehalt nichts zu tun, das sind zwei verschiedene Töpfe." Du spürst Ärger aufsteigen.',
+          choices: [
+            {
+              text: '„Dass es zwei Töpfe sind, verstehe ich. Der höhere Tagessatz zeigt aber, was meine Arbeit dem Kunden wert ist – er ist einer meiner drei Belege. Auf dieser Basis halte ich 73.500 Euro für angemessen. Was steht dem aus deiner Sicht im Weg?"',
+              quality: 'best',
+              feedback:
+                'Du erkennst seinen Punkt an, ohne deinen Beleg aufzugeben, bleibst bei deiner Zahl und fragst nach. Den Ärger hast du bemerkt und nicht sprechen lassen. So bleibt das Gespräch bei der Sache: beim Preis für deine Rolle.',
+            },
+            {
+              text: 'Du lässt den Tagessatz fallen und trägst deine beiden anderen Belege vor. Die Zahl nennst du erst einmal nicht, um die Stimmung nicht weiter zu belasten.',
+              quality: 'ok',
+              feedback:
+                'Du bleibst sachlich und im Gespräch. Aber du gibst deinen stärksten Beleg nach einem einzigen Satz auf und hältst deine Zahl zurück, weil dir der Moment unangenehm ist. Das ist ein Schritt in Richtung Bittsteller.',
+            },
+            {
+              text: '„Ihr verdient also seit drei Monaten fünfzehn Prozent mehr an mir, und ich sehe davon nichts? Dann weiß ich ja, woran ich bin. Der Kunde hätte mich übrigens auch gern direkt."',
+              quality: 'bad',
+              feedback:
+                'Der Ärger ist nachvollziehbar – und er hat gerade das Gespräch übernommen. Mit Vorwurf und angedeuteter Drohung zwingst du den Bereichsleiter in die Verteidigung. Selbst wenn er Spielraum hätte, kann er jetzt kaum nachgeben, ohne erpressbar zu wirken.',
+            },
+          ],
+        },
+        {
+          kind: 'freetext',
+          id: 'salary-mindset-f2',
+          task: 'Transfer auf deinen Alltag: Bereite deine eigene Haltung für das nächste Gehaltsgespräch vor. Schreibe den Gedanken auf, der dich am stärksten bremst, und prüfe ihn. Lege fest, wie du deine Zahl übst, woran du merkst, dass du in die Bittsteller- oder die Ankläger-Haltung rutschst, und an welchen Prozesszielen du dich nach dem Gespräch misst.',
+          placeholder:
+            'Der Gedanke, der mich am stärksten bremst: „…"\nWas er übersieht: …\nMein nüchterner Satz: „…"\nMein Satz mit der Zahl: „…"\nWie und wann ich ihn laut übe: …\nMein Warnsignal für Bittsteller oder Ankläger: …\nMeine Prozessziele für das Gespräch: …\nWas ich nach einem Nein tue: …',
+          sampleSolution:
+            'Für deine eigene Situation gibt es keine einzig richtige Lösung. So kann eine vollständige Vorbereitung aussehen:\n\nDer Gedanke, der mich am stärksten bremst: „Wenn ich frage, hält mein Chef mich für undankbar – er hat mich damals eingestellt."\nWas er übersieht: Er hat mich für eine Junior-Rolle eingestellt. Heute leite ich ein Teilprojekt. Dass ich gern für ihn arbeite, ändert daran nichts.\nMein nüchterner Satz: „Ich bin ihm dankbar, und meine Rolle ist eine andere als vor drei Jahren. Beides stimmt."\nMein Satz mit der Zahl: „Auf dieser Basis halte ich ein Jahresgehalt von 71.000 Euro brutto für angemessen."\nWie und wann ich ihn laut übe: Zehnmal am Sonntagabend, einmal vor meiner Partnerin, einmal mit Aufnahme im Trainingscenter.\nMein Warnsignal für Bittsteller oder Ankläger: Bittsteller – ich beginne einen Satz mit „Ich will ja nicht unverschämt sein".\nMeine Prozessziele für das Gespräch: Bilanz in zwei Minuten, die Zahl ohne Spanne, danach bis fünf zählen, bei einem Einwand erst nachfragen, einen nächsten Schritt mit Datum vereinbaren.\nWas ich nach einem Nein tue: Fragen, woran es hängt, einen Termin in sechs Monaten vereinbaren, am Abend enttäuscht sein dürfen und am nächsten Tag meinen Plan B ansehen.',
+          checklist: [
+            'Mein Gedanke steht wörtlich da, und ich habe benannt, was er übersieht.',
+            'Mein nüchterner Satz trennt Dankbarkeit oder Selbstwert vom Preis für meine Rolle.',
+            'Mein Satz mit der Zahl enthält eine konkrete Zahl ohne Spanne und ohne Weichmacher.',
+            'Ich habe festgelegt, wie oft und vor wem ich den Satz laut übe.',
+            'Ich kenne mein persönliches Warnsignal.',
+            'Meine Prozessziele liegen vollständig in meiner Hand.',
           ],
         },
       ],

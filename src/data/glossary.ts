@@ -172,6 +172,24 @@ export const glossaryEntries: GlossaryEntry[] = [
     lessonId: 'salary-preparation',
   },
   {
+    term: 'Marktwert vs. Selbstwert',
+    definition:
+      'Die Trennung, die eine Gehaltsverhandlung sachlich macht: Verhandelt wird der Preis für eine Rolle am Markt, nicht der Wert eines Menschen. Wer beides vermischt, schämt sich für die eigene Forderung und nimmt jeden Einwand persönlich.',
+    lessonId: 'salary-mindset',
+  },
+  {
+    term: 'Bittsteller – Verhandlungspartner – Ankläger',
+    definition:
+      'Drei Haltungen im Gehaltsgespräch: Der Bittsteller macht sich klein und entschuldigt sich, der Ankläger verlangt Ausgleich für erlittene Mühen. Der Verhandlungspartner in der Mitte bringt Belege und eine Zahl und behandelt Einwände als Anfang des Gesprächs.',
+    lessonId: 'salary-mindset',
+  },
+  {
+    term: 'Kolleginnen-Test',
+    definition:
+      'Prüffrage, wenn sich die eigene Forderung unverschämt anfühlt: Wäre die Zahl für eine Kollegin mit derselben Rolle, denselben Ergebnissen und denselben Marktdaten angemessen? Wenn ja, ist sie es auch für dich.',
+    lessonId: 'salary-mindset',
+  },
+  {
     term: 'Gegen sich selbst verhandeln',
     definition:
       'Ein Zugeständnis machen, ohne dass die Gegenseite etwas gefordert hat – typischerweise, weil man die Pause nach der eigenen Forderung nicht aushält.',
@@ -754,5 +772,91 @@ export const glossaryEntries: GlossaryEntry[] = [
     definition:
       'Nach Leon Festinger schätzen wir uns über den Vergleich mit anderen ein. Unfair wird er, wenn du dein Inneres (Zweifel, Entwürfe) mit dem fertigen Ergebnis der anderen vergleichst. Besser: aus dem Urteil eine konkrete Frage machen.',
     lessonId: 'everyday-boundaries',
+  },
+
+  // --- Presentation mindset ---
+  {
+    term: 'Gastgeber-Haltung',
+    definition:
+      'Die innere Rolle, in der du das Publikum als Gäste behandelst, die etwas mitnehmen sollen – statt als Kommission, die dich prüft. Erkennbar an der Frage im Kopf: „Was brauchen sie gerade?" statt „Wie wirke ich?".',
+    lessonId: 'stage-role',
+  },
+  {
+    term: 'Spotlight-Effekt',
+    definition:
+      'Befund von Thomas Gilovich und Kollegen (2000): Wir überschätzen, wie stark andere auf unser Auftreten und unsere Patzer achten. Im Experiment bemerkte nur etwa halb so viele Personen das peinliche T-Shirt, wie die Träger vermuteten.',
+    lessonId: 'stage-role',
+  },
+  {
+    term: 'Selbstaufmerksamkeit',
+    definition:
+      'Nach innen gerichtete Aufmerksamkeit: Du beobachtest beim Sprechen dich selbst statt deine Zuhörer. Nach Clark und Wells entgehen dir dadurch die Signale der anderen, und du ersetzt sie durch meist ungünstige Vermutungen.',
+    lessonId: 'stage-role',
+  },
+  {
+    term: 'Absicherungsdenken',
+    definition:
+      'Die Haltung „Wenn ich mich nicht festlege, kann ich nicht falsch liegen". Zeigt sich in Weichmachern, vollständigen Folien, ausgewogenen Varianten ohne Empfehlung und im Rückdelegieren – und erzeugt die Nachfragen, vor denen sie schützen soll.',
+    lessonId: 'stage-standpoint',
+  },
+  {
+    term: 'Sicherheitsstufen (gesichert – Einschätzung – offen)',
+    definition:
+      'Einordnung jeder tragenden Aussage: gesichert (gemessen, belegt), Einschätzung (begründetes Urteil mit genannter Annahme) oder offen (noch ungeklärt, mit Termin). Der Vorbehalt steht nur dort, wo er hingehört.',
+    lessonId: 'stage-standpoint',
+  },
+  {
+    term: 'Resulting',
+    definition:
+      'Begriff von Annie Duke für den Fehler, die Güte einer Entscheidung am Ergebnis zu messen. Eine Empfehlung ist gut, wenn sie mit dem damaligen Wissen sauber begründet war und ihre Annahmen offen genannt hat.',
+    lessonId: 'stage-standpoint',
+  },
+  {
+    term: 'Pratfall-Effekt',
+    definition:
+      'Befund von Elliot Aronson (1966): Ein kleines Missgeschick macht eine als kompetent wahrgenommene Person sympathischer, eine als mittelmäßig wahrgenommene dagegen weniger. Eine Panne schadet nicht, solange deine Kompetenz davor und danach sichtbar ist.',
+    lessonId: 'stage-mishaps',
+  },
+  {
+    term: 'Ausweichroute',
+    definition:
+      'Was du vor einem Auftritt für den Fall einer Panne bereitlegst: die Kernbotschaft ohne Folien, Screenshots oder eine Aufzeichnung der Demo, eine Kurzfassung für ein Drittel der Zeit. Wer sie kennt, hängt am Ziel und nicht am Drehbuch.',
+    lessonId: 'stage-mishaps',
+  },
+  {
+    term: 'Benennen und weitermachen',
+    definition:
+      'Die Mitte zwischen Überspielen und Dramatisieren einer Panne: ein Satz zur Lage, eine Entscheidung mit Zeitgrenze, zurück zum Inhalt – ohne Schuldfrage und ohne Entschuldigungskette.',
+    lessonId: 'stage-mishaps',
+  },
+  {
+    term: 'Vermeidungskreislauf',
+    definition:
+      'Anlass, Befürchtung, Ausweichen, Erleichterung: Die Erleichterung belohnt das Ausweichen, und die Befürchtung wird nie überprüft. Deshalb wächst die Angst vor Auftritten, je länger man ihnen aus dem Weg geht.',
+    lessonId: 'stage-growth',
+  },
+  {
+    term: 'Selbstwirksamkeit',
+    definition:
+      'Begriff nach Albert Bandura (1977): die Überzeugung, eine bestimmte Situation aus eigener Kraft bewältigen zu können. Stärkste Quelle ist die eigene Erfahrung, daneben Beobachten, Zuspruch und die Deutung der Körpersignale.',
+    lessonId: 'stage-growth',
+  },
+  {
+    term: 'Übungstreppe',
+    definition:
+      'Auftritte nach Schwierigkeit geordnet, von der vertrauten Runde bis zur großen Bühne. Die richtige nächste Stufe fordert bei einer Anspannung von etwa 4 bis 6 von 10 und wird wiederholt, bis sie sich gewöhnlich anfühlt.',
+    lessonId: 'stage-growth',
+  },
+  {
+    term: 'Sicherheitsverhalten',
+    definition:
+      'Kleine Schutzmaßnahmen beim Auftritt wie Ablesen, schnelles Sprechen oder Wegsehen. Sie helfen durch den Moment, verhindern aber die Erfahrung „Ich kann das" – der Erfolg wird der Krücke zugeschrieben.',
+    lessonId: 'stage-growth',
+  },
+  {
+    term: 'Auftrittsprotokoll (3 – 1 – 1)',
+    definition:
+      'Schriftliche Bilanz innerhalb einer Stunde nach dem Auftritt: 3 Dinge, die funktioniert haben, 1 Vorsatz fürs nächste Mal, 1 Beleg von außen. Ersetzt das Grübeln und wird mit der Zeit zur Belegsammlung.',
+    lessonId: 'stage-growth',
   },
 ]
