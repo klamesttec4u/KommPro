@@ -981,4 +981,77 @@ export const glossaryEntries: GlossaryEntry[] = [
       'Üben an der Grenze des eigenen Könnens mit Rückmeldung („deliberate practice", Anders Ericsson). Wiederholen dessen, was man schon kann, hält nur den Stand.',
     lessonId: 'principles-habits',
   },
+  // --- Napoleon Hill ---
+  {
+    term: 'Denke nach und werde reich',
+    definition:
+      'Buch von Napoleon Hill (1937) mit dreizehn „Schritten zum Reichtum". Die Geschichte vom Auftrag Andrew Carnegies ist nicht belegt; brauchbar sind die prüfbaren Empfehlungen zu Ziel, Plan, Verbündeten und Ausdauer.',
+    lessonId: 'hill-thirteen-steps',
+  },
+  {
+    term: 'Überlebensirrtum',
+    definition:
+      'Denkfehler (Survivorship Bias): Wer nur die Erfolgreichen betrachtet, sieht nicht, wie viele dasselbe taten und scheiterten – und hält für Ursache, was beide Gruppen gemeinsam hatten.',
+    lessonId: 'hill-thirteen-steps',
+  },
+  {
+    term: 'Hills sechs Schritte',
+    definition:
+      'Napoleon Hills Vorgehen für ein Ziel: genau benennen, Gegenleistung festlegen, Datum setzen, Plan machen und sofort beginnen, aufschreiben, täglich lesen. Die ersten fünf decken sich mit der Forschung.',
+    lessonId: 'hill-definite-goal',
+  },
+  {
+    term: 'Gegenleistung',
+    definition:
+      'Hills zweiter Schritt: festlegen, was du für dein Ziel gibst. Im Beruf eine Aufgabe der angestrebten Rolle, die du ab sofort übernimmst – so wird aus einem Wunsch ein Angebot.',
+    lessonId: 'hill-definite-goal',
+  },
+  {
+    term: 'Mentale Kontrastierung',
+    definition:
+      'Methode von Gabriele Oettingen: erst das gewünschte Ergebnis vorstellen, direkt danach das eigene Hindernis. Sie erhöht den Einsatz für erreichbare Ziele; bloßes Ausmalen des Erfolgs senkt ihn.',
+    lessonId: 'hill-definite-goal',
+  },
+  {
+    term: 'WOOP',
+    definition:
+      'Merkhilfe für mentale Kontrastierung mit Wenn-Dann-Plan: Wish (Wunsch), Outcome (Ergebnis), Obstacle (Hindernis), Plan.',
+    lessonId: 'hill-definite-goal',
+  },
+  {
+    term: 'Mastermind-Gruppe',
+    definition:
+      'Bei Napoleon Hill eine feste Runde von Menschen, die einander bei einem klaren Ziel unterstützen. Praktisch: drei bis fünf Personen ohne Weisungsverhältnis, fester Rhythmus, ein Fall pro Treffen, Zusagen mit Nachfrage.',
+    lessonId: 'hill-mastermind',
+  },
+  {
+    term: 'Kollegiale Beratung',
+    definition:
+      'Beratung unter Kolleginnen und Kollegen nach festem Ablauf, ohne Trainer und Vorgesetzte: Fall schildern, Schlüsselfrage stellen, Beratung, Auswahl und Zusage.',
+    lessonId: 'hill-mastermind',
+  },
+  {
+    term: 'Schlüsselfrage',
+    definition:
+      'Der eine Satz, mit dem du in einer Beratungsrunde sagst, wozu du Rat brauchst – mit einem Ziel, das in deinem Einfluss liegt.',
+    lessonId: 'hill-mastermind',
+  },
+  {
+    term: 'Gruppendenken',
+    definition:
+      'Von Irving Janis beschriebene Neigung von Gruppen, Einigkeit über Prüfung zu stellen: Zweifel bleiben ungesagt, und die Gruppe wird sich schlechter Entscheidungen sicher.',
+    lessonId: 'hill-mastermind',
+  },
+  {
+    term: 'Versunkene Kosten',
+    definition:
+      'Was bereits ausgegeben ist und nicht zurückkommt, wie auch immer du entscheidest (Sunk Costs). Die Prüffrage: Würde ich heute, mit dem, was ich weiß, noch einmal damit anfangen?',
+    lessonId: 'hill-persistence',
+  },
+  {
+    term: 'Abbruchkriterium',
+    definition:
+      'Vor dem Start festgelegte Bedingung, unter der ein Vorhaben endet oder der Weg gewechselt wird: Messgröße, Wert und Datum.',
+    lessonId: 'hill-persistence',
+  },
 ]

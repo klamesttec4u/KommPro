@@ -23,11 +23,13 @@ import { everydayMindset } from './20-everyday-mindset'
 import { presentationMindset } from './21-presentation-mindset'
 import { mindsetModels } from './22-mindset-models'
 import { successPrinciples } from './23-success-principles'
+import { hillPrinciples } from './24-hill-principles'
 
 /** All learning modules in display order. */
 export const modules: Module[] = [
   mindsetModels,
   successPrinciples,
+  hillPrinciples,
   communicationBasics,
   listeningQuestioning,
   feedbackConversations,
