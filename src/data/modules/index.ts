@@ -21,9 +21,13 @@ import { salaryNegotiation } from './18-salary-negotiation'
 import { workshopExperience } from './19-workshop-experience'
 import { everydayMindset } from './20-everyday-mindset'
 import { presentationMindset } from './21-presentation-mindset'
+import { mindsetModels } from './22-mindset-models'
+import { successPrinciples } from './23-success-principles'
 
 /** All learning modules in display order. */
 export const modules: Module[] = [
+  mindsetModels,
+  successPrinciples,
   communicationBasics,
   listeningQuestioning,
   feedbackConversations,
@@ -90,8 +94,9 @@ export interface Track {
   label: string
 }
 
-/** The three learning tracks in display order. */
+/** The four learning tracks in display order. */
 export const tracks: Track[] = [
+  { category: 'mindset', label: 'Mindset' },
   { category: 'communication', label: 'Kommunikation' },
   { category: 'presentation', label: 'Präsentation' },
   { category: 'consulting', label: 'IT Consulting' },

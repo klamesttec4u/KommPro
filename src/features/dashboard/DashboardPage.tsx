@@ -22,6 +22,8 @@ import { lessonReadingMinutes } from '@/lib/readingTime'
 import type { Module, ModuleCategory } from '@/types/content'
 
 const trackSummaries: Record<ModuleCategory, string> = {
+  mindset:
+    'Die Denkmodelle hinter allem anderen: wie Haltung entsteht, wie du sie prüfst und wie sie zur Gewohnheit wird.',
   communication:
     'Gespräche führen, Feedback geben, Meetings leiten, verhandeln – mit der passenden Haltung.',
   presentation:

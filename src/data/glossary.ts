@@ -859,4 +859,126 @@ export const glossaryEntries: GlossaryEntry[] = [
       'Schriftliche Bilanz innerhalb einer Stunde nach dem Auftritt: 3 Dinge, die funktioniert haben, 1 Vorsatz fürs nächste Mal, 1 Beleg von außen. Ersetzt das Grübeln und wird mit der Zeit zur Belegsammlung.',
     lessonId: 'stage-growth',
   },
+  // --- Mindset models ---
+  {
+    term: 'Statisches Selbstbild (Fixed Mindset)',
+    definition:
+      'Annahme, dass Können eine feste Eigenschaft ist. Jede Aufgabe wird damit zur Prüfung – man meidet Schwieriges, versteckt Fragen und wehrt Kritik ab (Carol Dweck).',
+    lessonId: 'models-growth',
+  },
+  {
+    term: 'Dynamisches Selbstbild (Growth Mindset)',
+    definition:
+      'Annahme, dass Können ein Stand ist, der sich durch Strategie, Anstrengung und Rückmeldung verändert. Die Effekte sind laut großen Studien bescheiden und vom Umfeld abhängig.',
+    lessonId: 'models-growth',
+  },
+  {
+    term: 'Vier Stufen der Kompetenz',
+    definition:
+      'Erfahrungsmodell, meist Noel Burch zugeschrieben: von unbewusster Inkompetenz über bewusste Inkompetenz und bewusste Kompetenz zu unbewusster Kompetenz. Auf Stufe 2 fühlt sich Lernen am schlechtesten an.',
+    lessonId: 'models-growth',
+  },
+  {
+    term: 'Hawkins-Skala',
+    definition:
+      'Ordnung von 17 inneren Zuständen von Scham bis Erleuchtung nach David R. Hawkins. Die Zahlen stammen aus Muskeltests und sind keine Messwerte; brauchbar ist die Reihenfolge als Vokabular für die Selbstbeobachtung.',
+    lessonId: 'models-hawkins',
+  },
+  {
+    term: 'Trennlinie 200 (Mut)',
+    definition:
+      'Bei Hawkins die Grenze zwischen Zuständen, die über Druck, Abwehr oder Angriff wirken, und Zuständen, die tragen. Mut heißt, Unbequemes als Ich-Aussage ohne Angriff anzusprechen.',
+    lessonId: 'models-hawkins',
+  },
+  {
+    term: 'Affect Labeling',
+    definition:
+      'Das Benennen eines Gefühls in Worten. Es dämpft die emotionale Reaktion (Lieberman und Kollegen, 2007) und schafft den Abstand, in dem du deine Antwort wählen kannst.',
+    lessonId: 'models-hawkins',
+  },
+  {
+    term: 'Lernzonenmodell',
+    definition:
+      'Faustregel mit drei Zonen, meist Tom Senninger zugeschrieben: Komfortzone für Routine und Erholung, Lernzone für fordernde, machbare Aufgaben, Panikzone für Überforderung. Die Grenzen sind persönlich und beweglich.',
+    lessonId: 'models-learning-zone',
+  },
+  {
+    term: 'Panikzone',
+    definition:
+      'Bereich der Überforderung, in dem du nichts mehr aufnimmst und vor allem lernst, ähnliche Situationen zu meiden. Sie entsteht meist, wenn mehrere Dinge gleichzeitig neu sind.',
+    lessonId: 'models-learning-zone',
+  },
+  {
+    term: 'Zone der nächsten Entwicklung',
+    definition:
+      'Gedanke von Lew Wygotski: Am besten lernst du, was du allein noch nicht schaffst, mit Unterstützung aber gerade so. Rückhalt kann eine Aufgabe aus der Panikzone in die Lernzone holen.',
+    lessonId: 'models-learning-zone',
+  },
+  // --- Success principles ---
+  {
+    term: 'Gesetze der Gewinner',
+    definition:
+      'Buch von Bodo Schäfer mit dreißig Empfehlungen für Erfolg, begründet mit Geschichten und Erfahrung. Einige sind gut belegt, andere Faustregeln – wirksam werden sie, wenn du höchstens drei zu deinem Engpass auswählst.',
+    lessonId: 'principles-winner-laws',
+  },
+  {
+    term: 'Engpass',
+    definition:
+      'Die eine Sache, die dich in den nächsten Monaten am meisten bremst. Von ihr aus wählst du, welche Empfehlung du umsetzt – statt alle gleichzeitig zu versuchen.',
+    lessonId: 'principles-winner-laws',
+  },
+  {
+    term: '72-Stunden-Regel',
+    definition:
+      'Von Bodo Schäfer bekannt gemachte Faustregel: den ersten Schritt eines Vorhabens innerhalb von 72 Stunden tun, sonst bleibt es meist liegen. Die oft zitierte Ein-Prozent-Chance ist kein Forschungsergebnis.',
+    lessonId: 'principles-decide-act',
+  },
+  {
+    term: 'Umkehrbare Entscheidung',
+    definition:
+      'Entscheidung, die sich ohne großen Schaden zurücknehmen lässt (bei Jeff Bezos „two-way door"). Sie verdient Tempo und einen Prüftermin; nur schwer umkehrbare Entscheidungen verdienen lange Abwägung.',
+    lessonId: 'principles-decide-act',
+  },
+  {
+    term: 'Preis des Wartens',
+    definition:
+      'Was eine aufgeschobene Entscheidung jede Woche kostet – Verzug, Doppelarbeit oder Vertrauen. Wer ihn ausspricht, macht sichtbar, dass auch Nicht-Entscheiden eine Entscheidung ist.',
+    lessonId: 'principles-decide-act',
+  },
+  {
+    term: 'Erfolgsjournal',
+    definition:
+      'Regelmäßige Aufzeichnung dessen, was gelungen ist; Bodo Schäfer empfiehlt täglich mindestens fünf Einträge. Es gleicht aus, dass das Gedächtnis Fehler stärker speichert als Erfolge.',
+    lessonId: 'principles-success-journal',
+  },
+  {
+    term: 'Belegeintrag',
+    definition:
+      'Journaleintrag mit drei Teilen: was passiert ist, was dein Anteil war und woran man es sieht (Zahl, Rückmeldung, Ergebnis). Er bleibt nach einem Jahr noch verwendbar.',
+    lessonId: 'principles-success-journal',
+  },
+  {
+    term: 'Meisterungserfahrung',
+    definition:
+      'Eigenes Erlebnis, eine Aufgabe aus eigener Kraft bewältigt zu haben. Nach Albert Bandura die stärkste Quelle von Selbstwirksamkeit – sofern man sich daran erinnert.',
+    lessonId: 'principles-success-journal',
+  },
+  {
+    term: 'KLUW',
+    definition:
+      'Bodo Schäfers Abkürzung für „konstant lernen und wachsen": Lernen als tägliche Praxis statt als gelegentliche Schulung.',
+    lessonId: 'principles-habits',
+  },
+  {
+    term: 'Gewohnheitsschleife',
+    definition:
+      'Ablauf aus Auslöser, Routine und Belohnung (Charles Duhigg). Ein fester Auslöser startet das Verhalten, ohne dass du dich jedes Mal neu dafür entscheiden musst.',
+    lessonId: 'principles-habits',
+  },
+  {
+    term: 'Gezieltes Üben',
+    definition:
+      'Üben an der Grenze des eigenen Könnens mit Rückmeldung („deliberate practice", Anders Ericsson). Wiederholen dessen, was man schon kann, hält nur den Stand.',
+    lessonId: 'principles-habits',
+  },
 ]

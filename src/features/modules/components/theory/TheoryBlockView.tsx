@@ -7,6 +7,7 @@ import { CycleDiagram } from './diagrams/CycleDiagram'
 import { FlowDiagram } from './diagrams/FlowDiagram'
 import { FourSidesDiagram } from './diagrams/FourSidesDiagram'
 import { IcebergDiagram } from './diagrams/IcebergDiagram'
+import { LadderDiagram } from './diagrams/LadderDiagram'
 import { MatrixDiagram } from './diagrams/MatrixDiagram'
 import { PyramidDiagram } from './diagrams/PyramidDiagram'
 import { SlideComparison } from './diagrams/SlideComparison'
@@ -220,6 +221,9 @@ export function TheoryBlockView({ block }: { block: TheoryBlock }) {
 
     case 'spectrum':
       return <SpectrumDiagram block={block} />
+
+    case 'ladder':
+      return <LadderDiagram block={block} />
 
     default:
       return assertNever(block)

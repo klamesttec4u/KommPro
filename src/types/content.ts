@@ -1,6 +1,6 @@
 /** Domain types for all learning content. Content strings are German; code stays English. */
 
-export type ModuleCategory = 'communication' | 'presentation' | 'consulting'
+export type ModuleCategory = 'mindset' | 'communication' | 'presentation' | 'consulting'
 
 export interface Module {
   /** URL-safe slug, e.g. "communication-basics" */
@@ -121,6 +121,12 @@ export type TheoryBlock =
       zones: SpectrumZone[]
       caption?: string
     }
+  /**
+   * Levels stacked from the highest down, in named groups, e.g. stages of a
+   * scale; also used for a numbered catalogue sorted into themes.
+   * Interactive: selecting a level opens its detail.
+   */
+  | { kind: 'ladder'; title: string; groups: LadderGroup[]; caption?: string }
 
 export interface FlowStep {
   /** Shown in the circle instead of the running number, e.g. "S" for a STAR step */
@@ -145,6 +151,28 @@ export interface SpectrumZone {
   label: string
   text: string
   /** Marks the zone the lesson recommends */
+  highlight?: boolean
+}
+
+export interface LadderGroup {
+  /** Name of the band, e.g. "Unter 200 – kostet Kraft" */
+  label: string
+  /** How heavily the band is shaded; defaults to "soft" */
+  tone?: 'strong' | 'soft' | 'muted'
+  /** Listed from the highest level of the band down */
+  levels: LadderLevel[]
+}
+
+export interface LadderLevel {
+  /** Shown in front of the name, e.g. a scale value like "200" or a stage number */
+  value?: string
+  /** Name of the level, e.g. "Mut" */
+  label: string
+  /** One short line that is always visible */
+  text: string
+  /** Shown when the learner selects the level, e.g. how it sounds at work */
+  detail?: string
+  /** Marks the level the lesson focuses on; its detail is open at the start */
   highlight?: boolean
 }
 
